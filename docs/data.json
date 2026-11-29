@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T01:53:07+00:00",
+ "atualizado": "2026-11-29T07:48:59+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
@@ -63,7 +63,7 @@
    },
    {
     "nome": "BraveWords",
-    "ok": false,
+    "ok": true,
     "artigos": 30
    },
    {
@@ -79,9 +79,7 @@
   ],
   "spotify_espera_ate": null
  },
- "avisos": [
-  "Feeds sem resposta nesta atualização: BraveWords."
- ],
+ "avisos": [],
  "bandas": [
   {
    "id": "redemptus",
@@ -17919,6 +17917,12 @@
  ],
  "noticias": [
   {
+   "titulo": "Stewart Copeland is bringing his orchestrated Police tour to the UK: “My 75th year on the planet and 50 years of The Police. Time to celebrate!”",
+   "link": "https://www.loudersound.com/bands-artists/concerts-shows/stewart-copeland-police-deranged-uk-tour-2027",
+   "fonte": "Metal Hammer",
+   "data": "2026-11-29T05:00:00+00:00"
+  },
+  {
    "titulo": "Chris Garza quits Suicide Silence – citing podcast, sobriety and commitment to future wife",
    "link": "https://www.loudersound.com/bands-artists/i-no-longer-associate-myself-with-suicide-silence-guitarist-chris-garza-quits-citing-podcast-sobriety-and-commitment-to-future-wife",
    "fonte": "Metal Hammer",
@@ -18625,12 +18629,6 @@
    "link": "https://www.loudersound.com/music/albums/the-darkness-crock-of-hits",
    "fonte": "Metal Hammer",
    "data": "2026-11-26T10:05:00+00:00"
-  },
-  {
-   "titulo": "Girlschool, Raven and Alcatrazz have 150 years of touring between them and the fun never stops",
-   "link": "https://www.loudersound.com/bands-artists/concerts-shows/girlschool-raven-alcatrazz-tour",
-   "fonte": "Metal Hammer",
-   "data": "2026-11-26T07:05:00+00:00"
   },
   {
    "titulo": "Founding King Crimson Drummer Michael Giles Dead at 84",
