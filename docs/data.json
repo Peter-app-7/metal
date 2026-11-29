@@ -1,17 +1,38 @@
 {
- "atualizado": "2026-11-28T19:29:13+00:00",
+ "atualizado": "2026-11-29T01:53:07+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
   ],
   "agenda": {
-   "estado": "indisponivel",
-   "linhas": 0,
-   "futuras": 0,
+   "estado": "ok",
+   "linhas": 124,
+   "futuras": 113,
    "rejeitadas": [],
-   "quase": [],
-   "atualizada": null,
-   "erro": "nenhuma linha lida: o formato da página pode ter mudado"
+   "quase": [
+    {
+     "agenda": "Hate Disposal",
+     "banda": "Hate"
+    },
+    {
+     "agenda": "Martyrium",
+     "banda": "Marthyrium"
+    },
+    {
+     "agenda": "Massacre Metal Fest",
+     "banda": "Massacre"
+    },
+    {
+     "agenda": "Monsters Of Death",
+     "banda": "Death"
+    },
+    {
+     "agenda": "Sadistic Overkill",
+     "banda": "Overkill"
+    }
+   ],
+   "atualizada": "2026-11-26",
+   "minhas": 9
   },
   "bandas": "spotify",
   "feeds": [
@@ -42,7 +63,7 @@
    },
    {
     "nome": "BraveWords",
-    "ok": true,
+    "ok": false,
     "artigos": 30
    },
    {
@@ -52,15 +73,14 @@
    },
    {
     "nome": "The Black Planet",
-    "ok": false,
+    "ok": true,
     "artigos": 10
    }
   ],
   "spotify_espera_ate": null
  },
  "avisos": [
-  "Agenda do Caminhos Metálicos indisponível (nenhuma linha lida: o formato da página pode ter mudado). Ficaram os concertos guardados.",
-  "Feeds sem resposta nesta atualização: The Black Planet."
+  "Feeds sem resposta nesta atualização: BraveWords."
  ],
  "bandas": [
   {
@@ -16864,45 +16884,6 @@
  ],
  "festivais": [
   {
-   "id": "fest-2026-11-27-rockfest pm26",
-   "nome": "Rockfest PM26",
-   "data_inicio": "2026-11-27",
-   "data_fim": "2026-11-28",
-   "local": "Clube da Pedra Mourinha",
-   "cidade": "Portimão",
-   "link": "https://www.caminhosmetalicos.com/agenda/",
-   "bandas": [
-    {
-     "nome": "Bizarra Locomotiva",
-     "minha": false
-    },
-    {
-     "nome": "Mães Solteiras",
-     "minha": false
-    },
-    {
-     "nome": "Soulcrusher",
-     "minha": false
-    },
-    {
-     "nome": "Club Makumba",
-     "minha": false
-    },
-    {
-     "nome": "Dapunksportif",
-     "minha": false
-    },
-    {
-     "nome": "Madmess",
-     "minha": false
-    }
-   ],
-   "tem_minhas": false,
-   "fontes": [
-    "Caminhos Metálicos"
-   ]
-  },
-  {
    "id": "fest-2026-12-03-invicta requiem mass ix",
    "nome": "Invicta Requiem Mass IX",
    "data_inicio": "2026-12-03",
@@ -17805,45 +17786,6 @@
    ]
   },
   {
-   "id": "fest-2026-11-27-rockfest pm26",
-   "nome": "Rockfest PM26",
-   "data_inicio": "2026-11-27",
-   "data_fim": "2026-11-28",
-   "local": "Clube da Pedra Mourinha",
-   "cidade": "Portimão",
-   "link": "https://www.caminhosmetalicos.com/agenda/",
-   "bandas": [
-    {
-     "nome": "Bizarra Locomotiva",
-     "minha": false
-    },
-    {
-     "nome": "Mães Solteiras",
-     "minha": false
-    },
-    {
-     "nome": "Soulcrusher",
-     "minha": false
-    },
-    {
-     "nome": "Club Makumba",
-     "minha": false
-    },
-    {
-     "nome": "Dapunksportif",
-     "minha": false
-    },
-    {
-     "nome": "Madmess",
-     "minha": false
-    }
-   ],
-   "tem_minhas": false,
-   "fontes": [
-    "Caminhos Metálicos"
-   ]
-  },
-  {
    "id": "fest-2027-02-08-shred fest",
    "nome": "Shred Fest",
    "data_inicio": "2027-02-08",
@@ -17977,6 +17919,30 @@
  ],
  "noticias": [
   {
+   "titulo": "Chris Garza quits Suicide Silence – citing podcast, sobriety and commitment to future wife",
+   "link": "https://www.loudersound.com/bands-artists/i-no-longer-associate-myself-with-suicide-silence-guitarist-chris-garza-quits-citing-podcast-sobriety-and-commitment-to-future-wife",
+   "fonte": "Metal Hammer",
+   "data": "2026-11-29T01:00:00+00:00"
+  },
+  {
+   "titulo": "TRIVIUM Frontman MATT HEAFY Recalls Being Bullied By Some Of His Music Heroes During Band's Early Rise",
+   "link": "https://blabbermouth.net/news/trivium-frontman-matt-heafy-recalls-being-bullied-by-some-of-his-music-heroes-during-bands-early-rise",
+   "fonte": "Blabbermouth",
+   "data": "2026-11-28T22:54:44+00:00"
+  },
+  {
+   "titulo": "Swedish Singer MATS LEVÉN Reflects On His Work On YNGWIE MALMSTEEN's 'Facing The Animal' LP: 'I Wrote, Like, A Third Of That Album'",
+   "link": "https://blabbermouth.net/news/swedish-singer-mats-leven-reflects-on-his-work-on-yngwie-malmsteens-facing-the-animal-lp-i-wrote-like-a-third-of-that-album",
+   "fonte": "Blabbermouth",
+   "data": "2026-11-28T21:57:19+00:00"
+  },
+  {
+   "titulo": "SKILLET's JOHN COOPER: 'I Don't Get Mad At People When They Say We're From The Devil'",
+   "link": "https://blabbermouth.net/news/skillets-john-cooper-i-dont-get-mad-at-people-when-they-say-were-from-the-devil",
+   "fonte": "Blabbermouth",
+   "data": "2026-11-28T20:20:39+00:00"
+  },
+  {
    "titulo": "Reunited CRUCIFIED BARBARA Is Planning To 'Try To Write Some New Music'",
    "link": "https://blabbermouth.net/news/reunited-crucified-barbara-is-planning-to-try-to-write-some-new-music",
    "fonte": "Blabbermouth",
@@ -18071,6 +18037,12 @@
    "link": "https://bravewords.com/news/biff-babys-allstars-featuring-steve-vai-john-petrucci-steve-morse-joe-bonamassa-and-more-release-new-album-theres-something-wonderfully-liberating-about-stepping-outside-of-our-norma/",
    "fonte": "BraveWords",
    "data": "2026-11-28T13:28:54+00:00"
+  },
+  {
+   "titulo": "Brujeria unleash the madness: “Brujerizmo” at Mouco",
+   "link": "https://www.theblackplanet.org/brujeria-porto/",
+   "fonte": "The Black Planet",
+   "data": "2026-11-28T13:25:23+00:00"
   },
   {
    "titulo": "Chris Garza Quits Suicide Silence: \"The Book Closes With a Sad Ending\"",
@@ -18619,24 +18591,6 @@
    "data": "2026-11-26T16:43:18+00:00"
   },
   {
-   "titulo": "Roar",
-   "link": "https://blabbermouth.net/reviews/roar",
-   "fonte": "Blabbermouth",
-   "data": "2026-11-26T16:42:03+00:00"
-  },
-  {
-   "titulo": "ALICE COOPER: 'The One-On-One Relationship' With Jesus Christ 'Is Very Important To Me'",
-   "link": "https://blabbermouth.net/news/alice-cooper-the-one-on-one-relationship-with-jesus-christ-is-very-important-to-me",
-   "fonte": "Blabbermouth",
-   "data": "2026-11-26T16:20:05+00:00"
-  },
-  {
-   "titulo": "MUDVAYNE And HELLYEAH Vocalist CHAD GRAY On His Cover Of CHRISTINA AGUILERA's 'Beautiful': 'I Think I Gave It Some Teeth'",
-   "link": "https://blabbermouth.net/news/mudvayne-and-hellyeah-vocalist-chad-gray-on-his-cover-of-christina-aguileras-beautiful-i-think-i-gave-it-some-teeth",
-   "fonte": "Blabbermouth",
-   "data": "2026-11-26T15:34:04+00:00"
-  },
-  {
    "titulo": "Slipknot will take chances on their next album, says guitarist Jim Root: “I’m not interested in repeating things we’ve done in the past”",
    "link": "https://www.loudersound.com/news/slipknot-taking-chances-next-album-says-jim-root-2026",
    "fonte": "Metal Hammer",
@@ -18677,12 +18631,6 @@
    "link": "https://www.loudersound.com/bands-artists/concerts-shows/girlschool-raven-alcatrazz-tour",
    "fonte": "Metal Hammer",
    "data": "2026-11-26T07:05:00+00:00"
-  },
-  {
-   "titulo": "Journey's new drummer is the frontman in a Bob Seger tribute band",
-   "link": "https://www.loudersound.com/bands-artists/journeys-new-drummer-is-the-frontman-in-a-bob-seger-tribute-band",
-   "fonte": "Metal Hammer",
-   "data": "2026-11-26T04:05:00+00:00"
   },
   {
    "titulo": "Founding King Crimson Drummer Michael Giles Dead at 84",
@@ -18845,12 +18793,6 @@
    "link": "https://metalinjection.net/news/slipknot-dr-martens-collab-boots",
    "fonte": "Metal Injection",
    "data": "2026-11-24T15:28:51+00:00"
-  },
-  {
-   "titulo": "Mastodon and Monolord announce Lisbon concert for 2027",
-   "link": "https://www.theblackplanet.org/mastodon-lisbon-2027/",
-   "fonte": "The Black Planet",
-   "data": "2026-11-24T15:12:28+00:00"
   },
   {
    "titulo": "DISGRUNTLED DAD REVIEWS With DAVE MUSTCOMPLAIN: DOWN – VOLUME 5",
