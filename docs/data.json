@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T07:48:59+00:00",
+ "atualizado": "2026-11-29T13:47:45+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
@@ -63,7 +63,7 @@
    },
    {
     "nome": "BraveWords",
-    "ok": true,
+    "ok": false,
     "artigos": 30
    },
    {
@@ -79,7 +79,10 @@
   ],
   "spotify_espera_ate": null
  },
- "avisos": [],
+ "avisos": [
+  "MusicBrainz falhou em 1 bandas; ficaram os dados anteriores.",
+  "Feeds sem resposta nesta atualização: BraveWords."
+ ],
  "bandas": [
   {
    "id": "redemptus",
@@ -17917,6 +17920,30 @@
  ],
  "noticias": [
   {
+   "titulo": "THE CEO, Featuring SEVENDUST Bassist VINCE HORNSBY, Releases Third Album, 'After The Fall'",
+   "link": "https://blabbermouth.net/news/the-ceo-featuring-sevendust-bassist-vince-hornsby-releases-third-album-after-the-fall",
+   "fonte": "Blabbermouth",
+   "data": "2026-11-29T12:56:30+00:00"
+  },
+  {
+   "titulo": "IGNITE Shares Music Video For 'Dissonate' From Upcoming 'Still Wide Awake' Album",
+   "link": "https://blabbermouth.net/news/ignite-shares-music-video-for-dissonate-from-upcoming-still-wide-awake-album",
+   "fonte": "Blabbermouth",
+   "data": "2026-11-29T12:36:15+00:00"
+  },
+  {
+   "titulo": "Trivium's Matt Heafy recalls being bullied by metal peers and shunned by audiences",
+   "link": "https://www.loudersound.com/bands-artists/i-was-18-19-at-the-time-a-scrawny-asian-kid-who-grew-up-playing-video-games-never-did-a-sport-in-his-life-didnt-know-how-to-fight-triviums-matt-heafy-recalls-being-bullied-by-metal-peers-and-shunned-by-audiences",
+   "fonte": "Metal Hammer",
+   "data": "2026-11-29T11:00:00+00:00"
+  },
+  {
+   "titulo": "Scene Queen on perverts, Myspace haircuts and why metal is prettier in pink",
+   "link": "https://www.loudersound.com/bands-artists/interviews/scene-queen-on-perverts-myspace-haircuts-and-why-metal-is-prettier-in-pink-if-youre-upset-by-calling-out-predators-what-does-that-say-about-you",
+   "fonte": "Metal Hammer",
+   "data": "2026-11-29T10:00:00+00:00"
+  },
+  {
    "titulo": "Stewart Copeland is bringing his orchestrated Police tour to the UK: “My 75th year on the planet and 50 years of The Police. Time to celebrate!”",
    "link": "https://www.loudersound.com/bands-artists/concerts-shows/stewart-copeland-police-deranged-uk-tour-2027",
    "fonte": "Metal Hammer",
@@ -18565,12 +18592,6 @@
    "data": "2026-11-26T18:23:47+00:00"
   },
   {
-   "titulo": "More Than 300 Bands Announced For 2027 Edition Of France's HELLFEST",
-   "link": "https://blabbermouth.net/news/more-than-300-bands-announced-for-2027-edition-of-frances-hellfest",
-   "fonte": "Blabbermouth",
-   "data": "2026-11-26T18:01:26+00:00"
-  },
-  {
    "titulo": "Evanescence, Judas Priest, Parkway Drive, Faith No More, Blink-182, Gojira, Turnstile announced on seriously stacked Hellfest 2027 bill",
    "link": "https://www.loudersound.com/bands-artists/evanescence-judas-priest-parkway-drive-faith-no-more-bruce-dickinson-the-prodigy-blink-182-gojira-turnstile-for-hellfest-2027",
    "fonte": "Metal Hammer",
@@ -18587,12 +18608,6 @@
    "link": "https://www.loudersound.com/bands-artists/metallica-studio-72-seasons-follow-up",
    "fonte": "Metal Hammer",
    "data": "2026-11-26T17:00:00+00:00"
-  },
-  {
-   "titulo": "Watch FEAR FACTORY Perform In San Diego During Fall 2026 U.S. Tour",
-   "link": "https://blabbermouth.net/news/watch-fear-factory-perform-in-san-diego-during-fall-2026-u-s-tour",
-   "fonte": "Blabbermouth",
-   "data": "2026-11-26T16:43:18+00:00"
   },
   {
    "titulo": "Slipknot will take chances on their next album, says guitarist Jim Root: “I’m not interested in repeating things we’ve done in the past”",
@@ -18613,22 +18628,10 @@
    "data": "2026-11-26T14:30:07+00:00"
   },
   {
-   "titulo": "“We took off into outer space to see what happened”: Late King Crimson drummer Michael Giles’ life and times",
-   "link": "https://www.loudersound.com/bands-artists/michael-giles-king-crimson-retrospective",
-   "fonte": "Metal Hammer",
-   "data": "2026-11-26T11:00:00+00:00"
-  },
-  {
    "titulo": "SonicBlast Fest announces Fu Manchu for 15th Anniversary",
    "link": "https://www.theblackplanet.org/sonicblast-fest-first-bands-2027/",
    "fonte": "The Black Planet",
    "data": "2026-11-26T10:36:51+00:00"
-  },
-  {
-   "titulo": "The Darkness affirm national treasure status with glorious best-of Crock Of Hits",
-   "link": "https://www.loudersound.com/music/albums/the-darkness-crock-of-hits",
-   "fonte": "Metal Hammer",
-   "data": "2026-11-26T10:05:00+00:00"
   },
   {
    "titulo": "Founding King Crimson Drummer Michael Giles Dead at 84",
