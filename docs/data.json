@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T14:44:56+00:00",
+ "atualizado": "2026-11-30T19:41:03+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
@@ -80,7 +80,6 @@
   "spotify_espera_ate": null
  },
  "avisos": [
-  "MusicBrainz falhou em 50 bandas; ficaram os dados anteriores.",
   "Feeds sem resposta nesta atualização: BraveWords."
  ],
  "bandas": [
@@ -2315,6 +2314,14 @@
      "spotify": "https://open.spotify.com/search/In%20Flames%20Hell%20Is%20Overcrowded%20and%20Heaven%E2%80%99s%20Full%20of%20Sinners"
     },
     {
+     "id": "7f7add3e-03b9-40d5-9e63-0185b0b2633a",
+     "titulo": "Clayman (20th Anniversary Edition)",
+     "tipo": "Álbum",
+     "data": "2020-08-28",
+     "capa": "https://coverartarchive.org/release-group/7f7add3e-03b9-40d5-9e63-0185b0b2633a/front-250",
+     "spotify": "https://open.spotify.com/search/In%20Flames%20Clayman%20%2820th%20Anniversary%20Edition%29"
+    },
+    {
      "id": "7e0715f1-af66-4409-b3bf-768192566ec4",
      "titulo": "Clayman 2020",
      "tipo": "EP",
@@ -2369,14 +2376,6 @@
      "data": "2011-06-15",
      "capa": "https://coverartarchive.org/release-group/beca80fc-a3a4-499f-afcd-8c8a87be2155/front-250",
      "spotify": "https://open.spotify.com/search/In%20Flames%20Sounds%20of%20a%20Playground%20Fading"
-    },
-    {
-     "id": "0c259526-5c0d-3f36-9171-04eae5045ffe",
-     "titulo": "A Sense of Purpose",
-     "tipo": "Álbum",
-     "data": "2008-03-26",
-     "capa": "https://coverartarchive.org/release-group/0c259526-5c0d-3f36-9171-04eae5045ffe/front-250",
-     "spotify": "https://open.spotify.com/search/In%20Flames%20A%20Sense%20of%20Purpose"
     }
    ]
   },
@@ -17923,7 +17922,115 @@
    "titulo": "YNGWIE MALMSTEEN Rips His Former Singer MATS LEVÉN: 'He Stalks My Career For 30 Years Because He's Got No Hits On His Own'",
    "link": "https://blabbermouth.net/news/yngwie-malmsteen-rips-his-former-singer-mats-leven-he-stalks-my-career-for-30-years-because-hes-got-no-hits-on-his-own",
    "fonte": "Blabbermouth",
-   "data": "2026-11-30T13:00:58+00:00"
+   "data": "2026-11-30T19:18:24+00:00"
+  },
+  {
+   "titulo": "BEARTOOTH's CALEB SHOMO Opens Up About Emotionally Heavy Making Of 'Pure Ecstasy' And Why He Finally Stepped Out Of The Studio Driver's Seat",
+   "link": "https://blabbermouth.net/news/beartooths-caleb-shomo-opens-up-about-emotionally-heavy-making-of-pure-ecstasy-and-why-he-finally-stepped-out-of-the-studio-drivers-seat",
+   "fonte": "Blabbermouth",
+   "data": "2026-11-30T19:02:11+00:00"
+  },
+  {
+   "titulo": "NAPALM DEATH Frontman MARK 'BARNEY' GREENWAY Slams Artificial Intelligence And Shares Advice For Young Hardcore And Grindcore Bands",
+   "link": "https://blabbermouth.net/news/napalm-death-frontman-mark-barney-greenway-slams-artificial-intelligence-and-shares-advice-for-young-hardcore-and-grindcore-bands",
+   "fonte": "Blabbermouth",
+   "data": "2026-11-30T18:28:37+00:00"
+  },
+  {
+   "titulo": "QOTSA Josh Homme names which Misfits album shaped his musical path",
+   "link": "https://www.loudersound.com/bands-artists/queens-of-the-stone-age-josh-homme-on-misfits-stooges-cramps",
+   "fonte": "Metal Hammer",
+   "data": "2026-11-30T18:00:00+00:00"
+  },
+  {
+   "titulo": "Moonspell bring Far From God to Figueira da Foz",
+   "link": "https://www.theblackplanet.org/moonspell-bring-far-from-god-to-figueira-da-foz/",
+   "fonte": "The Black Planet",
+   "data": "2026-11-30T17:47:26+00:00"
+  },
+  {
+   "titulo": "The 25 Best Metal Albums of 2026",
+   "link": "https://metalinjection.net/lists/best-metal-albums-2026",
+   "fonte": "Metal Injection",
+   "data": "2026-11-30T17:13:27+00:00"
+  },
+  {
+   "titulo": "Coilguns return to Portugal for Lisbon and Porto shows in 2027",
+   "link": "https://www.theblackplanet.org/coilguns-portugal-2027/",
+   "fonte": "The Black Planet",
+   "data": "2026-11-30T17:12:26+00:00"
+  },
+  {
+   "titulo": "Full EP Stream: Casket Sealed Shut – “The Strength of Death”",
+   "link": "https://www.decibelmagazine.com/2026/11/30/full-ep-stream-casket-sealed-shut-the-strength-of-death/",
+   "fonte": "Decibel",
+   "data": "2026-11-30T17:00:12+00:00"
+  },
+  {
+   "titulo": "Live Review: The Great NOLA Trendkill – Lakefront Arena, New Orleans (November 20-21, 2026)",
+   "link": "https://www.decibelmagazine.com/2026/11/30/live-review-the-great-nola-trendkill-lakefront-arena-new-orleans-november-20-21-2026/",
+   "fonte": "Decibel",
+   "data": "2026-11-30T17:00:11+00:00"
+  },
+  {
+   "titulo": "Grand Theft Auto VI Soundtrack Makes History as First Video Game Album to Hit No. 1 on the Billboard 200",
+   "link": "https://metalinjection.net/news/grand-theft-auto-vi-soundtrack-makes-history-as-first-video-game-album-to-hit-no-1-on-the-billboard-200",
+   "fonte": "Metal Injection",
+   "data": "2026-11-30T16:57:24+00:00"
+  },
+  {
+   "titulo": "Sumerian Records' Ash Avildsen Announces Anti-AI Music and Video Platform Coming 2027",
+   "link": "https://metalinjection.net/news/sumerian-records-ash-avildsen-announces-anti-ai-music-and-video-platform-coming-2027",
+   "fonte": "Metal Injection",
+   "data": "2026-11-30T16:50:09+00:00"
+  },
+  {
+   "titulo": "Ex-NIGHTWISH Bassist/Vocalist MARKO HIETALA Explains Why Finnish Metal Thrives, Reveals Plans For New Solo And TAROT Music",
+   "link": "https://blabbermouth.net/news/ex-nightwish-bassist-vocalist-marko-hietala-explains-why-finnish-metal-thrives-reveals-plans-for-new-solo-and-tarot-music",
+   "fonte": "Blabbermouth",
+   "data": "2026-11-30T16:46:10+00:00"
+  },
+  {
+   "titulo": "Besta: Social criticism as raw sonic aggression",
+   "link": "https://www.theblackplanet.org/besta-maus-habitos-live/",
+   "fonte": "The Black Planet",
+   "data": "2026-11-30T16:36:56+00:00"
+  },
+  {
+   "titulo": "Henry Rollins remembers the vocalist who gave him the confidence to front a punk band",
+   "link": "https://www.loudersound.com/bands-artists/henry-rollins-bad-brains",
+   "fonte": "Metal Hammer",
+   "data": "2026-11-30T16:00:00+00:00"
+  },
+  {
+   "titulo": "EPICA Celebrates 25 Years With Limited-Edition Vinyl Box Set 'Evolution'",
+   "link": "https://blabbermouth.net/news/epica-celebrates-25-years-with-limited-edition-vinyl-box-set-evolution",
+   "fonte": "Blabbermouth",
+   "data": "2026-11-30T15:46:15+00:00"
+  },
+  {
+   "titulo": "See Pro-Shot Video Of SAVATAGE's Performance At 2026 ALCATRAZ Metal Festival",
+   "link": "https://blabbermouth.net/news/see-pro-shot-video-of-savatages-performance-at-2026-alcatraz-metal-festival",
+   "fonte": "Blabbermouth",
+   "data": "2026-11-30T15:21:51+00:00"
+  },
+  {
+   "titulo": "Suicide Silence Address Chris Garza's Departure: \"He Will Always Be a Brother to Us\"",
+   "link": "https://metalinjection.net/news/suicide-silence-address-chris-garzas-departure-he-will-always-be-a-brother-to-us",
+   "fonte": "Metal Injection",
+   "data": "2026-11-30T15:02:45+00:00"
+  },
+  {
+   "titulo": "DANGEROUS TOYS Singer JASON MCMASTER Once Again Rejects Claim That Grunge Killed 1980s Hard Rock",
+   "link": "https://blabbermouth.net/news/dangerous-toys-singer-jason-mcmaster-once-again-rejects-claim-that-grunge-killed-1980s-hard-rock",
+   "fonte": "Blabbermouth",
+   "data": "2026-11-30T14:55:16+00:00"
+  },
+  {
+   "titulo": "Watch: INFECTIOUS GROOVES, Featuring ROBERT TRUJILLO And MIKE MUIR, Celebrates 35th Anniversary Of Debut Album With Los Angeles Concert",
+   "link": "https://blabbermouth.net/news/watch-infectious-grooves-featuring-robert-trujillo-and-mike-muir-celebrates-35th-anniversary-of-debut-album-with-los-angeles-concert",
+   "fonte": "Blabbermouth",
+   "data": "2026-11-30T14:17:57+00:00"
   },
   {
    "titulo": "THE SMASHING PUMPKINS Announce European Leg Of 'The Rats In A Cage Tour' For May-June 2027",
@@ -18340,12 +18447,6 @@
    "data": "2026-11-28T14:39:24+00:00"
   },
   {
-   "titulo": "Guitarist CHRIS GARZA Officially Quits SUICIDE SILENCE",
-   "link": "https://blabbermouth.net/news/guitarist-chris-garza-officially-quits-suicide-silence",
-   "fonte": "Blabbermouth",
-   "data": "2026-11-28T14:30:11+00:00"
-  },
-  {
    "titulo": "Listen: TOMMY HENRIKSEN In Featured Interview On This Week’s Metalshop + IRON MAIDEN’s BRUCE DICKINSON Talks Rock & Roll Hall Of Fame And RON KEEL Shares News From KISS Kruise",
    "link": "https://bravewords.com/news/listen-tommy-henriksen-in-featured-interview-on-this-weeks-metalshop-iron-maidens-bruce-dickinson-talks-rock-roll-hall-of-fame-and-ron-keel-shares-news-from-kiss-kruise/",
    "fonte": "BraveWords",
@@ -18356,12 +18457,6 @@
    "link": "https://www.loudersound.com/bands-artists/pink-floyd-roger-waters-david-gilmour-comfortably-numb",
    "fonte": "Metal Hammer",
    "data": "2026-11-28T14:00:00+00:00"
-  },
-  {
-   "titulo": "MY DYING BRIDE's ANDREW CRAIGHAN Opens Up About 'Excruciating' Split With AARON STAINTHORPE And Decision To Rebuild The Band With MIKKO KOTAMÄKI",
-   "link": "https://blabbermouth.net/news/my-dying-brides-andrew-craighan-opens-up-about-excruciating-split-with-aaron-stainthorpe-and-decision-to-rebuild-the-band-with-mikko-kotamaki",
-   "fonte": "Blabbermouth",
-   "data": "2026-11-28T13:46:27+00:00"
   },
   {
    "titulo": "BIFF BABY’S ALLSTARS Featuring STEVE VAI, JOHN PETRUCCI, STEVE MORSE, JOE BONAMASSA And More Release New Album – “There’s Something Wonderfully Liberating About Stepping Outside Of Our Normal Musical Dining Cuisine”",
@@ -18454,18 +18549,6 @@
    "data": "2026-11-28T03:44:08+00:00"
   },
   {
-   "titulo": "DIMMU BORGIR's SILENOZ Says Black Metal 'Has To Be Atmospheric' But 'Doesn't Have To Necessarily Be Satanic'",
-   "link": "https://blabbermouth.net/news/dimmu-borgirs-silenoz-says-black-metal-has-to-be-atmospheric-but-doesnt-have-to-necessarily-be-satanic",
-   "fonte": "Blabbermouth",
-   "data": "2026-11-27T20:45:25+00:00"
-  },
-  {
-   "titulo": "DOUG ALDRICH Says KELLY HANSEN 'Sounds Amazing' On Upcoming THE DEAD DAISIES Album: 'He Just Crushed On' It",
-   "link": "https://blabbermouth.net/news/doug-aldrich-says-kelly-hansen-sounds-amazing-on-upcoming-the-dead-daisies-album-he-just-crushed-on-it",
-   "fonte": "Blabbermouth",
-   "data": "2026-11-27T19:50:43+00:00"
-  },
-  {
    "titulo": "STEVE LUKATHER On Unreleased VAN HALEN Music Project With ALEX VAN HALEN – “This Is Alex’s Baby, Not Mine”",
    "link": "https://bravewords.com/news/steve-lukather-on-unreleased-van-halen-music-project-with-alex-van-halen-this-is-alexs-baby-not-mine/",
    "fonte": "BraveWords",
@@ -18478,22 +18561,10 @@
    "data": "2026-11-27T19:20:14+00:00"
   },
   {
-   "titulo": "Reunited MURDERDOLLS Announce First U.S. Concert",
-   "link": "https://blabbermouth.net/news/reunited-murderdolls-announce-first-u-s-concert",
-   "fonte": "Blabbermouth",
-   "data": "2026-11-27T19:04:03+00:00"
-  },
-  {
    "titulo": "REPENTANCE – New Album, Retaliate, Available Now",
    "link": "https://bravewords.com/news/repentance-new-album-retaliate-available-now/",
    "fonte": "BraveWords",
    "data": "2026-11-27T18:57:39+00:00"
-  },
-  {
-   "titulo": "PRONG Announces Spring/Summer 2027 European Tour",
-   "link": "https://blabbermouth.net/news/prong-announces-spring-summer-2027-european-tour",
-   "fonte": "Blabbermouth",
-   "data": "2026-11-27T18:47:00+00:00"
   },
   {
    "titulo": "PUNGENT STENCH – Dirty Rhymes And Psychotronic Beats Remastered And Reissued On CD & DVD / LP / MC",
@@ -18512,12 +18583,6 @@
    "link": "https://bravewords.com/news/watch-the-jimi-hendrix-experience-performs-spanish-castle-magic-live-at-woodstock-1969-official-video/",
    "fonte": "BraveWords",
    "data": "2026-11-27T18:18:07+00:00"
-  },
-  {
-   "titulo": "FEARLESS V, Featuring Former PRIMAL FEAR Members, Shares 'Riding The Winds Of Your Time' Single",
-   "link": "https://blabbermouth.net/news/fearless-v-featuring-former-primal-fear-members-shares-riding-the-winds-of-your-time-single",
-   "fonte": "Blabbermouth",
-   "data": "2026-11-27T18:16:29+00:00"
   },
   {
    "titulo": "How Charli XCX's Brat made a new fan in Parkway Drive's Winston McCall",
@@ -18628,18 +18693,6 @@
    "data": "2026-11-27T05:55:00+00:00"
   },
   {
-   "titulo": "Rush's Geddy Lee: Why I love Led Zeppelin IV",
-   "link": "https://www.loudersound.com/bands-artists/interviews/rush-geddy-lee-why-i-love-led-zeppelin-iv",
-   "fonte": "Metal Hammer",
-   "data": "2026-11-27T05:25:32+00:00"
-  },
-  {
-   "titulo": "Get the latest Metal Hammer with a Polyphia cover and CD of new album Be Not Afraid in an exclusive sleeve",
-   "link": "https://www.loudersound.com/news/get-metal-hammer-issue-420-polyphia-cover-be-not-afraid-cd-exclusive-sleeve-2026",
-   "fonte": "Metal Hammer",
-   "data": "2026-11-27T04:00:00+00:00"
-  },
-  {
    "titulo": "Track-by-Track: Osyron on Their Self-Titled Album",
    "link": "https://www.decibelmagazine.com/2026/11/26/track-by-track-osyron-on-their-self-titled-album/",
    "fonte": "Decibel",
@@ -18736,12 +18789,6 @@
    "data": "2026-11-25T14:16:24+00:00"
   },
   {
-   "titulo": "Karnivool announce first-ever Portuguese concert for September 2027",
-   "link": "https://www.theblackplanet.org/karnivool-portugal-2027/",
-   "fonte": "The Black Planet",
-   "data": "2026-11-25T10:14:21+00:00"
-  },
-  {
    "titulo": "YOB – Clearing the Path to Ascend",
    "link": "https://www.decibelmagazine.com/2026/11/24/yob-clearing-the-path-to-ascend/",
    "fonte": "Decibel",
@@ -18760,64 +18807,16 @@
    "data": "2026-11-24T20:13:36+00:00"
   },
   {
-   "titulo": "Retrospective: On Killswitch Engage’s As Daylight Dies at 20",
-   "link": "https://www.decibelmagazine.com/2026/11/24/retrospective-on-killswitch-engages-as-daylight-dies-at-20/",
-   "fonte": "Decibel",
-   "data": "2026-11-24T20:00:01+00:00"
-  },
-  {
    "titulo": "Photos: Russian Circles and Primitive Man in Colorado",
    "link": "https://metalinjection.net/photos/photos-russian-circles-and-primitive-man-in-colorado",
    "fonte": "Metal Injection",
    "data": "2026-11-24T18:57:31+00:00"
   },
   {
-   "titulo": "Lebanon Hanover: Between melancholy and Euphoria at Hard Club",
-   "link": "https://www.theblackplanet.org/lebanon-hanover-hard-club/",
-   "fonte": "The Black Planet",
-   "data": "2026-11-24T18:49:33+00:00"
-  },
-  {
    "titulo": "Evening Bleakness in the West: Wayfarer Breaks Down 'Riders of the Setting Sun' Track by Track",
    "link": "https://metalinjection.net/interviews/wayfarer-riders-of-the-setting-sun-track-by-track",
    "fonte": "Metal Injection",
    "data": "2026-11-24T18:13:51+00:00"
-  },
-  {
-   "titulo": "Interview: Decemburger V Ready to Feed Denver for the Holiday Season",
-   "link": "https://www.decibelmagazine.com/2026/11/24/interview-decemburger-v-ready-to-feed-denver-for-the-holiday-season/",
-   "fonte": "Decibel",
-   "data": "2026-11-24T17:00:34+00:00"
-  },
-  {
-   "titulo": "Sex Pistols Announce Final Tour With Frank Carter",
-   "link": "https://metalinjection.net/news/sex-pistols-frank-carter-final-tour",
-   "fonte": "Metal Injection",
-   "data": "2026-11-24T16:38:44+00:00"
-  },
-  {
-   "titulo": "Fischer-Z to return to Portugal in October 2027",
-   "link": "https://www.theblackplanet.org/fischer-z-portugal-2027/",
-   "fonte": "The Black Planet",
-   "data": "2026-11-24T16:18:59+00:00"
-  },
-  {
-   "titulo": "Photos: Rev3rent and Slaughter to Prevail Cause Carnage in Montreal",
-   "link": "https://metalinjection.net/photos/photos-rev3rent-and-slaughter-to-prevail-cause-carnage-in-montreal",
-   "fonte": "Metal Injection",
-   "data": "2026-11-24T15:36:41+00:00"
-  },
-  {
-   "titulo": "Slipknot Team Up With Dr. Martens for Limited-Edition Boot Collection",
-   "link": "https://metalinjection.net/news/slipknot-dr-martens-collab-boots",
-   "fonte": "Metal Injection",
-   "data": "2026-11-24T15:28:51+00:00"
-  },
-  {
-   "titulo": "DISGRUNTLED DAD REVIEWS With DAVE MUSTCOMPLAIN: DOWN – VOLUME 5",
-   "link": "https://www.metalsucks.net/2026/11/24/disgruntled-dad-reviews-with-dave-mustcomplain-down-volume-5/",
-   "fonte": "MetalSucks",
-   "data": "2026-11-24T15:00:00+00:00"
   }
  ]
 }
