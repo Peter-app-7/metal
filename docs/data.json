@@ -1,17 +1,38 @@
 {
- "atualizado": "2026-11-29T19:31:00+00:00",
+ "atualizado": "2026-11-30T02:05:47+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
   ],
   "agenda": {
-   "estado": "indisponivel",
-   "linhas": 0,
-   "futuras": 0,
+   "estado": "ok",
+   "linhas": 124,
+   "futuras": 111,
    "rejeitadas": [],
-   "quase": [],
-   "atualizada": null,
-   "erro": "nenhuma linha lida: o formato da página pode ter mudado"
+   "quase": [
+    {
+     "agenda": "Hate Disposal",
+     "banda": "Hate"
+    },
+    {
+     "agenda": "Martyrium",
+     "banda": "Marthyrium"
+    },
+    {
+     "agenda": "Massacre Metal Fest",
+     "banda": "Massacre"
+    },
+    {
+     "agenda": "Monsters Of Death",
+     "banda": "Death"
+    },
+    {
+     "agenda": "Sadistic Overkill",
+     "banda": "Overkill"
+    }
+   ],
+   "atualizada": "2026-11-26",
+   "minhas": 9
   },
   "bandas": "spotify",
   "feeds": [
@@ -42,7 +63,7 @@
    },
    {
     "nome": "BraveWords",
-    "ok": true,
+    "ok": false,
     "artigos": 30
    },
    {
@@ -52,15 +73,14 @@
    },
    {
     "nome": "The Black Planet",
-    "ok": false,
+    "ok": true,
     "artigos": 10
    }
   ],
   "spotify_espera_ate": null
  },
  "avisos": [
-  "Agenda do Caminhos Metálicos indisponível (nenhuma linha lida: o formato da página pode ter mudado). Ficaram os concertos guardados.",
-  "Feeds sem resposta nesta atualização: The Black Planet."
+  "Feeds sem resposta nesta atualização: BraveWords."
  ],
  "bandas": [
   {
@@ -17899,6 +17919,30 @@
  ],
  "noticias": [
   {
+   "titulo": "Former SLIPKNOT Drummer JAY WEINBERG Reflects On Opening For METALLICA In The Round, Mask-Wearing Rigors And Fatherhood",
+   "link": "https://blabbermouth.net/news/former-slipknot-drummer-jay-weinberg-reflects-on-opening-for-metallica-in-the-round-mask-wearing-rigors-and-fatherhood",
+   "fonte": "Blabbermouth",
+   "data": "2026-11-29T22:50:36+00:00"
+  },
+  {
+   "titulo": "ANTHRAX Drummer CHARLIE BENANTE Details Debilitating Vertigo Scare, Recovery And Live Stamina Ahead Of 2027 Tour",
+   "link": "https://blabbermouth.net/news/anthrax-drummer-charlie-benante-details-debilitating-vertigo-scare-recovery-and-live-stamina-ahead-of-2027-tour",
+   "fonte": "Blabbermouth",
+   "data": "2026-11-29T21:00:12+00:00"
+  },
+  {
+   "titulo": "MAYHEM Drummer JAN AXEL 'HELLHAMMER' BLOMBERG Reflects On Genre-Shaping Career And Pioneering Blast Beat Innovations",
+   "link": "https://blabbermouth.net/news/mayhem-drummer-jan-axel-hellhammer-blomberg-reflects-on-genre-shaping-career-and-pioneering-blast-beat-innovations",
+   "fonte": "Blabbermouth",
+   "data": "2026-11-29T20:14:51+00:00"
+  },
+  {
+   "titulo": "DEVIN TOWNSEND Re-Examines Four-Decade Catalog Ahead Of Raw, Emotionally Unfiltered 2027 'Metamorphosis' Tour Down Under",
+   "link": "https://blabbermouth.net/news/devin-townsend-re-examines-four-decade-catalog-ahead-of-raw-emotionally-unfiltered-2027-metamorphosis-tour-down-under",
+   "fonte": "Blabbermouth",
+   "data": "2026-11-29T19:24:27+00:00"
+  },
+  {
    "titulo": "BECKY BALDWIN Says That TONY IOMMI Wanted GEEZER BUTLER On His Solo Album – “Any Fan Of BLACK SABBATH Would Want To See The Pairing Of Tony And Geezer”",
    "link": "https://bravewords.com/news/becky-baldwin-says-that-tony-iommi-wanted-geezer-butler-on-his-solo-album-any-fan-of-black-sabbath-would-want-to-see-the-pairing-of-tony-and-geezer/",
    "fonte": "BraveWords",
@@ -18509,30 +18553,6 @@
    "link": "https://metalinjection.net/upcoming-releases/heavy-new-releases/the-weekly-injection-new-releases-from-northlane-rosetta-and-more-out-this-week-11-27",
    "fonte": "Metal Injection",
    "data": "2026-11-27T15:15:55+00:00"
-  },
-  {
-   "titulo": "HOLY MOSES To Release Cover Of VENOM's 'Countess Bathory' Digitally As Tribute To CRONOS",
-   "link": "https://blabbermouth.net/news/holy-moses-to-release-cover-of-venoms-countess-bathory-digitally-as-tribute-to-cronos",
-   "fonte": "Blabbermouth",
-   "data": "2026-11-27T14:38:48+00:00"
-  },
-  {
-   "titulo": "ILLUMISHADE, Featuring ELUVEITIE Members, Announces Third Album, 'Unholy Ghosts'",
-   "link": "https://blabbermouth.net/news/illumishade-featuring-eluveitie-members-announces-third-album-unholy-ghosts",
-   "fonte": "Blabbermouth",
-   "data": "2026-11-27T14:15:11+00:00"
-  },
-  {
-   "titulo": "Watch: I AM MORBID Performs MORBID ANGEL Classics In Kortrijk, Belgium As Part Of Fall 2026 'Morbidfest' Tour",
-   "link": "https://blabbermouth.net/news/watch-i-am-morbid-performs-morbid-angel-classics-in-kortrijk-belgium-as-part-of-fall-2026-morbidfest-tour",
-   "fonte": "Blabbermouth",
-   "data": "2026-11-27T13:52:18+00:00"
-  },
-  {
-   "titulo": "W.A.S.P. Drummer AQUILES PRIESTER Teams Up With SLAUGHTER SISTERS' ISA NIELSEN And LÍVIA LEE For SARCÓFAGO Tribute",
-   "link": "https://blabbermouth.net/news/w-a-s-p-drummer-aquiles-priester-teams-up-with-slaughter-sisters-isa-nielsen-and-livia-lee-for-sarcofago-tribute",
-   "fonte": "Blabbermouth",
-   "data": "2026-11-27T13:11:47+00:00"
   },
   {
    "titulo": "Thank Satan It’s Decibel’s BLACKEST FRIDAY Sale! Get 20% of Subscriptions Today!",
