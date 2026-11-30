@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T08:11:38+00:00",
+ "atualizado": "2026-11-30T14:44:56+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
@@ -80,6 +80,7 @@
   "spotify_espera_ate": null
  },
  "avisos": [
+  "MusicBrainz falhou em 50 bandas; ficaram os dados anteriores.",
   "Feeds sem resposta nesta atualização: BraveWords."
  ],
  "bandas": [
@@ -17919,6 +17920,84 @@
  ],
  "noticias": [
   {
+   "titulo": "YNGWIE MALMSTEEN Rips His Former Singer MATS LEVÉN: 'He Stalks My Career For 30 Years Because He's Got No Hits On His Own'",
+   "link": "https://blabbermouth.net/news/yngwie-malmsteen-rips-his-former-singer-mats-leven-he-stalks-my-career-for-30-years-because-hes-got-no-hits-on-his-own",
+   "fonte": "Blabbermouth",
+   "data": "2026-11-30T13:00:58+00:00"
+  },
+  {
+   "titulo": "THE SMASHING PUMPKINS Announce European Leg Of 'The Rats In A Cage Tour' For May-June 2027",
+   "link": "https://blabbermouth.net/news/the-smashing-pumpkins-announce-european-leg-of-the-rats-in-a-cage-tour-for-may-june-2027",
+   "fonte": "Blabbermouth",
+   "data": "2026-11-30T12:28:57+00:00"
+  },
+  {
+   "titulo": "MGŁA return to Portugal",
+   "link": "https://www.theblackplanet.org/mgla-lisbon-2027/",
+   "fonte": "The Black Planet",
+   "data": "2026-11-30T12:20:05+00:00"
+  },
+  {
+   "titulo": "Suicide Silence react to guitarist Chris Garza's sudden exit",
+   "link": "https://www.loudersound.com/bands-artists/suicide-silence-issue-statement-chris-garza",
+   "fonte": "Metal Hammer",
+   "data": "2026-11-30T12:00:00+00:00"
+  },
+  {
+   "titulo": "Klone - Release New Track And Video",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64748",
+   "fonte": "Metal Storm",
+   "data": "2026-11-30T11:23:11+00:00"
+  },
+  {
+   "titulo": "Dragony - Announce 'Symphonic Metal Nights Tour' With Temperance",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64747",
+   "fonte": "Metal Storm",
+   "data": "2026-11-30T11:14:19+00:00"
+  },
+  {
+   "titulo": "Beriedir - Launch 'Snakesinger' Single",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64746",
+   "fonte": "Metal Storm",
+   "data": "2026-11-30T11:09:50+00:00"
+  },
+  {
+   "titulo": "Smashing Pumpkins announce Rats In A Cage European tour",
+   "link": "https://www.loudersound.com/bands-artists/smashing-pumpkins-uk-tour",
+   "fonte": "Metal Hammer",
+   "data": "2026-11-30T11:03:02+00:00"
+  },
+  {
+   "titulo": "WarWolf - Fourth Long Player Announced",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64745",
+   "fonte": "Metal Storm",
+   "data": "2026-11-30T10:58:16+00:00"
+  },
+  {
+   "titulo": "Little Angels confirmed to headline three different festivals",
+   "link": "https://www.loudersound.com/bands-artists/music-festivals/little-angels-confirmed-to-headline-steelhouse-festival",
+   "fonte": "Metal Hammer",
+   "data": "2026-11-30T10:31:44+00:00"
+  },
+  {
+   "titulo": "Shrouded In Darkness - Streaming New Song",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64744",
+   "fonte": "Metal Storm",
+   "data": "2026-11-30T10:00:58+00:00"
+  },
+  {
+   "titulo": "Nine Mick Ronson albums you should definitely listen to... and one to avoid",
+   "link": "https://www.loudersound.com/music/albums/mick-ronson-best-albums",
+   "fonte": "Metal Hammer",
+   "data": "2026-11-30T09:17:11+00:00"
+  },
+  {
+   "titulo": "John Mitchell on his 11-year, six-album concept project about a stranded astronaut",
+   "link": "https://www.loudersound.com/bands-artists/john-mitchell-lonely-robot-an-ending-interview",
+   "fonte": "Metal Hammer",
+   "data": "2026-11-30T09:00:00+00:00"
+  },
+  {
    "titulo": "Classic Rock Tracks Of The Week: November 30, 2026",
    "link": "https://www.loudersound.com/music/tracks-singles/classic-rock-tracks-of-the-week-november-30-2026",
    "fonte": "Metal Hammer",
@@ -18103,12 +18182,6 @@
    "link": "https://metalstorm.net/events/news_comments.php?news_id=64734",
    "fonte": "Metal Storm",
    "data": "2026-11-29T13:11:05+00:00"
-  },
-  {
-   "titulo": "Ignite - New Track Streaming Online",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64733",
-   "fonte": "Metal Storm",
-   "data": "2026-11-29T12:57:50+00:00"
   },
   {
    "titulo": "THE CEO, Featuring SEVENDUST Bassist VINCE HORNSBY, Releases Third Album, 'After The Fall'",
@@ -18309,30 +18382,6 @@
    "data": "2026-11-28T13:18:10+00:00"
   },
   {
-   "titulo": "Winterfylleth - To Tour Europe With Saor",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64732",
-   "fonte": "Metal Storm",
-   "data": "2026-11-28T12:26:33+00:00"
-  },
-  {
-   "titulo": "Carnal Savagery - Debut 'Her Rotten Flesh' Music Video",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64731",
-   "fonte": "Metal Storm",
-   "data": "2026-11-28T12:20:39+00:00"
-  },
-  {
-   "titulo": "Theotoxin - Announce Fifth Long Player",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64730",
-   "fonte": "Metal Storm",
-   "data": "2026-11-28T12:15:25+00:00"
-  },
-  {
-   "titulo": "Alterium - Sign With Fireflash Records",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64729",
-   "fonte": "Metal Storm",
-   "data": "2026-11-28T12:15:10+00:00"
-  },
-  {
    "titulo": "ILLUMISHADE Release New Single / Video “The Monsters That Scream The Loudest” Featuring AD INFINITUM Vocalist MELISSA BONNY",
    "link": "https://bravewords.com/news/illumishade-release-new-single-video-the-monsters-that-scream-the-loudest-featuring-ad-infinitum-vocalist-melissa-bonny/",
    "fonte": "BraveWords",
@@ -18489,12 +18538,6 @@
    "data": "2026-11-27T17:35:21+00:00"
   },
   {
-   "titulo": "OF MICE & MEN Drummer VALENTINO ARTEAGA On Financial Realities Of Touring: 'It Is Hard Times Right Now, But That'll Change'",
-   "link": "https://blabbermouth.net/news/of-mice-men-drummer-valentino-arteaga-on-financial-realities-of-touring-it-is-hard-times-right-now-but-thatll-change",
-   "fonte": "Blabbermouth",
-   "data": "2026-11-27T17:30:20+00:00"
-  },
-  {
    "titulo": "WITHIN TEMPTATION Announce “Through Fire & Ashes: The 2027 Tour”; Video Trailer",
    "link": "https://bravewords.com/news/within-temptation-announce-through-fire-video-trailer/",
    "fonte": "BraveWords",
@@ -18523,12 +18566,6 @@
    "link": "https://bravewords.com/news/roy-khan-announces-twenty-one-years-colder-show-at-oslos-rockefeller-music-hall-one-night-celebration-to-feature-world-premier-of-new-material/",
    "fonte": "BraveWords",
    "data": "2026-11-27T16:26:32+00:00"
-  },
-  {
-   "titulo": "GENE SIMMONS On Artificial Intelligence: 'We Have To Figure Out How To Control It. Otherwise, We May Be Yesterday's News.'",
-   "link": "https://blabbermouth.net/news/gene-simmons-on-artificial-intelligence-we-have-to-figure-out-how-to-control-it-otherwise-we-may-be-yesterdays-news",
-   "fonte": "Blabbermouth",
-   "data": "2026-11-27T16:26:07+00:00"
   },
   {
    "titulo": "THE HALO EFFECT To Play Exclusive North American Date In Toronto Next June",
@@ -18601,36 +18638,6 @@
    "link": "https://www.loudersound.com/news/get-metal-hammer-issue-420-polyphia-cover-be-not-afraid-cd-exclusive-sleeve-2026",
    "fonte": "Metal Hammer",
    "data": "2026-11-27T04:00:00+00:00"
-  },
-  {
-   "titulo": "Still spreading the disease: The chaotic story of Anthrax",
-   "link": "https://www.loudersound.com/bands-artists/anthrax-scott-ian-cursum-perficio-interview",
-   "fonte": "Metal Hammer",
-   "data": "2026-11-27T00:37:56+00:00"
-  },
-  {
-   "titulo": "Molly Hatchet's Lost Horizons: Recorded at London's Abbey Road, but all-American to the core",
-   "link": "https://www.loudersound.com/music/albums/molly-hatchet-lost-horizon",
-   "fonte": "Metal Hammer",
-   "data": "2026-11-26T23:05:00+00:00"
-  },
-  {
-   "titulo": "Why Jeff Wayne’s War Of The Worlds has endured: “The synths sound like machines with soul”",
-   "link": "https://www.loudersound.com/music/albums/jeff-wayne-war-of-the-worlds-tom-hodges",
-   "fonte": "Metal Hammer",
-   "data": "2026-11-26T22:00:00+00:00"
-  },
-  {
-   "titulo": "Nevermind paying full price: Save 25% on Nirvana and Rolling Stones watches and dial up your style with Nixon's huge Black Friday sale",
-   "link": "https://www.loudersound.com/culture/merchandise/nixon-watches-black-friday-sale",
-   "fonte": "Metal Hammer",
-   "data": "2026-11-26T21:24:20+00:00"
-  },
-  {
-   "titulo": "Watch U2 hold a NFL stadium spellbound with an emotional tribute to Dolly Parton, giving a live debut to the last song she ever recorded",
-   "link": "https://www.loudersound.com/bands-artists/watch-u2-hold-a-nfl-stadium-spellbound-with-emotional-tribute-to-dolly-parton",
-   "fonte": "Metal Hammer",
-   "data": "2026-11-26T21:00:00+00:00"
   },
   {
    "titulo": "Track-by-Track: Osyron on Their Self-Titled Album",
@@ -18793,12 +18800,6 @@
    "link": "https://www.theblackplanet.org/fischer-z-portugal-2027/",
    "fonte": "The Black Planet",
    "data": "2026-11-24T16:18:59+00:00"
-  },
-  {
-   "titulo": "Mgła unveil surprise new album “Traitors To The Human Cause”",
-   "link": "https://www.theblackplanet.org/mgla-unveil-surprise-new-album-traitors-to-the-human-cause/",
-   "fonte": "The Black Planet",
-   "data": "2026-11-24T15:43:00+00:00"
   },
   {
    "titulo": "Photos: Rev3rent and Slaughter to Prevail Cause Carnage in Montreal",
