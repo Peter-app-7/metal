@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T19:41:03+00:00",
+ "atualizado": "2026-12-01T02:31:42+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
@@ -7,7 +7,7 @@
   "agenda": {
    "estado": "ok",
    "linhas": 124,
-   "futuras": 111,
+   "futuras": 110,
    "rejeitadas": [],
    "quase": [
     {
@@ -17919,6 +17919,90 @@
  ],
  "noticias": [
   {
+   "titulo": "U2 and Bruce Springsteen pay tribute to former U2 manager Paul McGuinness, who has died aged 75",
+   "link": "https://www.loudersound.com/music-industry/u2-and-bruce-springsteen-pays-tribute-to-former-u2-manager-paul-mcguinness",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-01T01:03:01+00:00"
+  },
+  {
+   "titulo": "Bonnie Raitt announces The Tide Will Rise tour with Bruce Hornsby",
+   "link": "https://www.loudersound.com/bands-artists/concerts-shows/bonnie-raitt-announces-the-tide-will-rise-tour-with-bruce-hornsby",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-01T00:09:35+00:00"
+  },
+  {
+   "titulo": "Revnoir turn grief into fury on new single ‘Half Gone’ and release debut album",
+   "link": "https://www.theblackplanet.org/revnoir-turn-grief-into-fury-on-new-single-half-gone-and-release-debut-album/",
+   "fonte": "The Black Planet",
+   "data": "2026-11-30T23:16:33+00:00"
+  },
+  {
+   "titulo": "What Bruce Dickinson told Trivium's Matt Heafy: \"I was like, 'Holy sh*t!'\"",
+   "link": "https://www.loudersound.com/bands-artists/trivium-matt-heafy-iron-maiden-bruce-dickinson-ronnie-james-dio",
+   "fonte": "Metal Hammer",
+   "data": "2026-11-30T22:00:00+00:00"
+  },
+  {
+   "titulo": "IRON MAIDEN Drummer NICKO MCBRAIN Details 15-Year Journey Behind His Memoir 'Hello Boys And Girls!'",
+   "link": "https://blabbermouth.net/news/iron-maiden-drummer-nicko-mcbrain-details-15-year-journey-behind-his-memoir-hello-boys-and-girls",
+   "fonte": "Blabbermouth",
+   "data": "2026-11-30T21:29:39+00:00"
+  },
+  {
+   "titulo": "Deep Purple Announces New 2027 Tour Dates",
+   "link": "https://metalinjection.net/tour-dates/deep-purple-announces-new-2027-tour-dates",
+   "fonte": "Metal Injection",
+   "data": "2026-11-30T21:24:02+00:00"
+  },
+  {
+   "titulo": "The Genesis insult that ignited Peter Gabriel’s career",
+   "link": "https://www.loudersound.com/bands-artists/peter-gabriel-genesis-insult",
+   "fonte": "Metal Hammer",
+   "data": "2026-11-30T21:00:00+00:00"
+  },
+  {
+   "titulo": "Prong - Confirm Extensive European Summer Tour",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64751",
+   "fonte": "Metal Storm",
+   "data": "2026-11-30T20:56:16+00:00"
+  },
+  {
+   "titulo": "Louder Than Life Announces 2027 Festival Dates",
+   "link": "https://metalinjection.net/tour-dates/festivals/louder-than-life-announces-2027-festival-dates",
+   "fonte": "Metal Injection",
+   "data": "2026-11-30T20:51:25+00:00"
+  },
+  {
+   "titulo": "Outre-Tombe - Drop 'Evisceratombe' Song",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64750",
+   "fonte": "Metal Storm",
+   "data": "2026-11-30T20:50:15+00:00"
+  },
+  {
+   "titulo": "MISS MAY I's LEVI BENTON Opens Up About Therapy-Like Writing Behind 'No Place For Me', New Guitarist And Signing With SOLID STATE RECORDS",
+   "link": "https://blabbermouth.net/news/miss-may-is-levi-benton-opens-up-about-therapy-like-writing-behind-no-place-for-me-new-guitarist-and-signing-with-solid-state-records",
+   "fonte": "Blabbermouth",
+   "data": "2026-11-30T20:47:07+00:00"
+  },
+  {
+   "titulo": "Nuki - New Record Coming Out Soon",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64749",
+   "fonte": "Metal Storm",
+   "data": "2026-11-30T20:44:27+00:00"
+  },
+  {
+   "titulo": "GRAHAM BONNET On Recording 'The Fifth Force Of Nature' Duet With IRON MAIDEN's BRUCE DICKINSON: 'He's Got A Great Voice'",
+   "link": "https://blabbermouth.net/news/graham-bonnet-on-recording-the-fifth-force-of-nature-duet-with-iron-maidens-bruce-dickinson-hes-got-a-great-voice",
+   "fonte": "Blabbermouth",
+   "data": "2026-11-30T20:06:44+00:00"
+  },
+  {
+   "titulo": "Video Premiere: Salvation – “Quotas”",
+   "link": "https://www.decibelmagazine.com/2026/11/30/video-premiere-salvation-quotas/",
+   "fonte": "Decibel",
+   "data": "2026-11-30T20:00:48+00:00"
+  },
+  {
    "titulo": "YNGWIE MALMSTEEN Rips His Former Singer MATS LEVÉN: 'He Stalks My Career For 30 Years Because He's Got No Hits On His Own'",
    "link": "https://blabbermouth.net/news/yngwie-malmsteen-rips-his-former-singer-mats-leven-he-stalks-my-career-for-30-years-because-hes-got-no-hits-on-his-own",
    "fonte": "Blabbermouth",
@@ -18273,24 +18357,6 @@
    "data": "2026-11-29T13:41:53+00:00"
   },
   {
-   "titulo": "Manntra - Reveal 'Name The Liar' Song, Feat. In Extremo",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64736",
-   "fonte": "Metal Storm",
-   "data": "2026-11-29T13:35:06+00:00"
-  },
-  {
-   "titulo": "Athanatheos - Next Studio Record Set For January Release",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64735",
-   "fonte": "Metal Storm",
-   "data": "2026-11-29T13:27:36+00:00"
-  },
-  {
-   "titulo": "Suicide Silence - Guitarist Leaves The Ranks",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64734",
-   "fonte": "Metal Storm",
-   "data": "2026-11-29T13:11:05+00:00"
-  },
-  {
    "titulo": "THE CEO, Featuring SEVENDUST Bassist VINCE HORNSBY, Releases Third Album, 'After The Fall'",
    "link": "https://blabbermouth.net/news/the-ceo-featuring-sevendust-bassist-vince-hornsby-releases-third-album-after-the-fall",
    "fonte": "Blabbermouth",
@@ -18393,34 +18459,16 @@
    "data": "2026-11-28T18:00:00+00:00"
   },
   {
-   "titulo": "Watch: METALLICA's ROBERT TRUJILLO Shows Off His New WARWICK Custom Shop Basses At Las Vegas Sphere",
-   "link": "https://blabbermouth.net/news/watch-metallicas-robert-trujillo-shows-off-his-new-warwick-custom-shop-basses-at-las-vegas-sphere",
-   "fonte": "Blabbermouth",
-   "data": "2026-11-28T17:20:31+00:00"
-  },
-  {
    "titulo": "Clutch frontman Neil Fallon says early days felt like \"what I'm gonna do before I get a job I hate\"",
    "link": "https://www.loudersound.com/bands-artists/clutch-frontman-neil-fallon-says-early-days-of-band-felt-like-what-im-gonna-do-before-i-get-a-job-i-hate",
    "fonte": "Metal Hammer",
    "data": "2026-11-28T17:00:00+00:00"
   },
   {
-   "titulo": "JOE SATRIANI On Playing Instrumental Music: 'The More Technical You Get, The Smaller And More Concentrated Your Audience Is Gonna Be'",
-   "link": "https://blabbermouth.net/news/joe-satriani-on-playing-instrumental-music-the-more-technical-you-get-the-smaller-and-more-concentrated-your-audience-is-gonna-be",
-   "fonte": "Blabbermouth",
-   "data": "2026-11-28T16:55:07+00:00"
-  },
-  {
    "titulo": "How Orbit Culture went from Swedish backwoods to metal's biggest stages",
    "link": "https://www.loudersound.com/bands-artists/interviews/orbit-culture-niklas-karlsson-interview-metal-hammer-2026",
    "fonte": "Metal Hammer",
    "data": "2026-11-28T16:00:00+00:00"
-  },
-  {
-   "titulo": "MORGAN ROSE Says SEVENDUST 'Supporters' Are 'Not Fans': It 'Seems A Little Belittling To Me' To Call Them That",
-   "link": "https://blabbermouth.net/news/morgan-rose-says-sevendust-supporters-are-not-fans-it-seems-a-little-belittling-to-me-to-call-them-that",
-   "fonte": "Blabbermouth",
-   "data": "2026-11-28T15:57:56+00:00"
   },
   {
    "titulo": "How Rage Against the Machine Beat Simon Cowell to Christmas No. 1",
@@ -18651,12 +18699,6 @@
    "data": "2026-11-27T16:03:03+00:00"
   },
   {
-   "titulo": "How the meaning of a Pink Floyd lyric inspired Neal Morse And The Resonance's new album River Of Light",
-   "link": "https://www.loudersound.com/music/albums/neal-morse-resonance-river-of-light",
-   "fonte": "Metal Hammer",
-   "data": "2026-11-27T16:00:00+00:00"
-  },
-  {
    "titulo": "FLOOR JANSEN Launches New Single “Reversed Polarity”; Official Lyric Video Streaming",
    "link": "https://bravewords.com/news/floor-jansen-launches-new-single-reversed-polarity-official-lyric-video-streaming/",
    "fonte": "BraveWords",
@@ -18673,24 +18715,6 @@
    "link": "https://www.decibelmagazine.com/2026/11/27/thank-satan-its-decibels-blackest-friday-sale-get-20-of-subscriptions-today/",
    "fonte": "Decibel",
    "data": "2026-11-27T13:00:23+00:00"
-  },
-  {
-   "titulo": "Within Temptation announce massive Europe, UK and Latin America dates",
-   "link": "https://www.loudersound.com/bands-artists/concerts-shows/within-temptation-announce-massive-europe-uk-and-latin-america-dates-including-londons-wembley-arena-we-cant-wait-to-light-it-up-again",
-   "fonte": "Metal Hammer",
-   "data": "2026-11-27T10:39:10+00:00"
-  },
-  {
-   "titulo": "Record Store Day Black Friday 2026: The 85 best releases you can possibly buy",
-   "link": "https://www.loudersound.com/music/albums/record-store-day-black-friday-2026-85-best-releases",
-   "fonte": "Metal Hammer",
-   "data": "2026-11-27T10:05:00+00:00"
-  },
-  {
-   "titulo": "Rarities is a half-brilliant set of early material from Ritchie Blackmore's Rainbow",
-   "link": "https://www.loudersound.com/music/albums/ritchie-blackmores-rainbow-rarities",
-   "fonte": "Metal Hammer",
-   "data": "2026-11-27T05:55:00+00:00"
   },
   {
    "titulo": "Track-by-Track: Osyron on Their Self-Titled Album",
@@ -18759,12 +18783,6 @@
    "data": "2026-11-25T16:26:21+00:00"
   },
   {
-   "titulo": "Ak’chamel bring ritualistic psychedelia to Porto in March 2027",
-   "link": "https://www.theblackplanet.org/akchamel-porto-2027/",
-   "fonte": "The Black Planet",
-   "data": "2026-11-25T16:19:56+00:00"
-  },
-  {
    "titulo": "Photos: Saosin, Silent Planet & Like Moths to Flames in Denver, Colorado",
    "link": "https://metalinjection.net/photos/photos-saosin-silent-planet-like-moths-to-flames-in-denver-colorado",
    "fonte": "Metal Injection",
@@ -18789,12 +18807,6 @@
    "data": "2026-11-25T14:16:24+00:00"
   },
   {
-   "titulo": "YOB – Clearing the Path to Ascend",
-   "link": "https://www.decibelmagazine.com/2026/11/24/yob-clearing-the-path-to-ascend/",
-   "fonte": "Decibel",
-   "data": "2026-11-25T02:51:32+00:00"
-  },
-  {
    "titulo": "How Is There No Florida Death Metal on the 'Grand Theft Auto VI' Soundtrack?",
    "link": "https://metalinjection.net/editorials/heavy-takes/gta-6-florida-death-metal",
    "fonte": "Metal Injection",
@@ -18805,18 +18817,6 @@
    "link": "https://metalinjection.net/new-music/mgla-surprise-releases-new-album-traitors-to-the-human-cause",
    "fonte": "Metal Injection",
    "data": "2026-11-24T20:13:36+00:00"
-  },
-  {
-   "titulo": "Photos: Russian Circles and Primitive Man in Colorado",
-   "link": "https://metalinjection.net/photos/photos-russian-circles-and-primitive-man-in-colorado",
-   "fonte": "Metal Injection",
-   "data": "2026-11-24T18:57:31+00:00"
-  },
-  {
-   "titulo": "Evening Bleakness in the West: Wayfarer Breaks Down 'Riders of the Setting Sun' Track by Track",
-   "link": "https://metalinjection.net/interviews/wayfarer-riders-of-the-setting-sun-track-by-track",
-   "fonte": "Metal Injection",
-   "data": "2026-11-24T18:13:51+00:00"
   }
  ]
 }
