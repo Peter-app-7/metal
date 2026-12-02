@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T09:05:00+00:00",
+ "atualizado": "2026-12-02T14:50:55+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
@@ -80,6 +80,7 @@
   "spotify_espera_ate": null
  },
  "avisos": [
+  "MusicBrainz falhou em 7 bandas; ficaram os dados anteriores.",
   "Feeds sem resposta nesta atualização: BraveWords."
  ],
  "bandas": [
@@ -17919,28 +17920,148 @@
  ],
  "noticias": [
   {
+   "titulo": "Video Premiere: Ophiolatry Resurrect “Parricide” in Brutal Live Assault",
+   "link": "https://www.decibelmagazine.com/2026/12/02/video-premiere-ophiolatry-resurrect-parricide-in-brutal-live-assault/",
+   "fonte": "Decibel",
+   "data": "2026-12-02T14:30:32+00:00"
+  },
+  {
+   "titulo": "FIVE FINGER DEATH PUNCH Scores Record-Extending 15th Consecutive No. 1 On Billboard Mainstream Rock Airplay With 'Nails In The Coffin'",
+   "link": "https://blabbermouth.net/news/five-finger-death-punch-scores-record-extending-15th-consecutive-no-1-on-billboard-mainstream-rock-airplay-with-nails-in-the-coffin",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-02T13:40:18+00:00"
+  },
+  {
+   "titulo": "Gargoyl - Sign With Metal Blade Records",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64776",
+   "fonte": "Metal Storm",
+   "data": "2026-12-02T13:25:18+00:00"
+  },
+  {
+   "titulo": "Marillion to release coloured vinyl reissue of Anoraknophobia in December",
+   "link": "https://www.loudersound.com/music/albums/marillion-to-release-coloured-vinyl-reissue-of-anoraknophobia",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-02T13:09:55+00:00"
+  },
+  {
+   "titulo": "CHILDREN OF BODOM Keyboardist JANNE WIRMAN Rules Out New Music Without ALEXI LAIHO: 'This Is All About Celebrating BODOM And ALEXI'",
+   "link": "https://blabbermouth.net/news/children-of-bodom-keyboardist-janne-wirman-rules-out-new-music-without-alexi-laiho-this-is-all-about-celebrating-bodom-and-alexi",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-02T12:55:48+00:00"
+  },
+  {
+   "titulo": "Disguised Malignance - Will Put Out New Album In March",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64775",
+   "fonte": "Metal Storm",
+   "data": "2026-12-02T12:52:12+00:00"
+  },
+  {
+   "titulo": "Mnemocide - Premiere 'Die' Track",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64774",
+   "fonte": "Metal Storm",
+   "data": "2026-12-02T12:50:15+00:00"
+  },
+  {
+   "titulo": "Six Feet Under - Announce European Summer Touring Plan",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64773",
+   "fonte": "Metal Storm",
+   "data": "2026-12-02T12:38:37+00:00"
+  },
+  {
+   "titulo": "Dynazty - Unveil Video For 'Red Herring' Song",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64772",
+   "fonte": "Metal Storm",
+   "data": "2026-12-02T12:33:37+00:00"
+  },
+  {
+   "titulo": "SIX FEET UNDER Announces Summer 2027 European Tour Featuring First U.K. Shows In Over 20 Years",
+   "link": "https://blabbermouth.net/news/six-feet-under-announces-summer-2027-european-tour-featuring-first-u-k-shows-in-over-20-years",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-02T12:29:07+00:00"
+  },
+  {
+   "titulo": "Wolcensmen - Sign To Prophecy Productions",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64771",
+   "fonte": "Metal Storm",
+   "data": "2026-12-02T12:24:50+00:00"
+  },
+  {
+   "titulo": "Sun After Dark - Post New Single",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64770",
+   "fonte": "Metal Storm",
+   "data": "2026-12-02T12:20:49+00:00"
+  },
+  {
+   "titulo": "DEE SNIDER And RIKI RACHTMAN Debate 'Hair Metal' Label On Their 'The Ball' Podcast",
+   "link": "https://blabbermouth.net/news/dee-snider-and-riki-rachtman-debate-hair-metal-label-on-their-the-ball-podcast",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-02T12:15:58+00:00"
+  },
+  {
+   "titulo": "KISS's PAUL STANLEY Calls TAYLOR SWIFT 'An Icon': She Is 'Such A Phenomenon'",
+   "link": "https://blabbermouth.net/news/paul-stanley-calls-taylor-swift-an-icon-she-is-such-a-phenomenon",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-02T12:07:52+00:00"
+  },
+  {
+   "titulo": "HEART's ANN WILSON Shares Positive Health Update Following Surgery For Broken Femur: 'My Body Is Strong And Healing Already'",
+   "link": "https://blabbermouth.net/news/hearts-ann-wilson-shares-positive-health-update-following-surgery-for-broken-femur-my-body-is-strong-and-healing-already",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-02T11:53:12+00:00"
+  },
+  {
+   "titulo": "Guns N’ Roses, Depeche Mode and Queens Of The Stone Age members to appear at late Screaming Trees frontman Mark Lanegan tribute show next month",
+   "link": "https://www.loudersound.com/news/guns-n-roses-depeche-mode-queens-of-the-stone-age-members-mark-lanegan-tribute-show-january-2027-screaming-trees",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-02T11:51:36+00:00"
+  },
+  {
+   "titulo": "Impurity - Sophomore Record On The Way",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64769",
+   "fonte": "Metal Storm",
+   "data": "2026-12-02T11:18:25+00:00"
+  },
+  {
+   "titulo": "Castle Rat - European Tour Dates Confirmed",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64768",
+   "fonte": "Metal Storm",
+   "data": "2026-12-02T11:13:13+00:00"
+  },
+  {
+   "titulo": "Lucifuge - Release 'Sovereignity Of The Mortal Flesh' Track",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64767",
+   "fonte": "Metal Storm",
+   "data": "2026-12-02T11:09:36+00:00"
+  },
+  {
+   "titulo": "Jim Root reveals biggest change Slipknot are making on new album: “we’ve never really done that before to this extent”",
+   "link": "https://www.loudersound.com/news/jim-root-reveals-biggest-change-new-slipknot-album-2026",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-02T10:59:24+00:00"
+  },
+  {
+   "titulo": "The Temperance Movement are back, but the journey hasn't been easy",
+   "link": "https://www.loudersound.com/bands-artists/the-temperance-movement-new-promise-land-incorporated-interview",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-02T10:05:00+00:00"
+  },
+  {
+   "titulo": "Britrock survivors Feeder look back on the album that started it all",
+   "link": "https://www.loudersound.com/bands-artists/feeder-polythene-london-shows",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-02T09:05:00+00:00"
+  },
+  {
    "titulo": "Ingested - Announce New Vocalist",
    "link": "https://metalstorm.net/events/news_comments.php?news_id=64766",
    "fonte": "Metal Storm",
    "data": "2026-12-02T08:04:22+00:00"
   },
   {
-   "titulo": "DEE SNIDER And RIKI RACHTMAN Debate 'Hair Metal' Label On Their 'The Ball' Podcast",
-   "link": "https://blabbermouth.net/news/dee-snider-and-riki-rachtman-debate-hair-metal-label-on-their-the-ball-podcast",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-02T06:32:58+00:00"
-  },
-  {
    "titulo": "DAYSEEKER Announces March/April 2027 'Creature In The Black Night' North American Tour",
    "link": "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
    "fonte": "Blabbermouth",
    "data": "2026-12-02T06:24:20+00:00"
-  },
-  {
-   "titulo": "HEART's ANN WILSON Shares Positive Health Update Following Surgery For Broken Femur: 'My Body Is Strong And Healing Already'",
-   "link": "https://blabbermouth.net/news/hearts-ann-wilson-shares-positive-health-update-following-surgery-for-broken-femur-my-body-is-strong-and-healing-already",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-02T06:12:10+00:00"
   },
   {
    "titulo": "Yes’ Jon Davison on returning to bass in memory of Moody Blues’ John Lodge, his father-in-law",
@@ -18037,12 +18158,6 @@
    "link": "https://metalinjection.net/lists/best-metal-albums-2026",
    "fonte": "Metal Injection",
    "data": "2026-12-01T19:13:27+00:00"
-  },
-  {
-   "titulo": "KISS's PAUL STANLEY Calls TAYLOR SWIFT 'An Icon': She Is 'Such A Phenomenon'",
-   "link": "https://blabbermouth.net/news/paul-stanley-calls-taylor-swift-an-icon-she-is-such-a-phenomenon",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-01T19:12:43+00:00"
   },
   {
    "titulo": "Listen: Rising Alt-Metal Unit Tropic Gold Drop New Single “Crocodile Tears”",
@@ -18153,24 +18268,6 @@
    "data": "2026-12-01T16:30:17+00:00"
   },
   {
-   "titulo": "Krisiun - Join Forces With Napalm Records",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64758",
-   "fonte": "Metal Storm",
-   "data": "2026-12-01T16:23:24+00:00"
-  },
-  {
-   "titulo": "Avslut - Unleash 'Death Of Hope' Track",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64757",
-   "fonte": "Metal Storm",
-   "data": "2026-12-01T16:19:50+00:00"
-  },
-  {
-   "titulo": "The Canyon Observer - Releasing Fourth Album Next Month",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64756",
-   "fonte": "Metal Storm",
-   "data": "2026-12-01T16:10:19+00:00"
-  },
-  {
    "titulo": "Watch: Fear Factory Plays Through 'Demanufacture' and 'Obsolete' In Full in New Pro-Shot Footage",
    "link": "https://metalinjection.net/news/fear-factory-whisky-a-go-go-demanufacture-obsolete-pro-shot-footage",
    "fonte": "Metal Injection",
@@ -18181,12 +18278,6 @@
    "link": "https://blabbermouth.net/news/avantasias-the-scarecrow-album-to-be-reissued-with-two-bonus-discs-containing-previously-unreleased-material",
    "fonte": "Blabbermouth",
    "data": "2026-12-01T16:00:41+00:00"
-  },
-  {
-   "titulo": "Embodiet Torment - Deliver New Single",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64755",
-   "fonte": "Metal Storm",
-   "data": "2026-12-01T15:58:20+00:00"
   },
   {
    "titulo": "President Announces 2027 Headlining Tour",
@@ -18273,12 +18364,6 @@
    "data": "2026-12-01T12:10:26+00:00"
   },
   {
-   "titulo": "Entwine - Reform, Confirm Summer 2027 Shows",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64753",
-   "fonte": "Metal Storm",
-   "data": "2026-12-01T10:12:52+00:00"
-  },
-  {
    "titulo": "W.A.S.P. announce UK leg of 1984 to Headless tour with KK's Priest",
    "link": "https://www.loudersound.com/bands-artists/concerts-shows/wasp-announce-uk-leg-of-1984-to-headless-tour",
    "fonte": "Metal Hammer",
@@ -18301,12 +18386,6 @@
    "link": "https://www.loudersound.com/bands-artists/concerts-shows/dream-theater-announce-an-evening-with-european-tour-for-2027",
    "fonte": "Metal Hammer",
    "data": "2026-12-01T08:57:00+00:00"
-  },
-  {
-   "titulo": "Dream Theater - Announce 2027 European Tour",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64754",
-   "fonte": "Metal Storm",
-   "data": "2026-12-01T08:31:46+00:00"
   },
   {
    "titulo": "Heart's Ann Wilson cancels upcoming shows after breaking leg",
@@ -18363,34 +18442,16 @@
    "data": "2026-11-30T21:00:00+00:00"
   },
   {
-   "titulo": "Prong - Confirm Extensive European Summer Tour",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64751",
-   "fonte": "Metal Storm",
-   "data": "2026-11-30T20:56:16+00:00"
-  },
-  {
    "titulo": "Louder Than Life Announces 2027 Festival Dates",
    "link": "https://metalinjection.net/tour-dates/festivals/louder-than-life-announces-2027-festival-dates",
    "fonte": "Metal Injection",
    "data": "2026-11-30T20:51:25+00:00"
   },
   {
-   "titulo": "Outre-Tombe - Drop 'Evisceratombe' Song",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64750",
-   "fonte": "Metal Storm",
-   "data": "2026-11-30T20:50:15+00:00"
-  },
-  {
    "titulo": "MISS MAY I's LEVI BENTON Opens Up About Therapy-Like Writing Behind 'No Place For Me', New Guitarist And Signing With SOLID STATE RECORDS",
    "link": "https://blabbermouth.net/news/miss-may-is-levi-benton-opens-up-about-therapy-like-writing-behind-no-place-for-me-new-guitarist-and-signing-with-solid-state-records",
    "fonte": "Blabbermouth",
    "data": "2026-11-30T20:47:07+00:00"
-  },
-  {
-   "titulo": "Nuki - New Record Coming Out Soon",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64749",
-   "fonte": "Metal Storm",
-   "data": "2026-11-30T20:44:27+00:00"
   },
   {
    "titulo": "GRAHAM BONNET On Recording 'The Fifth Force Of Nature' Duet With IRON MAIDEN's BRUCE DICKINSON: 'He's Got A Great Voice'",
@@ -18409,12 +18470,6 @@
    "link": "https://blabbermouth.net/news/beartooths-caleb-shomo-opens-up-about-emotionally-heavy-making-of-pure-ecstasy-and-why-he-finally-stepped-out-of-the-studio-drivers-seat",
    "fonte": "Blabbermouth",
    "data": "2026-11-30T19:02:11+00:00"
-  },
-  {
-   "titulo": "NAPALM DEATH Frontman MARK 'BARNEY' GREENWAY Slams Artificial Intelligence And Shares Advice For Young Hardcore And Grindcore Bands",
-   "link": "https://blabbermouth.net/news/napalm-death-frontman-mark-barney-greenway-slams-artificial-intelligence-and-shares-advice-for-young-hardcore-and-grindcore-bands",
-   "fonte": "Blabbermouth",
-   "data": "2026-11-30T18:28:37+00:00"
   },
   {
    "titulo": "QOTSA Josh Homme names which Misfits album shaped his musical path",
@@ -18459,12 +18514,6 @@
    "data": "2026-11-30T16:50:09+00:00"
   },
   {
-   "titulo": "Ex-NIGHTWISH Bassist/Vocalist MARKO HIETALA Explains Why Finnish Metal Thrives, Reveals Plans For New Solo And TAROT Music",
-   "link": "https://blabbermouth.net/news/ex-nightwish-bassist-vocalist-marko-hietala-explains-why-finnish-metal-thrives-reveals-plans-for-new-solo-and-tarot-music",
-   "fonte": "Blabbermouth",
-   "data": "2026-11-30T16:46:10+00:00"
-  },
-  {
    "titulo": "Besta: Social criticism as raw sonic aggression",
    "link": "https://www.theblackplanet.org/besta-maus-habitos-live/",
    "fonte": "The Black Planet",
@@ -18475,12 +18524,6 @@
    "link": "https://www.loudersound.com/bands-artists/henry-rollins-bad-brains",
    "fonte": "Metal Hammer",
    "data": "2026-11-30T16:00:00+00:00"
-  },
-  {
-   "titulo": "EPICA Celebrates 25 Years With Limited-Edition Vinyl Box Set 'Evolution'",
-   "link": "https://blabbermouth.net/news/epica-celebrates-25-years-with-limited-edition-vinyl-box-set-evolution",
-   "fonte": "Blabbermouth",
-   "data": "2026-11-30T15:46:15+00:00"
   },
   {
    "titulo": "Suicide Silence Address Chris Garza's Departure: \"He Will Always Be a Brother to Us\"",
@@ -18501,12 +18544,6 @@
    "data": "2026-11-30T12:00:00+00:00"
   },
   {
-   "titulo": "Klone - Release New Track And Video",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64748",
-   "fonte": "Metal Storm",
-   "data": "2026-11-30T11:23:11+00:00"
-  },
-  {
    "titulo": "Smashing Pumpkins announce Rats In A Cage European tour",
    "link": "https://www.loudersound.com/bands-artists/smashing-pumpkins-uk-tour",
    "fonte": "Metal Hammer",
@@ -18519,24 +18556,6 @@
    "data": "2026-11-30T10:31:44+00:00"
   },
   {
-   "titulo": "Nine Mick Ronson albums you should definitely listen to... and one to avoid",
-   "link": "https://www.loudersound.com/music/albums/mick-ronson-best-albums",
-   "fonte": "Metal Hammer",
-   "data": "2026-11-30T09:17:11+00:00"
-  },
-  {
-   "titulo": "John Mitchell on his 11-year, six-album concept project about a stranded astronaut",
-   "link": "https://www.loudersound.com/bands-artists/john-mitchell-lonely-robot-an-ending-interview",
-   "fonte": "Metal Hammer",
-   "data": "2026-11-30T09:00:00+00:00"
-  },
-  {
-   "titulo": "Classic Rock Tracks Of The Week: November 30, 2026",
-   "link": "https://www.loudersound.com/music/tracks-singles/classic-rock-tracks-of-the-week-november-30-2026",
-   "fonte": "Metal Hammer",
-   "data": "2026-11-30T07:59:16+00:00"
-  },
-  {
    "titulo": "SAVE UP TO 75% OFF During Decibel’s Cyber Monday Blowout! SALE ENDS TONIGHT!",
    "link": "https://www.decibelmagazine.com/2026/11/30/save-up-to-75-off-during-decibels-cyber-monday-blowout-sale-ends-tonight/",
    "fonte": "Decibel",
@@ -18547,12 +18566,6 @@
    "link": "https://bravewords.com/news/becky-baldwin-says-that-tony-iommi-wanted-geezer-butler-on-his-solo-album-any-fan-of-black-sabbath-would-want-to-see-the-pairing-of-tony-and-geezer/",
    "fonte": "BraveWords",
    "data": "2026-11-29T19:00:59+00:00"
-  },
-  {
-   "titulo": "Linkin Park quiz: How much do you actually know?",
-   "link": "https://www.loudersound.com/culture/quiz/linkin-park-quiz",
-   "fonte": "Metal Hammer",
-   "data": "2026-11-29T18:00:00+00:00"
   },
   {
    "titulo": "The Death Metal Legend Who Was Almost Blown Up For Being Kind Of A Jerk",
@@ -18571,12 +18584,6 @@
    "link": "https://metalinjection.net/news/mastodon-brann-dailor-open-heart-surgery-aortic-aneurysm",
    "fonte": "Metal Injection",
    "data": "2026-11-29T17:09:56+00:00"
-  },
-  {
-   "titulo": "Mastodon drummer Brann Dailor recovering from open heart surgery",
-   "link": "https://www.loudersound.com/bands-artists/it-could-have-taken-me-on-stage-one-evening-and-i-wouldnt-have-known-anything-about-it-mastodon-drummer-brann-dailor-recovering-from-open-heart-surgery",
-   "fonte": "Metal Hammer",
-   "data": "2026-11-29T15:10:47+00:00"
   },
   {
    "titulo": "PINK FLOYD Legend DAVID GILMOUR Shares “I Put A Spell On You” Live BBC Peformance Featuring Vocalist MICA PARIS From November 2001",
@@ -18793,12 +18800,6 @@
    "link": "https://www.decibelmagazine.com/2026/11/26/track-by-track-osyron-on-their-self-titled-album/",
    "fonte": "Decibel",
    "data": "2026-11-26T17:00:23+00:00"
-  },
-  {
-   "titulo": "Full Album Stream: Arms’ I Wish You Were Down Here With Me",
-   "link": "https://www.decibelmagazine.com/2026/11/26/full-album-stream-arms-i-wish-you-were-down-here-with-me/",
-   "fonte": "Decibel",
-   "data": "2026-11-26T14:30:07+00:00"
   },
   {
    "titulo": "SonicBlast Fest announces Fu Manchu for 15th Anniversary",
