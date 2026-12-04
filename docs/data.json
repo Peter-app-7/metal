@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T20:34:43+00:00",
+ "atualizado": "2026-12-04T01:31:55+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
@@ -7,7 +7,7 @@
   "agenda": {
    "estado": "ok",
    "linhas": 124,
-   "futuras": 110,
+   "futuras": 109,
    "rejeitadas": [],
    "quase": [
     {
@@ -54,7 +54,7 @@
    {
     "nome": "MetalSucks",
     "ok": true,
-    "artigos": 8
+    "artigos": 9
    },
    {
     "nome": "Decibel",
@@ -2314,14 +2314,6 @@
      "spotify": "https://open.spotify.com/search/In%20Flames%20Hell%20Is%20Overcrowded%20and%20Heaven%E2%80%99s%20Full%20of%20Sinners"
     },
     {
-     "id": "7f7add3e-03b9-40d5-9e63-0185b0b2633a",
-     "titulo": "Clayman (20th Anniversary Edition)",
-     "tipo": "Álbum",
-     "data": "2020-08-28",
-     "capa": "https://coverartarchive.org/release-group/7f7add3e-03b9-40d5-9e63-0185b0b2633a/front-250",
-     "spotify": "https://open.spotify.com/search/In%20Flames%20Clayman%20%2820th%20Anniversary%20Edition%29"
-    },
-    {
      "id": "7e0715f1-af66-4409-b3bf-768192566ec4",
      "titulo": "Clayman 2020",
      "tipo": "EP",
@@ -2376,6 +2368,14 @@
      "data": "2011-06-15",
      "capa": "https://coverartarchive.org/release-group/beca80fc-a3a4-499f-afcd-8c8a87be2155/front-250",
      "spotify": "https://open.spotify.com/search/In%20Flames%20Sounds%20of%20a%20Playground%20Fading"
+    },
+    {
+     "id": "0c259526-5c0d-3f36-9171-04eae5045ffe",
+     "titulo": "A Sense of Purpose",
+     "tipo": "Álbum",
+     "data": "2008-03-26",
+     "capa": "https://coverartarchive.org/release-group/0c259526-5c0d-3f36-9171-04eae5045ffe/front-250",
+     "spotify": "https://open.spotify.com/search/In%20Flames%20A%20Sense%20of%20Purpose"
     }
    ]
   },
@@ -5718,6 +5718,14 @@
    "categoria": "Death",
    "spotify": "https://open.spotify.com/artist/2qvK5iLLoDV5mJeAvh5uka",
    "lancamentos": [
+    {
+     "id": "8b29a96d-39f5-4dfa-8774-aaa6196cf88d",
+     "titulo": "The Sum of Us",
+     "tipo": "Álbum",
+     "data": "2027-02-19",
+     "capa": "https://coverartarchive.org/release-group/8b29a96d-39f5-4dfa-8774-aaa6196cf88d/front-250",
+     "spotify": "https://open.spotify.com/search/The%20Halo%20Effect%20The%20Sum%20of%20Us"
+    },
     {
      "id": "c4d3bafe-7a9e-455d-a8cc-0147519e9b91",
      "titulo": "We Are Shadows",
@@ -13924,6 +13932,14 @@
    "spotify": "https://open.spotify.com/artist/3tS2n2PiBzG8Mr8nCfLIJy",
    "lancamentos": [
     {
+     "id": "7a9412e9-0f1f-4cf4-bca0-57ad08ef4d59",
+     "titulo": "Defiant Resurrection",
+     "tipo": "Álbum",
+     "data": "2027-04-23",
+     "capa": "https://coverartarchive.org/release-group/7a9412e9-0f1f-4cf4-bca0-57ad08ef4d59/front-250",
+     "spotify": "https://open.spotify.com/search/Legion%20Of%20The%20Damned%20Defiant%20Resurrection"
+    },
+    {
      "id": "5f92cd11-4369-4aa0-afbc-9bc8cd692c09",
      "titulo": "The Poison Chalice",
      "tipo": "Álbum",
@@ -13994,14 +14010,6 @@
      "data": "2007-01-05",
      "capa": "https://coverartarchive.org/release-group/9ec2480f-3116-311e-ad48-23f6aab64af8/front-250",
      "spotify": "https://open.spotify.com/search/Legion%20Of%20The%20Damned%20Sons%20of%20the%20Jackal"
-    },
-    {
-     "id": "3e1c6838-2d03-35c9-90c1-598c21dfbe32",
-     "titulo": "Malevolent Rapture",
-     "tipo": "Álbum",
-     "data": "2005-11-23",
-     "capa": "https://coverartarchive.org/release-group/3e1c6838-2d03-35c9-90c1-598c21dfbe32/front-250",
-     "spotify": "https://open.spotify.com/search/Legion%20Of%20The%20Damned%20Malevolent%20Rapture"
     }
    ]
   },
@@ -17919,6 +17927,408 @@
  ],
  "noticias": [
   {
+   "titulo": "MARTY FRIEDMAN Shares Update On Follow-Up To 'Drama', Explains How He Chooses His Next Creative Projects",
+   "link": "https://blabbermouth.net/news/marty-friedman-shares-update-on-follow-up-to-drama-explains-how-he-chooses-his-next-creative-projects",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-03T22:38:53+00:00"
+  },
+  {
+   "titulo": "NICKELBACK's MIKE KROEGER Reflects On Classic Thrash And How METALLICA's 'Black Album' 'Changed Everything' For Him",
+   "link": "https://blabbermouth.net/news/nickelbacks-mike-kroeger-reflects-on-classic-thrash-and-how-metallicas-black-album-changed-everything-for-him",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-03T22:08:59+00:00"
+  },
+  {
+   "titulo": "SKID ROW Goes Behind The Scenes Of Recording THE WHO's 'Won't Get Fooled Again' With New Frontman JUSTIN SARGENT",
+   "link": "https://blabbermouth.net/news/skid-row-goes-behind-the-scenes-of-recording-the-whos-wont-get-fooled-again-with-new-frontman-justin-sargent",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-03T20:48:37+00:00"
+  },
+  {
+   "titulo": "Textures - Announce New European Tour Dates",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64793",
+   "fonte": "Metal Storm",
+   "data": "2026-12-03T20:30:48+00:00"
+  },
+  {
+   "titulo": "Hear Ingested's New \"Concrete Casket,\" First With New Vocalist",
+   "link": "https://metalinjection.net/new-music/hear-ingesteds-new-concrete-casket-first-with-new-vocalist",
+   "fonte": "Metal Injection",
+   "data": "2026-12-03T20:30:37+00:00"
+  },
+  {
+   "titulo": "Vorga - Drop New Single",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64792",
+   "fonte": "Metal Storm",
+   "data": "2026-12-03T20:21:13+00:00"
+  },
+  {
+   "titulo": "The Halo Effect - Third Studio Album Due In February",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64791",
+   "fonte": "Metal Storm",
+   "data": "2026-12-03T20:12:18+00:00"
+  },
+  {
+   "titulo": "BRUCE DICKINSON Says 'There's No New IRON MAIDEN Album On The Horizon' As He Readies Cinematic Solo LP 'PsychoGod'",
+   "link": "https://blabbermouth.net/news/bruce-dickinson-says-theres-no-new-iron-maiden-album-on-the-horizon-as-he-readies-cinematic-solo-lp-psychogod",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-03T20:05:24+00:00"
+  },
+  {
+   "titulo": "One of the Hottest Dudes in Metal Now Has His Own Haircare Line",
+   "link": "https://metalinjection.net/news/imminence-harald-barrett-launches-haircare-line",
+   "fonte": "Metal Injection",
+   "data": "2026-12-03T20:05:00+00:00"
+  },
+  {
+   "titulo": "Video Premiere: Diabolus Incarnate – “Designed to Fail”",
+   "link": "https://www.decibelmagazine.com/2026/12/03/video-premiere-diabolus-incarnate-designed-to-fail/",
+   "fonte": "Decibel",
+   "data": "2026-12-03T20:00:45+00:00"
+  },
+  {
+   "titulo": "Gates Of Ishtar - 'Still Life' Track Unveiled",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64790",
+   "fonte": "Metal Storm",
+   "data": "2026-12-03T19:57:44+00:00"
+  },
+  {
+   "titulo": "Mantar - Confirm 2027 European Tour",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64789",
+   "fonte": "Metal Storm",
+   "data": "2026-12-03T19:44:25+00:00"
+  },
+  {
+   "titulo": "Charlotte Wessels - Premieres New Song",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64788",
+   "fonte": "Metal Storm",
+   "data": "2026-12-03T19:36:11+00:00"
+  },
+  {
+   "titulo": "Calva Louise Travel Back to the 1600s in Harpsichord-Laced New Single \"Chains\"",
+   "link": "https://metalinjection.net/new-music/calva-louise-single-chains",
+   "fonte": "Metal Injection",
+   "data": "2026-12-03T19:34:41+00:00"
+  },
+  {
+   "titulo": "DAVID REECE On Reuniting Onstage With ACCEPT's WOLF HOFFMANN After 37 Years: 'I've Come Full Circle'",
+   "link": "https://blabbermouth.net/news/david-reece-on-reuniting-onstage-with-accepts-wolf-hoffmann-after-37-years-ive-come-full-circle",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-03T19:12:47+00:00"
+  },
+  {
+   "titulo": "Woman injured by smashed guitar at Wildhearts show speaks out",
+   "link": "https://www.loudersound.com/bands-artists/woman-injured-by-smashed-guitar-at-wildhearts-show-speaks-out",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-03T19:10:07+00:00"
+  },
+  {
+   "titulo": "Lorna Shore's Will Ramos Got a Tattoo of His Own Face on the Back of His Head",
+   "link": "https://metalinjection.net/news/lorna-shore-will-ramos-face-tattoo",
+   "fonte": "Metal Injection",
+   "data": "2026-12-03T19:08:50+00:00"
+  },
+  {
+   "titulo": "Watch: Ozzy Osbourne’s “Mama, I’m Coming Home” Back to the Beginning Performance Released for His Birthday",
+   "link": "https://metalinjection.net/news/ozzy-osbourne-final-mama-coming-home-performance",
+   "fonte": "Metal Injection",
+   "data": "2026-12-03T18:58:55+00:00"
+  },
+  {
+   "titulo": "Archival 1977-1979 Demos From GEORGE LYNCH's Pre-DOKKEN Band XCITER Set For Ultra-Limited Vinyl Release",
+   "link": "https://blabbermouth.net/news/archival-1977-1979-demos-from-george-lynchs-pre-dokken-band-xciter-set-for-ultra-limited-vinyl-release",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-03T18:30:17+00:00"
+  },
+  {
+   "titulo": "The Halo Effect Announces New Album ‘The Sum of Us,’ Hear Lead Single",
+   "link": "https://metalinjection.net/new-music/the-halo-effect-announces-new-album-the-sum-of-us-hear-lead-single",
+   "fonte": "Metal Injection",
+   "data": "2026-12-03T18:24:26+00:00"
+  },
+  {
+   "titulo": "Sold-Out 2026 'Bowl For Ronnie' Celebrity Bowling Party Raises Over $110,000 For RONNIE JAMES DIO 'Stand Up And Shout Cancer Fund'",
+   "link": "https://blabbermouth.net/news/sold-out-2026-bowl-for-ronnie-celebrity-bowling-party-raises-over-110000-for-ronnie-james-dio-stand-up-and-shout-cancer-fund",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-03T18:05:17+00:00"
+  },
+  {
+   "titulo": "SWR Barroselas Metalfest announces complete line-up for 2027",
+   "link": "https://www.theblackplanet.org/swr-2027-complete-line-up/",
+   "fonte": "The Black Planet",
+   "data": "2026-12-03T17:59:58+00:00"
+  },
+  {
+   "titulo": "EYEHATEGOD Has Eight Songs Written For Follow-Up To 'A History Of Nomadic Behavior', Late 2027 Release Expected",
+   "link": "https://blabbermouth.net/news/eyehategod-has-eight-songs-written-for-follow-up-to-a-history-of-nomadic-behavior-late-2027-release-expected",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-03T17:37:00+00:00"
+  },
+  {
+   "titulo": "Watch: Hanabie. Has a \"Perfect Matcha Day\" In Their New Video",
+   "link": "https://metalinjection.net/new-music/watch-hanabie-has-a-perfect-matcha-day-in-their-new-video",
+   "fonte": "Metal Injection",
+   "data": "2026-12-03T17:31:10+00:00"
+  },
+  {
+   "titulo": "Photos: DragonForce, Enisferum, Rhapsody of Fire in Montreal",
+   "link": "https://metalinjection.net/photos/photos-dragonforce-enisferum-rhapsody-of-fire",
+   "fonte": "Metal Injection",
+   "data": "2026-12-03T17:14:25+00:00"
+  },
+  {
+   "titulo": "If your favourite band shared their Spotify Wrapped, you can figure out how much they earned",
+   "link": "https://www.loudersound.com/tech/spotify-wrapped-royalties",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-03T17:05:00+00:00"
+  },
+  {
+   "titulo": "Dayseeker Drops New Saxophone-Filled “Bloodlust” Remix Featuring Gabi Rose",
+   "link": "https://metalinjection.net/new-music/dayseeker-reimagined-bloodlust-gabi-rose-saxophone",
+   "fonte": "Metal Injection",
+   "data": "2026-12-03T16:40:13+00:00"
+  },
+  {
+   "titulo": "Canada's Largest Rock And Metal Music Festival ORO Set For Summer 2027: More Than 100 Artists To Perform",
+   "link": "https://blabbermouth.net/news/canadas-largest-rock-and-metal-music-festival-oro-set-for-summer-2027-more-than-100-artists-to-perform",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-03T16:30:09+00:00"
+  },
+  {
+   "titulo": "Watch OZZY OSBOURNE's Emotional 'Mama, I'm Coming Home' Performance From Final 'Back To The Beginning' Concert",
+   "link": "https://blabbermouth.net/news/watch-ozzy-osbournes-emotional-mama-im-coming-home-performance-from-final-back-to-the-beginning-concert",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-03T16:05:00+00:00"
+  },
+  {
+   "titulo": "Interview: Company of Serpents on Their East Coast Run, Grief on the Stage, and Decibel’s Metal & Beer Fest",
+   "link": "https://www.decibelmagazine.com/2026/12/03/interview-company-of-serpents-on-their-east-coast-run-grief-on-the-stage-and-decibels-metal-beer-fest/",
+   "fonte": "Decibel",
+   "data": "2026-12-03T16:00:22+00:00"
+  },
+  {
+   "titulo": "THE HALO EFFECT Announces Third Album 'The Sum Of Us', Unveils New Single 'Mechanism Of Loss'",
+   "link": "https://blabbermouth.net/news/the-halo-effect-announces-third-album-the-sum-of-us-unveils-new-single-mechanism-of-loss",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-03T15:35:56+00:00"
+  },
+  {
+   "titulo": "Danny Wimmer Presents Announces Oro Open Air Festival, First Canadian Event",
+   "link": "https://metalinjection.net/tour-dates/festivals/danny-wimmer-presents-oro-open-air-festival-canada",
+   "fonte": "Metal Injection",
+   "data": "2026-12-03T15:28:55+00:00"
+  },
+  {
+   "titulo": "New 100,000-capacity rock/metal festival Oro Open Air to launch in Canada next summer",
+   "link": "https://www.loudersound.com/news/new-canadian-metal-festival-oro-open-air-to-launch-summer-2027",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-03T15:14:29+00:00"
+  },
+  {
+   "titulo": "Watch Ozzy Osbourne’s emotional Mama, I’m Coming Home performance from final show Back To The Beginning",
+   "link": "https://www.loudersound.com/news/ozzy-osbourne-mama-im-coming-home-back-to-the-beginning-performance-released-tony-iommi-pays-tribute-black-sabbath",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-03T15:00:00+00:00"
+  },
+  {
+   "titulo": "DEVILDRIVER Frontman DEZ FAFARA Clarifies Non-Cancerous Salivary Gland Tumor Diagnosis, Opens Up About Near-Death Long COVID Battle",
+   "link": "https://blabbermouth.net/news/devildriver-frontman-dez-fafara-clarifies-non-cancerous-salivary-gland-tumor-diagnosis-opens-up-about-near-death-long-covid-battle",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-03T14:52:45+00:00"
+  },
+  {
+   "titulo": "Mastodon Releases Cover of Black Sabbath's 'Supernaut' in Honor of Ozzy Osbourne",
+   "link": "https://metalinjection.net/new-music/mastodon-black-sabbath-cover-supernaut",
+   "fonte": "Metal Injection",
+   "data": "2026-12-03T14:37:15+00:00"
+  },
+  {
+   "titulo": "VANDENBERG Parts Ways With Vocalist MATS LEVÉN, Recruits TYKETTO's DANNY VAUGHN",
+   "link": "https://blabbermouth.net/news/vandenberg-parts-ways-with-vocalist-mats-leven-recruits-tykettos-danny-vaughn",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-03T14:05:00+00:00"
+  },
+  {
+   "titulo": "THIS WEEKEND! Decibel Magazine Metal & Beer Fest Returns to Denver! Get Your Tickets NOW! SET TIMES INCLUDED HERE!",
+   "link": "https://www.decibelmagazine.com/2026/12/03/this-weekend-decibel-magazine-metal-beer-fest-returns-to-denver-get-your-tickets-now-set-times-included/",
+   "fonte": "Decibel",
+   "data": "2026-12-03T14:00:46+00:00"
+  },
+  {
+   "titulo": "Pink Floyd release unheard version of Dogs to mark 50 years since inflatable pig Algie floated free over London: “Fighter jets scrambled. Flights were cancelled. An international incident was in the offing”",
+   "link": "https://www.loudersound.com/music/albums/pink-floyd-animals-50-dogs-inflatable-pig-algie",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-03T14:00:00+00:00"
+  },
+  {
+   "titulo": "FLOOR JANSEN: 'I Can Understand That Me Parting Ways With NIGHTWISH Was A Shock' For Fans",
+   "link": "https://blabbermouth.net/news/floor-jansen-i-can-understand-that-me-parting-ways-with-nightwish-was-a-shock-for-fans",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-03T13:36:09+00:00"
+  },
+  {
+   "titulo": "Vestige - Announce Full Length Release",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64787",
+   "fonte": "Metal Storm",
+   "data": "2026-12-03T13:16:24+00:00"
+  },
+  {
+   "titulo": "MESHUGGAH's TOMAS HAAKE Says Bassist DICK LÖVGREN Has Been Coming Up With 'Mind-Boggling' Ideas For Potential 10th Album",
+   "link": "https://blabbermouth.net/news/meshuggahs-tomas-haake-says-bassist-dick-lovgren-has-been-coming-up-with-mind-boggling-ideas-for-potential-10th-album",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-03T12:56:07+00:00"
+  },
+  {
+   "titulo": "Power Trip - To Tour North America With Nails Next Spring",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64786",
+   "fonte": "Metal Storm",
+   "data": "2026-12-03T12:44:35+00:00"
+  },
+  {
+   "titulo": "STEVE LUKATHER Says ALEX VAN HALEN Is 'Stepping On The Gas' On Unreleased VAN HALEN Vault Project: 'These Are Completed Tracks With Live Solos That Are Insane'",
+   "link": "https://blabbermouth.net/news/steve-lukather-says-alex-van-halen-is-stepping-on-the-gas-on-unreleased-van-halen-vault-project-these-are-completed-tracks-with-live-solos-that-are-insane",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-03T12:26:44+00:00"
+  },
+  {
+   "titulo": "Blink-182 and Nixon celebrate landmark album Take Off Your Pants and Jacket with a new limited-edition silver watch drop",
+   "link": "https://www.loudersound.com/culture/merchandise/blink-182-and-nixon-celebrate-landmark-album-take-off-your-pants-and-jacket",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-03T12:15:35+00:00"
+  },
+  {
+   "titulo": "MASTODON Releases Studio Cover Of BLACK SABBATH's 'Supernaut' In Honor Of OZZY OSBOURNE's Birthday",
+   "link": "https://blabbermouth.net/news/mastodon-releases-studio-cover-of-black-sabbaths-supernaut-in-honor-of-ozzy-osbournes-birthday",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-03T12:11:02+00:00"
+  },
+  {
+   "titulo": "Viscera - Debut 'Horror Has A Face' Single",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64785",
+   "fonte": "Metal Storm",
+   "data": "2026-12-03T11:38:55+00:00"
+  },
+  {
+   "titulo": "Fuath - Call It Quits",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64765",
+   "fonte": "Metal Storm",
+   "data": "2026-12-03T11:26:44+00:00"
+  },
+  {
+   "titulo": "Defect - Detail Forthcoming Studio Record",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64784",
+   "fonte": "Metal Storm",
+   "data": "2026-12-03T11:18:22+00:00"
+  },
+  {
+   "titulo": "Rock icon, reality TV star, national treasure: Every Ozzy Osbourne solo album ranked",
+   "link": "https://www.loudersound.com/features/every-ozzy-osbourne-solo-album-ranked-worst-to-best",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-03T11:15:33+00:00"
+  },
+  {
+   "titulo": "Steven Wilson’s ghost story for Christmas: “It scared the bejesus out of me”",
+   "link": "https://www.loudersound.com/bands-artists/steven-wilson-chinnery-ghost-photo",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-03T11:00:00+00:00"
+  },
+  {
+   "titulo": "Mastodon release Black Sabbath cover on what would have been Ozzy Osbourne’s 78th birthday",
+   "link": "https://www.loudersound.com/news/mastodon-stream-black-sabbath-supernaut-studio-cover-2026",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-03T10:19:29+00:00"
+  },
+  {
+   "titulo": "How Diamond Head blew it: Bagpipes, pork pies, the Grim Reaper and a case of the shingles",
+   "link": "https://www.loudersound.com/bands-artists/how-diamond-head-blew-it-bagpipes-pork-pies-the-grim-reaper-and-a-case-of-the-shingles-it-was-our-biggest-ever-gig-and-it-turned-into-a-nightmare-it-looked-ridiculous",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-03T10:00:00+00:00"
+  },
+  {
+   "titulo": "Mastodon - Present Cover Of Black Sabbath's Song 'Supernaut'",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64783",
+   "fonte": "Metal Storm",
+   "data": "2026-12-03T08:05:43+00:00"
+  },
+  {
+   "titulo": "Windhand - Announce Headlining US Tour",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64782",
+   "fonte": "Metal Storm",
+   "data": "2026-12-03T07:51:44+00:00"
+  },
+  {
+   "titulo": "Serpent Corpse - Unleash New Track",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64781",
+   "fonte": "Metal Storm",
+   "data": "2026-12-03T07:43:07+00:00"
+  },
+  {
+   "titulo": "Loudblast - Frédéric Leclercq Leaves The Band",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64763",
+   "fonte": "Metal Storm",
+   "data": "2026-12-03T07:38:54+00:00"
+  },
+  {
+   "titulo": "Tom Morello: My wild stories of Lemmy, Gene Simmons, Joan Baez, Jack Black and more",
+   "link": "https://www.loudersound.com/bands-artists/tom-morello-my-wild-stories-of-lemmy-nuno-bettencourt-gene-simmons-bruce-springsteen-neil-young-vince-vaughn-joan-baez-jack-black-and-more",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-03T06:12:54+00:00"
+  },
+  {
+   "titulo": "Amon Amarth headline Z! Live 2027 in their only Spanish festival appearance",
+   "link": "https://www.theblackplanet.org/amon-amarth-headline-z-live-2027/",
+   "fonte": "The Black Planet",
+   "data": "2026-12-03T01:57:37+00:00"
+  },
+  {
+   "titulo": "Blast Worship: Naiite",
+   "link": "https://www.decibelmagazine.com/2026/12/02/blast-worship-naiite/",
+   "fonte": "Decibel",
+   "data": "2026-12-03T01:45:49+00:00"
+  },
+  {
+   "titulo": "Norse mystics Heilung announce US dates, release new single Slagt",
+   "link": "https://www.loudersound.com/bands-artists/heilung-announce-us-dates-release-slagt-single",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-02T22:28:51+00:00"
+  },
+  {
+   "titulo": "RIOT V Bassist DON VAN STAVERN Talks Vocalist Transition And Upcoming 18th Studio Album",
+   "link": "https://blabbermouth.net/news/riot-v-bassist-don-van-stavern-talks-vocalist-transition-and-upcoming-18th-studio-album",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-02T22:05:30+00:00"
+  },
+  {
+   "titulo": "KIP WINGER Reflects On WINGER's 1990s Backlash And His Musical Reinvention",
+   "link": "https://blabbermouth.net/news/kip-winger-reflects-on-winger-becoming-a-1990s-punching-bag-writing-pull-in-anger-and-his-musical-reinvention",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-02T22:00:48+00:00"
+  },
+  {
+   "titulo": "Foo Fighters announce new North American leg of Take Cover world tour",
+   "link": "https://www.loudersound.com/bands-artists/foo-fighters-announce-new-north-american-leg-of-take-cover-world-tour",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-02T21:21:10+00:00"
+  },
+  {
+   "titulo": "Heilung Debut New Single “Slagt”",
+   "link": "https://metalinjection.net/new-music/heilung-debut-new-single-slagt",
+   "fonte": "Metal Injection",
+   "data": "2026-12-02T21:02:52+00:00"
+  },
+  {
+   "titulo": "Avatar reveal one of their songs contains butt-cheek clapping: “we stood around in a circle, mooning a microphone, slapping our arses”",
+   "link": "https://www.loudersound.com/news/avatar-song-contains-butt-cheek-clapping-2026",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-02T21:00:00+00:00"
+  },
+  {
+   "titulo": "JORN LANDE Calls Chart-Topping Collaboration With TONY IOMMI 'A Gift And A Blessing'",
+   "link": "https://blabbermouth.net/news/jorn-lande-calls-chart-topping-collaboration-with-tony-iommi-a-gift-and-a-blessing",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-02T20:34:35+00:00"
+  },
+  {
    "titulo": "Savage Lands Recruit Infected Rain's Lena Scissorhands and Crypta's Fernanda Lira for New Single \"Blind Architects\"",
    "link": "https://metalinjection.net/new-music/savage-lands-blind-architects-lena-scissorhands-fernanda-lira",
    "fonte": "Metal Injection",
@@ -17943,12 +18353,6 @@
    "data": "2026-12-02T19:27:11+00:00"
   },
   {
-   "titulo": "STEVE LUKATHER Says ALEX VAN HALEN Is 'Stepping On The Gas' On Unreleased VAN HALEN Vault Project: 'These Are Completed Tracks With Live Solos That Are Insane'",
-   "link": "https://blabbermouth.net/news/steve-lukather-says-alex-van-halen-is-stepping-on-the-gas-on-unreleased-van-halen-vault-project-these-are-completed-tracks-with-live-solos-that-are-insane",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-02T19:06:45+00:00"
-  },
-  {
    "titulo": "No Warning Return With \"Past the Point,\" Announce New Album Soul Wounds on Flatspot Records",
    "link": "https://metalinjection.net/new-music/no-warning-past-the-point-soul-wounds-flatspot-records",
    "fonte": "Metal Injection",
@@ -17967,7 +18371,7 @@
    "data": "2026-12-02T18:30:13+00:00"
   },
   {
-   "titulo": "The Progressive Injection: The Best Prog Albums of 2026",
+   "titulo": "The December Progressive Injection: The Best Prog Albums of 2026",
    "link": "https://metalinjection.net/upcoming-releases/progressive-injection/best-progressive-metal-albums-2026",
    "fonte": "Metal Injection",
    "data": "2026-12-02T18:29:01+00:00"
@@ -18015,12 +18419,6 @@
    "data": "2026-12-02T16:51:21+00:00"
   },
   {
-   "titulo": "KIP WINGER Reflects On WINGER Becoming A 1990s Punching Bag, Writing 'Pull' In Anger, And His Musical Reinvention",
-   "link": "https://blabbermouth.net/news/kip-winger-reflects-on-winger-becoming-a-1990s-punching-bag-writing-pull-in-anger-and-his-musical-reinvention",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-02T16:38:40+00:00"
-  },
-  {
    "titulo": "Doomsayer",
    "link": "https://blabbermouth.net/reviews/doomsayer",
    "fonte": "Blabbermouth",
@@ -18039,7 +18437,7 @@
    "data": "2026-12-02T16:05:00+00:00"
   },
   {
-   "titulo": "Bruce Dickinson says Iron Maiden’s current tour will likely be “last chance” for fans to hear certain Paul Di’Anno-era songs",
+   "titulo": "Bruce Dickinson says Iron Maiden’s current tour will likely be “last chance” to hear certain Paul Di’Anno-era songs",
    "link": "https://www.loudersound.com/news/iron-maiden-bruce-dickinson-current-tour-last-chance-select-paul-dianno-songs-2026",
    "fonte": "Metal Hammer",
    "data": "2026-12-02T16:00:00+00:00"
@@ -18051,34 +18449,16 @@
    "data": "2026-12-02T15:38:08+00:00"
   },
   {
-   "titulo": "Knoll - New Long Player Announced & Detailed",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64780",
-   "fonte": "Metal Storm",
-   "data": "2026-12-02T15:30:04+00:00"
-  },
-  {
    "titulo": "Slipknot's Jim Root: \"I’ll Do My Best to Keep the CT Songs That Have a Different Philosophy to a Minimum\"",
    "link": "https://metalinjection.net/news/slipknot-jim-root-ct-songs-different-philosophy-minimum",
    "fonte": "Metal Injection",
    "data": "2026-12-02T15:29:57+00:00"
   },
   {
-   "titulo": "Savage Lands - Premiere 'Blind Architects' Song",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64779",
-   "fonte": "Metal Storm",
-   "data": "2026-12-02T15:10:12+00:00"
-  },
-  {
-   "titulo": "Avenged Sevenfold - Shows In Latin America Confirmed",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64778",
-   "fonte": "Metal Storm",
-   "data": "2026-12-02T15:02:12+00:00"
-  },
-  {
-   "titulo": "Ecnephias - Steaming New Single",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64777",
-   "fonte": "Metal Storm",
-   "data": "2026-12-02T14:56:46+00:00"
+   "titulo": "Do I Suck For… Accidentally Talking Shit About My Friend’s Band In The Wrong Group Chat?",
+   "link": "https://www.metalsucks.net/2026/12/02/do-i-suck-for-accidentally-talking-shit-about-my-friends-band-in-the-wrong-group-chat/",
+   "fonte": "MetalSucks",
+   "data": "2026-12-02T15:00:00+00:00"
   },
   {
    "titulo": "Video Premiere: Ophiolatry Resurrect “Parricide” in Brutal Live Assault",
@@ -18099,12 +18479,6 @@
    "data": "2026-12-02T13:40:18+00:00"
   },
   {
-   "titulo": "Gargoyl - Sign With Metal Blade Records",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64776",
-   "fonte": "Metal Storm",
-   "data": "2026-12-02T13:25:18+00:00"
-  },
-  {
    "titulo": "Marillion to release coloured vinyl reissue of Anoraknophobia in December",
    "link": "https://www.loudersound.com/music/albums/marillion-to-release-coloured-vinyl-reissue-of-anoraknophobia",
    "fonte": "Metal Hammer",
@@ -18117,88 +18491,10 @@
    "data": "2026-12-02T12:55:48+00:00"
   },
   {
-   "titulo": "Disguised Malignance - Will Put Out New Album In March",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64775",
-   "fonte": "Metal Storm",
-   "data": "2026-12-02T12:52:12+00:00"
-  },
-  {
-   "titulo": "Mnemocide - Premiere 'Die' Track",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64774",
-   "fonte": "Metal Storm",
-   "data": "2026-12-02T12:50:15+00:00"
-  },
-  {
-   "titulo": "Six Feet Under - Announce European Summer Touring Plan",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64773",
-   "fonte": "Metal Storm",
-   "data": "2026-12-02T12:38:37+00:00"
-  },
-  {
-   "titulo": "Dynazty - Unveil Video For 'Red Herring' Song",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64772",
-   "fonte": "Metal Storm",
-   "data": "2026-12-02T12:33:37+00:00"
-  },
-  {
-   "titulo": "SIX FEET UNDER Announces Summer 2027 European Tour Featuring First U.K. Shows In Over 20 Years",
-   "link": "https://blabbermouth.net/news/six-feet-under-announces-summer-2027-european-tour-featuring-first-u-k-shows-in-over-20-years",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-02T12:29:07+00:00"
-  },
-  {
-   "titulo": "Wolcensmen - Sign To Prophecy Productions",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64771",
-   "fonte": "Metal Storm",
-   "data": "2026-12-02T12:24:50+00:00"
-  },
-  {
-   "titulo": "Sun After Dark - Post New Single",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64770",
-   "fonte": "Metal Storm",
-   "data": "2026-12-02T12:20:49+00:00"
-  },
-  {
-   "titulo": "DEE SNIDER And RIKI RACHTMAN Debate 'Hair Metal' Label On Their 'The Ball' Podcast",
-   "link": "https://blabbermouth.net/news/dee-snider-and-riki-rachtman-debate-hair-metal-label-on-their-the-ball-podcast",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-02T12:15:58+00:00"
-  },
-  {
-   "titulo": "KISS's PAUL STANLEY Calls TAYLOR SWIFT 'An Icon': She Is 'Such A Phenomenon'",
-   "link": "https://blabbermouth.net/news/paul-stanley-calls-taylor-swift-an-icon-she-is-such-a-phenomenon",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-02T12:07:52+00:00"
-  },
-  {
-   "titulo": "HEART's ANN WILSON Shares Positive Health Update Following Surgery For Broken Femur: 'My Body Is Strong And Healing Already'",
-   "link": "https://blabbermouth.net/news/hearts-ann-wilson-shares-positive-health-update-following-surgery-for-broken-femur-my-body-is-strong-and-healing-already",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-02T11:53:12+00:00"
-  },
-  {
    "titulo": "Guns N’ Roses, Depeche Mode and Queens Of The Stone Age members to appear at late Screaming Trees frontman Mark Lanegan tribute show next month",
    "link": "https://www.loudersound.com/news/guns-n-roses-depeche-mode-queens-of-the-stone-age-members-mark-lanegan-tribute-show-january-2027-screaming-trees",
    "fonte": "Metal Hammer",
    "data": "2026-12-02T11:51:36+00:00"
-  },
-  {
-   "titulo": "Impurity - Sophomore Record On The Way",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64769",
-   "fonte": "Metal Storm",
-   "data": "2026-12-02T11:18:25+00:00"
-  },
-  {
-   "titulo": "Castle Rat - European Tour Dates Confirmed",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64768",
-   "fonte": "Metal Storm",
-   "data": "2026-12-02T11:13:13+00:00"
-  },
-  {
-   "titulo": "Lucifuge - Release 'Sovereignity Of The Mortal Flesh' Track",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64767",
-   "fonte": "Metal Storm",
-   "data": "2026-12-02T11:09:36+00:00"
   },
   {
    "titulo": "Jim Root reveals biggest change Slipknot are making on new album: “we’ve never really done that before to this extent”",
@@ -18207,7 +18503,7 @@
    "data": "2026-12-02T10:59:24+00:00"
   },
   {
-   "titulo": "The Temperance Movement are back, but the journey hasn't been easy",
+   "titulo": "The Temperance Movement are back but the journey hasn't been easy",
    "link": "https://www.loudersound.com/bands-artists/the-temperance-movement-new-promise-land-incorporated-interview",
    "fonte": "Metal Hammer",
    "data": "2026-12-02T10:05:00+00:00"
@@ -18217,18 +18513,6 @@
    "link": "https://www.loudersound.com/bands-artists/feeder-polythene-london-shows",
    "fonte": "Metal Hammer",
    "data": "2026-12-02T09:05:00+00:00"
-  },
-  {
-   "titulo": "Ingested - Announce New Vocalist",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64766",
-   "fonte": "Metal Storm",
-   "data": "2026-12-02T08:04:22+00:00"
-  },
-  {
-   "titulo": "DAYSEEKER Announces March/April 2027 'Creature In The Black Night' North American Tour",
-   "link": "https://blabbermouth.net/news/dayseeker-announces-march-april-2027-creature-in-the-black-night-north-american-tour",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-02T06:24:20+00:00"
   },
   {
    "titulo": "Yes’ Jon Davison on returning to bass in memory of Moody Blues’ John Lodge, his father-in-law",
@@ -18243,13 +18527,7 @@
    "data": "2026-12-02T04:00:00+00:00"
   },
   {
-   "titulo": "Live At Hellfest 2022",
-   "link": "https://blabbermouth.net/reviews/live-at-hellfest-2022",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-02T01:44:03+00:00"
-  },
-  {
-   "titulo": "Greta Van Fleet singer Josh Kiszka tells his tumultuous story. \"I had somebody rip my hair out once, but it was out of love\"",
+   "titulo": "Greta Van Fleet singer Josh Kiszka tells his tumultuous story",
    "link": "https://www.loudersound.com/bands-artists/interviews/josh-kiszka-palace-of-the-people-interview",
    "fonte": "Metal Hammer",
    "data": "2026-12-02T01:07:25+00:00"
@@ -18259,18 +18537,6 @@
    "link": "https://www.loudersound.com/bands-artists/paul-stanley-spirit-tunnel-jennifer-hudson-show",
    "fonte": "Metal Hammer",
    "data": "2026-12-02T00:00:00+00:00"
-  },
-  {
-   "titulo": "Former EXODUS Frontman STEVE 'ZETRO' SOUZA Is 'Gearing Up To Officially Start Writing New Original Material'",
-   "link": "https://blabbermouth.net/news/former-exodus-frontman-steve-zetro-souza-is-gearing-up-to-officially-start-writing-new-original-material",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-01T22:16:09+00:00"
-  },
-  {
-   "titulo": "JOSH HOMME, DUFF MCKAGAN And Others Set For 'Mark Lanegan - A Celebration In Seattle' Tribute Concert In January 2027",
-   "link": "https://blabbermouth.net/news/josh-homme-duff-mckagan-and-others-set-for-mark-lanegan-a-celebration-in-seattle-tribute-concert-in-january-2027",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-01T22:01:46+00:00"
   },
   {
    "titulo": "Snot Announces 2027 Co-Headlining Tour With Nonpoint",
@@ -18289,12 +18555,6 @@
    "link": "https://www.loudersound.com/news/slipknot-jay-weinberg-remembers-supporting-metallica-suicidial-tendencies-2026",
    "fonte": "Metal Hammer",
    "data": "2026-12-01T21:00:00+00:00"
-  },
-  {
-   "titulo": "THE VIOLENT HOUR, Featuring Ex-BUTCHER BABIES Singer CARLA HARVEY, Releases Music Video For 'Nice Girls'",
-   "link": "https://blabbermouth.net/news/the-violent-hour-featuring-ex-butcher-babies-singer-carla-harvey-releases-music-video-for-nice-girls",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-01T20:57:51+00:00"
   },
   {
    "titulo": "Ice Nine Kills' Joe Occhiuti Gives Nova Charisma's #1 TikTok Hit \"Stolen From Each Other\" an 8-Bit Makeover",
@@ -18321,58 +18581,10 @@
    "data": "2026-12-01T19:13:27+00:00"
   },
   {
-   "titulo": "Listen: Rising Alt-Metal Unit Tropic Gold Drop New Single “Crocodile Tears”",
-   "link": "https://metalinjection.net/new-music/listen-rising-alt-metal-unit-tropic-gold-drop-new-single-crocodile-tears",
-   "fonte": "Metal Injection",
-   "data": "2026-12-01T18:59:06+00:00"
-  },
-  {
-   "titulo": "The Second Death",
-   "link": "https://blabbermouth.net/reviews/the-second-death",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-01T18:44:01+00:00"
-  },
-  {
-   "titulo": "SNOT To Release Long-Awaited New Single 'Head Trip' In January; Co-Headlining Spring 2027 Tour With NONPOINT Announced",
-   "link": "https://blabbermouth.net/news/snot-to-release-long-awaited-new-single-head-trip-in-january-co-headlining-spring-2027-tour-with-nonpoint-announced",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-01T18:33:24+00:00"
-  },
-  {
-   "titulo": "One Step Closer Drops New Song “About a Boy” Featuring Pat Flynn from Fiddlehead",
-   "link": "https://metalinjection.net/new-music/one-step-closer-drops-new-song-about-a-boy-featuring-pat-flynn-from-fiddlehead",
-   "fonte": "Metal Injection",
-   "data": "2026-12-01T18:15:22+00:00"
-  },
-  {
-   "titulo": "Photos: Underoath, August Burns Red, and Atreyu in Denver",
-   "link": "https://metalinjection.net/photos/photos-underoath-denver-show-november-2026",
-   "fonte": "Metal Injection",
-   "data": "2026-12-01T18:09:41+00:00"
-  },
-  {
-   "titulo": "Dayseeker Announces 2027 North American Headlining Tour With Fit For a King, Rain City Drive and Colorblind",
-   "link": "https://metalinjection.net/tour-dates/dayseeker-2027-north-american-tour",
-   "fonte": "Metal Injection",
-   "data": "2026-12-01T17:42:07+00:00"
-  },
-  {
-   "titulo": "POWER TRIP Announces March/April 2027 North American Headlining Tour",
-   "link": "https://blabbermouth.net/news/power-trip-announces-march-april-2027-north-american-headlining-tour",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-01T17:41:57+00:00"
-  },
-  {
    "titulo": "Dream Theater return to Portugal in 2027",
    "link": "https://www.theblackplanet.org/dream-theater-portugal-2027/",
    "fonte": "The Black Planet",
    "data": "2026-12-01T17:35:13+00:00"
-  },
-  {
-   "titulo": "The Water Taste of Blood",
-   "link": "https://blabbermouth.net/reviews/the-water-taste-of-blood",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-01T17:20:38+00:00"
   },
   {
    "titulo": "President announce North American tour: \"There is much work still to be done”",
@@ -18387,64 +18599,10 @@
    "data": "2026-12-01T17:00:32+00:00"
   },
   {
-   "titulo": "Power Trip Announce 2027 Tour With Nails and 200 Stab Wounds, Sign Up for Metal Injection's Exclusive Presale",
-   "link": "https://metalinjection.net/tour-dates/power-trip-2027-tour-metal-injection-presale",
-   "fonte": "Metal Injection",
-   "data": "2026-12-01T16:58:43+00:00"
-  },
-  {
-   "titulo": "KENNY HICKEY Talks Sobriety, TYPE O NEGATIVE's Legacy And SILVERTOMB's True Launch",
-   "link": "https://blabbermouth.net/features/kenny-hickey-talks-sobriety-type-o-negatives-legacy-and-silvertombs-true-launch",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-01T16:50:10+00:00"
-  },
-  {
-   "titulo": "DROWNING POOL Confirms Split With Vocalist RYAN MCCOMBS, Teases New Album And 'New Era' For Early 2027",
-   "link": "https://blabbermouth.net/news/drowning-pool-confirms-split-with-vocalist-ryan-mccombs-teases-new-album-and-new-era-for-early-2027",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-01T16:36:26+00:00"
-  },
-  {
-   "titulo": "Watch: Fear Factory Plays Through 'Demanufacture' and 'Obsolete' In Full in New Pro-Shot Footage",
-   "link": "https://metalinjection.net/news/fear-factory-whisky-a-go-go-demanufacture-obsolete-pro-shot-footage",
-   "fonte": "Metal Injection",
-   "data": "2026-12-01T16:05:55+00:00"
-  },
-  {
-   "titulo": "AVANTASIA's 'The Scarecrow' Album To Be Reissued With Two Bonus Discs Containing Previously Unreleased Material",
-   "link": "https://blabbermouth.net/news/avantasias-the-scarecrow-album-to-be-reissued-with-two-bonus-discs-containing-previously-unreleased-material",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-01T16:00:41+00:00"
-  },
-  {
-   "titulo": "President Announces 2027 Headlining Tour",
-   "link": "https://metalinjection.net/tour-dates/president-band-2027-tour-dates",
-   "fonte": "Metal Injection",
-   "data": "2026-12-01T15:48:56+00:00"
-  },
-  {
-   "titulo": "Chat Pile Releases 'Blood at Night III' Compilation",
-   "link": "https://metalinjection.net/new-music/chat-pile-release-blood-at-night-iii-compilation",
-   "fonte": "Metal Injection",
-   "data": "2026-12-01T15:35:29+00:00"
-  },
-  {
-   "titulo": "PRESIDENT Announces April/May 2027 North American Headlining Tour",
-   "link": "https://blabbermouth.net/news/president-announces-april-may-2027-north-american-headlining-tour",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-01T15:27:34+00:00"
-  },
-  {
-   "titulo": "Bathead Bourbon Launches 10-Year Ozzy Osbourne Tribute in a Coffin-Shaped Case",
-   "link": "https://metalinjection.net/news/ozzy-osbourne-bathead-bourbon",
-   "fonte": "Metal Injection",
-   "data": "2026-12-01T15:12:54+00:00"
-  },
-  {
-   "titulo": "BON JOVI Adds Eight Shows To 2027 'Forever Tour'",
-   "link": "https://blabbermouth.net/news/bon-jovi-adds-eight-shows-to-2027-forever-tour",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-01T15:11:13+00:00"
+   "titulo": "DISGRUNTLED DAD REVIEWS With DAVE MUSTCOMPLAIN: SACRAL RAGE – ARK Of COSMIC RESONANCE",
+   "link": "https://www.metalsucks.net/2026/12/01/disgruntled-dad-reviews-with-dave-mustcomplain-sacral-rage-ark-of-cosmic-resonance/",
+   "fonte": "MetalSucks",
+   "data": "2026-12-01T15:00:00+00:00"
   },
   {
    "titulo": "Big Big Train announce The Underfall Yard & Other Tales European Tour for September 2027",
@@ -18453,112 +18611,16 @@
    "data": "2026-12-01T14:58:41+00:00"
   },
   {
-   "titulo": "Loathe Announce 2027 North American Tour With Lip Critic, Truck Violence, and bucki sugar",
-   "link": "https://metalinjection.net/tour-dates/loathe-2027-tour-dates",
-   "fonte": "Metal Injection",
-   "data": "2026-12-01T14:53:34+00:00"
-  },
-  {
    "titulo": "Blaze Bayley to play Iron Maiden material on European tour supporting Saxon",
    "link": "https://www.loudersound.com/news/blaze-bayley-to-play-iron-maiden-european-tour-supporting-saxon-2026",
    "fonte": "Metal Hammer",
    "data": "2026-12-01T13:00:00+00:00"
   },
   {
-   "titulo": "W.A.S.P. announce UK leg of 1984 to Headless tour with KK's Priest",
-   "link": "https://www.loudersound.com/bands-artists/concerts-shows/wasp-announce-uk-leg-of-1984-to-headless-tour",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-01T10:00:00+00:00"
-  },
-  {
-   "titulo": "Steve Hackett to play two live shows in aid of Save The Children",
-   "link": "https://www.loudersound.com/bands-artists/concerts-shows/steve-hackett-to-play-two-live-shows-in-aid-of-save-the-children",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-01T09:59:00+00:00"
-  },
-  {
-   "titulo": "The Strokes confirmed for London's BST Hyde Park and Roundhay Festival in Leeds",
-   "link": "https://www.loudersound.com/bands-artists/music-festivals/the-strokes-confirmed-for-bst-hyde-park-and-roundhay-festival-in-leeds",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-01T09:00:00+00:00"
-  },
-  {
-   "titulo": "Dream Theater announce An Evening With... European tour for 2027",
-   "link": "https://www.loudersound.com/bands-artists/concerts-shows/dream-theater-announce-an-evening-with-european-tour-for-2027",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-01T08:57:00+00:00"
-  },
-  {
-   "titulo": "Heart's Ann Wilson cancels upcoming shows after breaking leg",
-   "link": "https://www.loudersound.com/bands-artists/hearts-ann-wilson-cancels-two-shows-in-australia-after-breaking-leg",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-01T06:58:37+00:00"
-  },
-  {
-   "titulo": "Why Stewart Copeland is writing a book about surviving fame",
-   "link": "https://www.loudersound.com/bands-artists/stewart-copeland-surviving-fame-book",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-01T05:38:38+00:00"
-  },
-  {
-   "titulo": "Kiss ditch the face paint and deliver an 80s metal monster on Lick It Up",
-   "link": "https://www.loudersound.com/music/albums/kiss-lick-it-up",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-01T02:48:04+00:00"
-  },
-  {
-   "titulo": "U2 and Bruce Springsteen pay tribute to former U2 manager Paul McGuinness, who has died aged 75",
-   "link": "https://www.loudersound.com/music-industry/u2-and-bruce-springsteen-pays-tribute-to-former-u2-manager-paul-mcguinness",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-01T01:03:01+00:00"
-  },
-  {
-   "titulo": "Bonnie Raitt announces The Tide Will Rise tour with Bruce Hornsby",
-   "link": "https://www.loudersound.com/bands-artists/concerts-shows/bonnie-raitt-announces-the-tide-will-rise-tour-with-bruce-hornsby",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-01T00:09:35+00:00"
-  },
-  {
    "titulo": "Revnoir turn grief into fury on new single ‘Half Gone’ and release debut album",
    "link": "https://www.theblackplanet.org/revnoir-turn-grief-into-fury-on-new-single-half-gone-and-release-debut-album/",
    "fonte": "The Black Planet",
    "data": "2026-11-30T23:16:33+00:00"
-  },
-  {
-   "titulo": "What Bruce Dickinson told Trivium's Matt Heafy: \"I was like, 'Holy sh*t!'\"",
-   "link": "https://www.loudersound.com/bands-artists/trivium-matt-heafy-iron-maiden-bruce-dickinson-ronnie-james-dio",
-   "fonte": "Metal Hammer",
-   "data": "2026-11-30T22:00:00+00:00"
-  },
-  {
-   "titulo": "Deep Purple Announces New 2027 Tour Dates",
-   "link": "https://metalinjection.net/tour-dates/deep-purple-announces-new-2027-tour-dates",
-   "fonte": "Metal Injection",
-   "data": "2026-11-30T21:24:02+00:00"
-  },
-  {
-   "titulo": "The Genesis insult that ignited Peter Gabriel’s career",
-   "link": "https://www.loudersound.com/bands-artists/peter-gabriel-genesis-insult",
-   "fonte": "Metal Hammer",
-   "data": "2026-11-30T21:00:00+00:00"
-  },
-  {
-   "titulo": "Louder Than Life Announces 2027 Festival Dates",
-   "link": "https://metalinjection.net/tour-dates/festivals/louder-than-life-announces-2027-festival-dates",
-   "fonte": "Metal Injection",
-   "data": "2026-11-30T20:51:25+00:00"
-  },
-  {
-   "titulo": "Video Premiere: Salvation – “Quotas”",
-   "link": "https://www.decibelmagazine.com/2026/11/30/video-premiere-salvation-quotas/",
-   "fonte": "Decibel",
-   "data": "2026-11-30T20:00:48+00:00"
-  },
-  {
-   "titulo": "QOTSA Josh Homme names which Misfits album shaped his musical path",
-   "link": "https://www.loudersound.com/bands-artists/queens-of-the-stone-age-josh-homme-on-misfits-stooges-cramps",
-   "fonte": "Metal Hammer",
-   "data": "2026-11-30T18:00:00+00:00"
   },
   {
    "titulo": "Moonspell bring Far From God to Figueira da Foz",
@@ -18573,46 +18635,16 @@
    "data": "2026-11-30T17:12:26+00:00"
   },
   {
-   "titulo": "Full EP Stream: Casket Sealed Shut – “The Strength of Death”",
-   "link": "https://www.decibelmagazine.com/2026/11/30/full-ep-stream-casket-sealed-shut-the-strength-of-death/",
-   "fonte": "Decibel",
-   "data": "2026-11-30T17:00:12+00:00"
-  },
-  {
-   "titulo": "Live Review: The Great NOLA Trendkill – Lakefront Arena, New Orleans (November 20-21, 2026)",
-   "link": "https://www.decibelmagazine.com/2026/11/30/live-review-the-great-nola-trendkill-lakefront-arena-new-orleans-november-20-21-2026/",
-   "fonte": "Decibel",
-   "data": "2026-11-30T17:00:11+00:00"
-  },
-  {
    "titulo": "Besta: Social criticism as raw sonic aggression",
    "link": "https://www.theblackplanet.org/besta-maus-habitos-live/",
    "fonte": "The Black Planet",
    "data": "2026-11-30T16:36:56+00:00"
   },
   {
-   "titulo": "Henry Rollins remembers the vocalist who gave him the confidence to front a punk band",
-   "link": "https://www.loudersound.com/bands-artists/henry-rollins-bad-brains",
-   "fonte": "Metal Hammer",
-   "data": "2026-11-30T16:00:00+00:00"
-  },
-  {
    "titulo": "MGŁA return to Portugal",
    "link": "https://www.theblackplanet.org/mgla-lisbon-2027/",
    "fonte": "The Black Planet",
    "data": "2026-11-30T12:20:05+00:00"
-  },
-  {
-   "titulo": "Suicide Silence react to guitarist Chris Garza's sudden exit",
-   "link": "https://www.loudersound.com/bands-artists/suicide-silence-issue-statement-chris-garza",
-   "fonte": "Metal Hammer",
-   "data": "2026-11-30T12:00:00+00:00"
-  },
-  {
-   "titulo": "SAVE UP TO 75% OFF During Decibel’s Cyber Monday Blowout! SALE ENDS TONIGHT!",
-   "link": "https://www.decibelmagazine.com/2026/11/30/save-up-to-75-off-during-decibels-cyber-monday-blowout-sale-ends-tonight/",
-   "fonte": "Decibel",
-   "data": "2026-11-30T05:01:41+00:00"
   },
   {
    "titulo": "BECKY BALDWIN Says That TONY IOMMI Wanted GEEZER BUTLER On His Solo Album – “Any Fan Of BLACK SABBATH Would Want To See The Pairing Of Tony And Geezer”",
@@ -18793,30 +18825,6 @@
    "link": "https://bravewords.com/news/the-halo-effect-to-play-exclusive-north-american-date-in-toronto-next-june/",
    "fonte": "BraveWords",
    "data": "2026-11-27T16:17:36+00:00"
-  },
-  {
-   "titulo": "FLOOR JANSEN Launches New Single “Reversed Polarity”; Official Lyric Video Streaming",
-   "link": "https://bravewords.com/news/floor-jansen-launches-new-single-reversed-polarity-official-lyric-video-streaming/",
-   "fonte": "BraveWords",
-   "data": "2026-11-27T15:50:57+00:00"
-  },
-  {
-   "titulo": "SonicBlast Fest announces Fu Manchu for 15th Anniversary",
-   "link": "https://www.theblackplanet.org/sonicblast-fest-first-bands-2027/",
-   "fonte": "The Black Planet",
-   "data": "2026-11-26T10:36:51+00:00"
-  },
-  {
-   "titulo": "Paula Teles releases “Mátria”",
-   "link": "https://www.theblackplanet.org/paula-teles-releases-matria/",
-   "fonte": "The Black Planet",
-   "data": "2026-11-25T19:41:31+00:00"
-  },
-  {
-   "titulo": "Heilung bring ELDGEITHFARDHA to Lisbon on November 2027",
-   "link": "https://www.theblackplanet.org/heilung-lisbon-2027/",
-   "fonte": "The Black Planet",
-   "data": "2026-11-25T18:22:33+00:00"
   }
  ]
 }

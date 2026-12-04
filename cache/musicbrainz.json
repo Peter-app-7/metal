@@ -8,18 +8,18 @@
   },
   "mbid": "2aa07e57-bd8a-4fa0-ba5a-72e8f7c3e63e",
   "nome": "1349",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "1914": {
   "etiquetas": {
    "black metal": 7,
-   "blackened death metal": 1,
    "death metal": 3,
-   "doom metal": 5
+   "doom metal": 5,
+   "ukrainian": 1
   },
   "mbid": "eda0c0a6-c3ce-426d-8f84-e3200bc02693",
   "nome": "1914",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "a perfect circle": {
   "etiquetas": {
@@ -29,7 +29,7 @@
   },
   "mbid": "078a9376-3c04-4280-b7d7-b20e158f345d",
   "nome": "A Perfect Circle",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "absu": {
   "etiquetas": {
@@ -40,7 +40,7 @@
   },
   "mbid": "e4d0504d-a0cc-486e-9f8f-32da470698a5",
   "nome": "Absu",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "acherontas": {
   "etiquetas": {
@@ -53,13 +53,13 @@
   },
   "mbid": "9c1341c0-739e-4a0a-a1d2-45c8b201fb4d",
   "nome": "Acherontas",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "ad nihilum": {
   "etiquetas": {},
   "mbid": "aefb3ec8-c724-4206-9d2c-88d0452e6d81",
   "nome": "Ad Nihilum",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "afsky": {
   "etiquetas": {
@@ -68,13 +68,13 @@
   },
   "mbid": "5f601c8d-24af-4eb6-a2bb-f7e04ad40ed8",
   "nome": "Afsky",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "afterdeath": {
   "etiquetas": {},
   "mbid": "42cf2699-76e9-4426-aabd-b4739fdd9ff2",
   "nome": "Afterdeath",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "alice in chains": {
   "etiquetas": {
@@ -92,13 +92,13 @@
   },
   "mbid": "4bd95eea-b9f6-4d70-a36c-cfea77431553",
   "nome": "Alice In Chains",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "all against": {
   "etiquetas": {},
   "mbid": "c5891d1e-0044-46c4-be6b-c4655b9f2eec",
   "nome": "All Against",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "anaal nathrakh": {
   "etiquetas": {
@@ -107,7 +107,7 @@
   },
   "mbid": "9bf82496-9d7b-43ac-b3ee-076c90ada9d7",
   "nome": "Anaal Nathrakh",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "analepsy": {
   "etiquetas": {
@@ -116,7 +116,7 @@
   },
   "mbid": "64917b78-4f53-4447-8d01-15bd8c031a5e",
   "nome": "Analepsy",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "angine de poitrine": {
   "etiquetas": {
@@ -144,7 +144,7 @@
   },
   "mbid": "5fd29907-c3c5-4b1d-a799-7cf9bbd288fc",
   "nome": "Angine de Poitrine",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "anima hereticae": {
   "etiquetas": {
@@ -153,7 +153,7 @@
   },
   "mbid": "e4e47551-8c70-4963-97da-d8b1a09cc159",
   "nome": "Anima Hereticae",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "annihilator": {
   "etiquetas": {
@@ -165,7 +165,7 @@
   },
   "mbid": "c30ebe30-514f-4e6d-823a-19adf0225a56",
   "nome": "Annihilator",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "anzv": {
   "etiquetas": {
@@ -173,7 +173,7 @@
   },
   "mbid": "ec41afe8-7551-4929-9a7e-58b1a0a62777",
   "nome": "Anzv",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "arch enemy": {
   "etiquetas": {
@@ -183,7 +183,7 @@
   },
   "mbid": "e631bb92-3e2b-43e3-a2cb-b605e2fb53bd",
   "nome": "Arch Enemy",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "architects": {
   "etiquetas": {
@@ -204,7 +204,7 @@
  "arcturus": {
   "etiquetas": {
    "avant-garde metal": 11,
-   "black metal": 2,
+   "black metal": 3,
    "metal": 2,
    "progressive black metal": 2,
    "progressive metal": 6,
@@ -214,13 +214,13 @@
   },
   "mbid": "20953548-6d06-4428-99a9-c284bfaa5514",
   "nome": "Arcturus",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "arkhaeth": {
   "etiquetas": {},
   "mbid": "ba8dc435-edd4-4b31-9beb-3cdd6c5ae3b8",
   "nome": "Arkhaeth",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "arkhon infaustus": {
   "etiquetas": {
@@ -230,7 +230,7 @@
   },
   "mbid": "ecdeeb61-dc63-4631-8a6a-c5f54a0ac040",
   "nome": "Arkhon Infaustus",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "asphyx": {
   "etiquetas": {
@@ -243,7 +243,7 @@
   },
   "mbid": "e1644bfd-a21f-427c-93ee-c8cec73bab82",
   "nome": "Asphyx",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "at the gates": {
   "etiquetas": {
@@ -255,7 +255,7 @@
   },
   "mbid": "35f92c4a-69d0-4ed1-ab9e-05259db89d14",
   "nome": "At The Gates",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "atrocity": {
   "etiquetas": {
@@ -266,7 +266,7 @@
   },
   "mbid": "1e1ebd69-65e9-45aa-8a8f-0930a53cc7ee",
   "nome": "Atrocity",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "audioslave": {
   "etiquetas": {
@@ -278,7 +278,7 @@
   },
   "mbid": "020bfbb4-05c3-4c86-b372-17825c262094",
   "nome": "Audioslave",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "aura noir": {
   "etiquetas": {
@@ -291,7 +291,7 @@
   },
   "mbid": "3cfa1f83-4ef9-42d8-8ad9-0377a2c8fcbb",
   "nome": "Aura Noir",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "avulsed": {
   "etiquetas": {
@@ -299,7 +299,7 @@
   },
   "mbid": "a273a331-9490-4508-9816-f540ea538711",
   "nome": "Avulsed",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "baest": {
   "etiquetas": {
@@ -307,7 +307,7 @@
   },
   "mbid": "44d6f863-3838-403b-800e-672707ca374f",
   "nome": "BAEST",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "balmog": {
   "etiquetas": {
@@ -320,7 +320,7 @@
   },
   "mbid": "17ea78bf-ad40-4042-83f6-21121d4e6aca",
   "nome": "Balmog",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "bathory": {
   "etiquetas": {
@@ -333,7 +333,7 @@
   },
   "mbid": "d292b4cd-37bd-4a88-a823-8710f273cc31",
   "nome": "Bathory",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "bedsore": {
   "etiquetas": {
@@ -345,7 +345,7 @@
   },
   "mbid": "0fe0a2ed-b891-4d73-ad87-05f4efbdddcd",
   "nome": "Bedsore",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "behemoth": {
   "etiquetas": {
@@ -356,7 +356,7 @@
   },
   "mbid": "69632f9c-31eb-43d5-a864-e73ac72efc66",
   "nome": "Behemoth",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "beherit": {
   "etiquetas": {
@@ -370,7 +370,7 @@
   },
   "mbid": "65a8ee1c-20ef-4e2d-bf55-33a35bd7e644",
   "nome": "Beherit",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "belphegor": {
   "etiquetas": {
@@ -382,7 +382,7 @@
   },
   "mbid": "a41cc6b0-ff0c-4331-9add-907025607e95",
   "nome": "Belphegor",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "benediction": {
   "etiquetas": {
@@ -390,7 +390,7 @@
   },
   "mbid": "ae400a56-6d51-405b-af47-26a68713ccb3",
   "nome": "Benediction",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "beyond creation": {
   "etiquetas": {
@@ -400,7 +400,7 @@
   },
   "mbid": "27a11ee4-9fcd-4834-978e-10f60faae646",
   "nome": "Beyond Creation",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "black curse": {
   "etiquetas": {
@@ -409,7 +409,7 @@
   },
   "mbid": "da81fc2b-5881-4833-bcae-a17a11fec3d4",
   "nome": "Black Curse",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "blood incantation": {
   "etiquetas": {
@@ -438,7 +438,7 @@
   },
   "mbid": "a5f0f298-776a-4909-bc09-4fd56a680542",
   "nome": "Blood Incantation",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "blut aus nord": {
   "etiquetas": {
@@ -453,7 +453,7 @@
   },
   "mbid": "c21db200-1f7c-4c23-b518-cf7fac6b8e85",
   "nome": "Blut Aus Nord",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "bolt thrower": {
   "etiquetas": {
@@ -463,7 +463,7 @@
   },
   "mbid": "68bd8072-0412-44b1-81dd-807aa6c1918c",
   "nome": "Bolt Thrower",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "born of osiris": {
   "etiquetas": {
@@ -476,7 +476,7 @@
   },
   "mbid": "132ca1ea-0891-420f-b129-50247bb144b5",
   "nome": "Born Of Osiris",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "candlemass": {
   "etiquetas": {
@@ -489,7 +489,7 @@
   },
   "mbid": "7dba6614-d0bd-4950-8b7b-841b31c413c2",
   "nome": "Candlemass",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "cannibal corpse": {
   "etiquetas": {
@@ -497,7 +497,7 @@
   },
   "mbid": "af8e4cc5-ef54-458d-a194-7b210acf638f",
   "nome": "Cannibal Corpse",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "carach angren": {
   "etiquetas": {
@@ -506,7 +506,7 @@
   },
   "mbid": "e7273fcd-7530-48ba-bd11-1879f4a8920f",
   "nome": "Carach Angren",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "carcass": {
   "etiquetas": {
@@ -519,7 +519,7 @@
   },
   "mbid": "d50a4b89-ff1f-4659-9fde-f76f8d5b3c89",
   "nome": "Carcass",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "carpathian forest": {
   "etiquetas": {
@@ -529,7 +529,7 @@
   },
   "mbid": "69fa5c49-12ec-4c86-a238-4e07cc6d1a7d",
   "nome": "Carpathian Forest",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "celtic frost": {
   "etiquetas": {
@@ -547,7 +547,7 @@
   },
   "mbid": "d91b3683-4622-4d72-8a03-80f1ff59e639",
   "nome": "Celtic Frost",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "chimaira": {
   "etiquetas": {
@@ -558,13 +558,13 @@
   },
   "mbid": "d624df22-b03d-4746-ac28-a4bd72aeec26",
   "nome": "Chimaira",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "chronologist": {
   "etiquetas": {},
   "mbid": "d37422ea-2e26-45d2-8f47-8c41fb813988",
   "nome": "Chronologist",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "church of disgust": {
   "etiquetas": {
@@ -575,7 +575,7 @@
   },
   "mbid": "0febb0d2-5e62-4978-9990-af02ad7a789b",
   "nome": "Church Of Disgust",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "civerous": {
   "etiquetas": {
@@ -583,7 +583,7 @@
   },
   "mbid": "f7579430-af4b-42e6-86c7-4c24a8411b58",
   "nome": "Civerous",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "coal chamber": {
   "etiquetas": {
@@ -593,7 +593,7 @@
   },
   "mbid": "f3430779-bbec-437b-944d-1fbf45d2e786",
   "nome": "Coal Chamber",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "cobalt": {
   "etiquetas": {
@@ -602,7 +602,7 @@
   },
   "mbid": "4f6c7a73-372c-4610-b2c5-be7e372b30b0",
   "nome": "Cobalt",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "concrete winds": {
   "etiquetas": {
@@ -613,7 +613,7 @@
   },
   "mbid": "b0f8f945-96df-4b18-84fd-f8dae0aa3eea",
   "nome": "Concrete Winds",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "converge": {
   "etiquetas": {
@@ -630,7 +630,7 @@
   },
   "mbid": "fa31e7d4-a03a-4110-98fc-f8826e95ec25",
   "nome": "Converge",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "coroner": {
   "etiquetas": {
@@ -644,7 +644,7 @@
   },
   "mbid": "509dc5b1-f264-43f3-9035-473e7020e77f",
   "nome": "Coroner",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "corpus offal": {
   "etiquetas": {
@@ -652,7 +652,7 @@
   },
   "mbid": "0111eeff-3a7e-4738-ac81-156d98d6afe5",
   "nome": "Corpus Offal",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "cradle of filth": {
   "etiquetas": {
@@ -664,7 +664,7 @@
   },
   "mbid": "7e26cbe1-b8f5-4215-af82-e43d5f8ff308",
   "nome": "Cradle Of Filth",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "crypta": {
   "etiquetas": {
@@ -673,7 +673,7 @@
   },
   "mbid": "3b5bc4eb-d60e-406c-a5e4-f08197d4c9de",
   "nome": "Crypta",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "cryptopsy": {
   "etiquetas": {
@@ -686,19 +686,31 @@
   },
   "mbid": "756af95c-8793-4546-a93f-f3581b5b1c8d",
   "nome": "Cryptopsy",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "cynic": {
   "etiquetas": {
+   "alternative rock": 1,
+   "ambient": 1,
+   "art rock": 1,
+   "avant-garde metal": 1,
+   "avant-prog": 1,
+   "buddhism": 1,
    "death metal": 1,
+   "experimental rock": 1,
+   "introspection": 1,
+   "jazz fusion": 1,
    "jazz metal": 2,
+   "meditation": 1,
+   "philosophy": 1,
    "progressive death metal": 1,
    "progressive metal": 4,
-   "progressive rock": 2
+   "progressive rock": 3,
+   "spirituals": 1
   },
   "mbid": "d7381ee3-d8ac-4622-ae9a-7e659143eacb",
   "nome": "Cynic",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "dark fortress": {
   "etiquetas": {
@@ -708,7 +720,7 @@
   },
   "mbid": "5074ddf4-3d57-49d9-a0b8-c36afe60a475",
   "nome": "Dark Fortress",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "dark funeral": {
   "etiquetas": {
@@ -717,7 +729,7 @@
   },
   "mbid": "7561ff6c-2ab7-4776-9a9a-662f23b2effc",
   "nome": "Dark Funeral",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "darkthrone": {
   "etiquetas": {
@@ -732,7 +744,7 @@
   },
   "mbid": "af8fd97c-db72-4e30-b2aa-30ebd0c4f1a0",
   "nome": "Darkthrone",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "dead alone": {
   "etiquetas": {
@@ -740,7 +752,7 @@
   },
   "mbid": "b26538fc-14a3-416d-bdc3-cf262b12ee83",
   "nome": "Dead Alone",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "dead chasm": {
   "etiquetas": {
@@ -748,22 +760,22 @@
   },
   "mbid": "2bab3f98-2ae3-4a91-b6e7-cfbe08364cee",
   "nome": "Dead Chasm",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "deafheaven": {
   "etiquetas": {
    "atmospheric black metal": 2,
    "black metal": 1,
-   "blackgaze": 9,
+   "blackgaze": 10,
    "dream pop": 1,
    "hipster black metal": 1,
    "post-black metal": 1,
    "post-metal": 3,
-   "shoegaze": 3
+   "shoegaze": 4
   },
   "mbid": "f4ccf6c5-ad41-4f8f-bb9e-6e2c6ad23302",
   "nome": "Deafheaven",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "death": {
   "etiquetas": {
@@ -776,7 +788,7 @@
   },
   "mbid": "dbb3b771-ae77-4381-b61c-758b5b7898ec",
   "nome": "Death",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "decapitated": {
   "etiquetas": {
@@ -788,7 +800,7 @@
   },
   "mbid": "bfef61c6-53c0-4a12-9a42-1411111e7402",
   "nome": "Decapitated",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "deicide": {
   "etiquetas": {
@@ -796,7 +808,7 @@
   },
   "mbid": "0bd96fa4-9835-49b0-a1f2-7421e6a79dfa",
   "nome": "Deicide",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "destroyer 666": {
   "etiquetas": {
@@ -805,7 +817,7 @@
   },
   "mbid": "18b25143-dd86-4170-afed-7a7970310d1c",
   "nome": "Deströyer 666",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "destroyers of all": {
   "etiquetas": {
@@ -816,7 +828,7 @@
   },
   "mbid": "0f695a9e-cbb2-4cd9-bb11-82aa78e206c1",
   "nome": "Destroyers Of All",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "destruction": {
   "etiquetas": {
@@ -827,7 +839,7 @@
   },
   "mbid": "371f152d-1643-4b54-b32b-dd13d4c23442",
   "nome": "Destruction",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "devildriver": {
   "etiquetas": {
@@ -839,7 +851,7 @@
   },
   "mbid": "1aded574-9e16-4648-861a-24fd6f1c309e",
   "nome": "DevilDriver",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "dimmu borgir": {
   "etiquetas": {
@@ -853,7 +865,7 @@
   },
   "mbid": "17167af8-c1da-45cc-bba2-9d23f068b7a3",
   "nome": "Dimmu Borgir",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "dissection": {
   "etiquetas": {
@@ -865,7 +877,7 @@
   },
   "mbid": "92d48f3d-a9cb-4011-a002-2e9ac3a6843d",
   "nome": "Dissection",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "divine heresy": {
   "etiquetas": {
@@ -873,7 +885,7 @@
   },
   "mbid": "66e6aaeb-2d1c-403f-9b28-f0fb99a00616",
   "nome": "Divine Heresy",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "downfall of nur": {
   "etiquetas": {
@@ -886,7 +898,7 @@
   },
   "mbid": "9e6ddada-b280-482a-818d-2a2e336caa04",
   "nome": "Downfall of Nur",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "dragged into sunlight": {
   "etiquetas": {
@@ -898,7 +910,7 @@
   },
   "mbid": "a9748b2c-4bb5-47ec-a113-ae7316fbce17",
   "nome": "Dragged Into Sunlight",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "drowning pool": {
   "etiquetas": {
@@ -911,7 +923,7 @@
   },
   "mbid": "87a73cf0-ebdf-483d-8b5a-3db1e5e72122",
   "nome": "Drowning Pool",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "dyscarnate": {
   "etiquetas": {
@@ -923,7 +935,7 @@
   },
   "mbid": "f0d05c64-9959-4ae1-899b-acf51b97638c",
   "nome": "Dyscarnate",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "dødheimsgard": {
   "etiquetas": {
@@ -939,7 +951,7 @@
   },
   "mbid": "fa6b8030-067f-4f80-8ba3-8585b9cb9cfd",
   "nome": "Dødheimsgard",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "earthside": {
   "etiquetas": {
@@ -950,7 +962,7 @@
   },
   "mbid": "cbb8ad1d-ea3f-46cb-8796-20fb6a206fd4",
   "nome": "Earthside",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "electric wizard": {
   "etiquetas": {
@@ -976,7 +988,7 @@
   },
   "mbid": "d9951785-7906-4daf-9a60-21753bf64aa9",
   "nome": "Emperor",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "enslaved": {
   "etiquetas": {
@@ -987,7 +999,7 @@
   },
   "mbid": "29bb04d6-5602-464c-8577-f55a27511b27",
   "nome": "Enslaved",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "entombed a d": {
   "etiquetas": {
@@ -995,7 +1007,7 @@
   },
   "mbid": "8bd0f4a3-e141-44a5-8ab4-32383e5accdc",
   "nome": "Entombed A.D.",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "equaleft": {
   "etiquetas": {
@@ -1007,7 +1019,7 @@
   },
   "mbid": "ecd78a59-f112-4d30-ae68-6230c6b611cd",
   "nome": "Equaleft",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "ethereal": {
   "etiquetas": {
@@ -1015,7 +1027,7 @@
   },
   "mbid": "a7076cde-8537-455b-a91d-34b39f8b63b6",
   "nome": "ETHEREAL",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "exodus": {
   "etiquetas": {
@@ -1038,7 +1050,7 @@
   },
   "mbid": "18e9bfd5-db23-4bc1-be0f-5710e5d656e4",
   "nome": "Exodus",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "exumer": {
   "etiquetas": {
@@ -1047,7 +1059,7 @@
   },
   "mbid": "ba4b6e1e-30bd-4f9c-a140-21ee1db6d710",
   "nome": "Exumer",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "eyehategod": {
   "etiquetas": {
@@ -1065,7 +1077,7 @@
   },
   "mbid": "b84a243c-c9d0-429b-9e3e-39aa0d6c7f79",
   "nome": "Fathomage",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "fear factory": {
   "etiquetas": {
@@ -1080,7 +1092,7 @@
   },
   "mbid": "c17f08f4-2542-46fb-97f3-3202d60c225a",
   "nome": "Fear Factory",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "fecundation": {
   "etiquetas": {
@@ -1090,22 +1102,23 @@
   },
   "mbid": "442e2591-a3db-47bb-bc71-2d1098f85941",
   "nome": "Fecundation",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "for the pyres": {
   "etiquetas": {},
   "mbid": "846bc170-aff8-4629-84ee-39f1e321bf89",
   "nome": "For The Pyres",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "gaerea": {
   "etiquetas": {
    "black metal": 8,
-   "post-black metal": 4
+   "post-black metal": 4,
+   "post-rock": 1
   },
   "mbid": "cc220a20-9cd4-4dc2-9164-dadd2bb85467",
   "nome": "Gaerea",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "goatwhore": {
   "etiquetas": {
@@ -1116,7 +1129,7 @@
   },
   "mbid": "eb7c29b4-6951-4ac6-8516-4374fb51e6bc",
   "nome": "Goatwhore",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "god dethroned": {
   "etiquetas": {
@@ -1126,19 +1139,19 @@
   },
   "mbid": "2b72f17f-3449-4ce9-9805-9f6839bd909e",
   "nome": "God Dethroned",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "gravekvlt": {
   "etiquetas": {},
   "mbid": "7e872d9d-3910-4b3e-a1ea-13b0d24aca3b",
   "nome": "Gravekvlt",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "gravethorn": {
   "etiquetas": {},
   "mbid": null,
   "nome": "Gravethorn",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "graveworm": {
   "etiquetas": {
@@ -1148,7 +1161,7 @@
   },
   "mbid": "ad3eb8ea-f541-4e3a-b550-7900bdc4992b",
   "nome": "Graveworm",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "groza": {
   "etiquetas": {
@@ -1157,7 +1170,7 @@
   },
   "mbid": "da23cd1c-e0bd-442b-bcbc-811285cd4fe6",
   "nome": "Groza",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "gruesome": {
   "etiquetas": {
@@ -1165,7 +1178,7 @@
   },
   "mbid": "7b615550-e44c-45dc-86bc-b0d3554460d7",
   "nome": "Gruesome",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "hate": {
   "etiquetas": {
@@ -1175,7 +1188,7 @@
   },
   "mbid": "37c5b173-9a5c-4dc5-b636-4c4844a53a95",
   "nome": "Hate",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "homselvareg": {
   "etiquetas": {
@@ -1188,7 +1201,7 @@
   },
   "mbid": "6600fd76-1c3f-47e7-a7ce-cc6e36567098",
   "nome": "Homselvareg",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "horna": {
   "etiquetas": {
@@ -1201,7 +1214,7 @@
   },
   "mbid": "4fa62d5a-89aa-4a5e-b383-b29396eb5c94",
   "nome": "Horna",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "hyperdontia": {
   "etiquetas": {
@@ -1209,7 +1222,7 @@
   },
   "mbid": "7bfc9a9a-ee6a-4a0a-8643-9d790c8d956f",
   "nome": "Hyperdontia",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "hypocrisy": {
   "etiquetas": {
@@ -1222,7 +1235,7 @@
   },
   "mbid": "b1e23ada-a7eb-42d7-91ec-67a43bead43a",
   "nome": "Hypocrisy",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "immolation": {
   "etiquetas": {
@@ -1231,7 +1244,7 @@
   },
   "mbid": "c373c7f0-fddf-4c04-a327-19dd83590753",
   "nome": "Immolation",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "immortal": {
   "etiquetas": {
@@ -1240,7 +1253,7 @@
   },
   "mbid": "b863cf80-19c6-4a87-8e42-6cff7ac8f18f",
   "nome": "Immortal",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "impaled nazarene": {
   "etiquetas": {
@@ -1257,20 +1270,21 @@
   },
   "mbid": "2228019e-67b4-4d2e-a101-f2d5dcaf892f",
   "nome": "Impaled Nazarene",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "in flames": {
   "etiquetas": {
+   "death metal": 1,
    "gothenburg metal": 4,
    "gothenburg sound": 1,
-   "melodic death metal": 25,
-   "melodic metalcore": 1,
+   "melodic death metal": 26,
    "metal": 4,
-   "swedish": 4
+   "swedish": 4,
+   "swedish death metal": 1
   },
   "mbid": "31745282-b1ea-4d62-939f-226b14d68e7c",
   "nome": "In Flames",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "incantation": {
   "etiquetas": {
@@ -1280,13 +1294,13 @@
   },
   "mbid": "c29973c6-1a7c-401d-bce6-67b7240de677",
   "nome": "Incantation",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "inception of fall": {
   "etiquetas": {},
   "mbid": "5fac8485-1031-4421-94c8-bde2e19ce717",
   "nome": "Inception of Fall",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "iotunn": {
   "etiquetas": {
@@ -1298,7 +1312,7 @@
   },
   "mbid": "221026b4-4dbb-4ec9-8105-db847ecc97da",
   "nome": "IOTUNN",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "irae": {
   "etiquetas": {
@@ -1306,7 +1320,7 @@
   },
   "mbid": "4f392c5c-b88e-47bf-94e5-ab1bb5c6e19a",
   "nome": "Irae",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "jade": {
   "etiquetas": {
@@ -1314,7 +1328,7 @@
   },
   "mbid": "ba420e6d-10bb-4dc5-a974-735244e061d0",
   "nome": "Jade",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "jorge palma": {
   "etiquetas": {
@@ -1323,7 +1337,7 @@
   },
   "mbid": "386c9f8f-31d8-4815-b4c5-7c875f96c2b0",
   "nome": "Jorge Palma",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "kataklysm": {
   "etiquetas": {
@@ -1333,7 +1347,7 @@
   },
   "mbid": "91d51bc3-bfcc-49f2-b6c4-d6d205d6291b",
   "nome": "Kataklysm",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "katatonia": {
   "etiquetas": {
@@ -1352,7 +1366,7 @@
   },
   "mbid": "61ed9c9c-79eb-4e8f-8015-bd599ac0ab49",
   "nome": "Katatonia",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "killer be killed": {
   "etiquetas": {
@@ -1364,18 +1378,20 @@
   },
   "mbid": "ace678cd-7e04-4844-9971-8e71bb3fc5e3",
   "nome": "Killer Be Killed",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "konvent": {
   "etiquetas": {
-   "death metal": 1,
+   "death metal": 2,
+   "death-doom metal": 1,
    "doom death": 1,
    "doom death metal": 1,
-   "doom metal": 2
+   "doom metal": 3,
+   "metal": 1
   },
   "mbid": "fd909c71-b54f-4e9d-bbf7-b2f53abf6142",
   "nome": "Konvent",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "korn": {
   "etiquetas": {
@@ -1390,7 +1406,7 @@
   },
   "mbid": "ac865b2e-bba8-4f5a-8756-dd40d5e39f46",
   "nome": "Korn",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "kreator": {
   "etiquetas": {
@@ -1406,7 +1422,7 @@
   },
   "mbid": "39822e8d-f24e-4f07-b51b-28b22e59fbdb",
   "nome": "Kreator",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "kristailer": {
   "etiquetas": {
@@ -1414,19 +1430,19 @@
   },
   "mbid": "be5d7f74-4a5a-4b7d-b4b3-cbd14bf00ed5",
   "nome": "Kristailer",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "kyuss": {
   "etiquetas": {
-   "desert rock": 3,
+   "desert rock": 4,
    "palm desert scene": 1,
    "rock": 1,
-   "stoner metal": 5,
-   "stoner rock": 13
+   "stoner metal": 6,
+   "stoner rock": 14
   },
   "mbid": "ea0f2a37-7007-4217-a812-396227f5013a",
   "nome": "Kyuss",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "lamb of god": {
   "etiquetas": {
@@ -1437,7 +1453,7 @@
   },
   "mbid": "298909e4-ebcb-47b8-95e9-cc53b087fc65",
   "nome": "Lamb of God",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "led zeppelin": {
   "etiquetas": {
@@ -1460,7 +1476,7 @@
   },
   "mbid": "678d88b2-87b0-403b-b63d-5da7465aecc3",
   "nome": "Led Zeppelin",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "left to die": {
   "etiquetas": {
@@ -1468,7 +1484,7 @@
   },
   "mbid": "c4251b56-da4c-43a4-8760-4f2aca520a02",
   "nome": "Left to Die",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "legion of the damned": {
   "etiquetas": {
@@ -1479,7 +1495,7 @@
   },
   "mbid": "ee07606a-f44a-4050-bc9b-b89bc098c01a",
   "nome": "Legion Of The Damned",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "lik": {
   "etiquetas": {
@@ -1488,7 +1504,7 @@
   },
   "mbid": "4136d2e9-71be-4723-816a-8ced5e30ef6a",
   "nome": "LIK",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "limp bizkit": {
   "etiquetas": {
@@ -1512,7 +1528,7 @@
   },
   "mbid": "8f9d6bb2-dba4-4cca-9967-cc02b9f4820c",
   "nome": "Limp Bizkit",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "litosth": {
   "etiquetas": {
@@ -1522,7 +1538,7 @@
   },
   "mbid": "6b4260c7-5ec3-4498-841a-5900d49a5d42",
   "nome": "Litosth",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "lomsk": {
   "etiquetas": {
@@ -1534,7 +1550,7 @@
   },
   "mbid": "1c3f401f-2bcd-43af-876f-9a15c416edb8",
   "nome": "Lömsk",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "machine head": {
   "etiquetas": {
@@ -1547,7 +1563,7 @@
   },
   "mbid": "22a1f4d7-81ff-4216-ac06-3387da6bc118",
   "nome": "Machine Head",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "manbryne": {
   "etiquetas": {
@@ -1555,7 +1571,7 @@
   },
   "mbid": "43eac388-75bd-4bbd-9156-fbfcf4cea9e3",
   "nome": "Mānbryne",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "marduk": {
   "etiquetas": {
@@ -1563,7 +1579,7 @@
   },
   "mbid": "b7dc7c76-53f1-49ac-8dc2-d469ed7f8e65",
   "nome": "Marduk",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "mare": {
   "etiquetas": {
@@ -1574,7 +1590,7 @@
   },
   "mbid": "848f9526-f93f-4e86-b108-afccf83dbf6a",
   "nome": "Mare",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "marilyn manson": {
   "etiquetas": {
@@ -1590,7 +1606,7 @@
   },
   "mbid": "5dfdca28-9ddc-4853-933c-8bc97d87beec",
   "nome": "Marilyn Manson",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "marthyrium": {
   "etiquetas": {
@@ -1598,7 +1614,7 @@
   },
   "mbid": "fae4b536-48f7-44c9-98e1-31675316d581",
   "nome": "Marthyrium",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "massacre": {
   "etiquetas": {
@@ -1607,7 +1623,7 @@
   },
   "mbid": "e22e4f7f-0973-4e45-a245-6bb59edbb07a",
   "nome": "Massacre",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "mastodon": {
   "etiquetas": {
@@ -1623,7 +1639,7 @@
   },
   "mbid": "bc5e2ad6-0a4a-4d90-b911-e9a7e6861727",
   "nome": "Mastodon",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "mayhem": {
   "etiquetas": {
@@ -1633,7 +1649,7 @@
   },
   "mbid": "c5f9e699-7b0d-4030-86dd-7acc8250d147",
   "nome": "Mayhem",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "medico peste": {
   "etiquetas": {
@@ -1641,7 +1657,7 @@
   },
   "mbid": "08ce398b-f73f-42d7-ae96-2050d34cc869",
   "nome": "Medico Peste",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "megadeth": {
   "etiquetas": {
@@ -1656,7 +1672,7 @@
   },
   "mbid": "a9044915-8be3-4c7e-b11f-9e2d2ea0a91e",
   "nome": "Megadeth",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "mercenary": {
   "etiquetas": {
@@ -1668,7 +1684,7 @@
   },
   "mbid": "c8be81ab-b536-4499-9d16-da997125e942",
   "nome": "Mercenary",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "meshuggah": {
   "etiquetas": {
@@ -1683,7 +1699,7 @@
   },
   "mbid": "cf8b3b8c-118e-4136-8d1d-c37091173413",
   "nome": "Meshuggah",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "mestis": {
   "etiquetas": {
@@ -1695,7 +1711,7 @@
   },
   "mbid": "b8949d90-2537-48b3-8cec-b17e41d8e1f0",
   "nome": "Mestís",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "metallica": {
   "etiquetas": {
@@ -1709,7 +1725,7 @@
   },
   "mbid": "65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab",
   "nome": "Metallica",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "mgła": {
   "etiquetas": {
@@ -1722,7 +1738,7 @@
   },
   "mbid": "e7b4c928-8c45-4ecf-9f08-da64fe5c2ddd",
   "nome": "Mgła",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "midnight": {
   "etiquetas": {
@@ -1736,13 +1752,13 @@
   },
   "mbid": "9b6f11f4-bef1-4265-987b-816bbbb67be1",
   "nome": "Midnight",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "mind conflict": {
   "etiquetas": {},
   "mbid": "91321ffd-c318-4e2e-881d-641a0bb9d773",
   "nome": "Mind Conflict",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "misery index": {
   "etiquetas": {
@@ -1752,7 +1768,7 @@
   },
   "mbid": "f9b57146-c5ce-41ad-adfb-ee904a4f7b19",
   "nome": "Misery Index",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "moonspell": {
   "etiquetas": {
@@ -1771,7 +1787,7 @@
   },
   "mbid": "4355a36d-805e-478d-8589-64f0292724b2",
   "nome": "Morbid Angel",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "more than a thousand": {
   "etiquetas": {
@@ -1780,7 +1796,7 @@
   },
   "mbid": "06c1bbff-8e9f-42d1-82c3-36ed0e0771eb",
   "nome": "More Than a Thousand",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "mors principium est": {
   "etiquetas": {
@@ -1790,7 +1806,7 @@
   },
   "mbid": "8d08484c-c532-457a-a04c-2510da38744e",
   "nome": "Mors Principium Est",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "mortician": {
   "etiquetas": {
@@ -1801,7 +1817,7 @@
   },
   "mbid": "e79731e0-4af1-4104-825e-e070b9592bf0",
   "nome": "Mortician",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "mudvayne": {
   "etiquetas": {
@@ -1810,7 +1826,7 @@
   },
   "mbid": "f1c8da15-b408-4149-b863-f1cbe9971f19",
   "nome": "Mudvayne",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "mushroomhead": {
   "etiquetas": {
@@ -1822,7 +1838,7 @@
   },
   "mbid": "6e755d2d-0b47-449d-b03f-fcacec33aab2",
   "nome": "Mushroomhead",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "music in low frequencies": {
   "etiquetas": {
@@ -1831,7 +1847,7 @@
   },
   "mbid": "0f13d4ab-2c84-4933-88ae-72513dccc5df",
   "nome": "Music In Low Frequencies",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "ne obliviscaris": {
   "etiquetas": {
@@ -1840,7 +1856,7 @@
   },
   "mbid": "75359245-49cf-4991-932f-e078408481f2",
   "nome": "Ne Obliviscaris",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "necrofier": {
   "etiquetas": {
@@ -1849,7 +1865,7 @@
   },
   "mbid": "4b44508c-b889-43b9-a9d8-3754d1b0b78b",
   "nome": "Necrofier",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "necrophobic": {
   "etiquetas": {
@@ -1861,13 +1877,13 @@
   },
   "mbid": "76bea740-9961-400e-845c-33c189ad9eda",
   "nome": "Necrophobic",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "nel buio": {
   "etiquetas": {},
   "mbid": "266e58e0-a2f7-40e6-b459-9f36de4d847f",
   "nome": "Nel Buio",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "nervosa": {
   "etiquetas": {
@@ -1886,7 +1902,7 @@
   },
   "mbid": "ea01b409-1ffc-4cd2-94a6-50c9a8a08a26",
   "nome": "Nervosa",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "nevermore": {
   "etiquetas": {
@@ -1898,7 +1914,7 @@
   },
   "mbid": "7d093650-89be-4108-842b-ba7f5367504b",
   "nome": "Nevermore",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "night verses": {
   "etiquetas": {
@@ -1910,25 +1926,25 @@
   },
   "mbid": "a61d862c-2714-47a7-b68b-2870a753f4a8",
   "nome": "Night Verses",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "ninkharsag": {
   "etiquetas": {
    "black metal": 1,
-   "melodic black metal": 1
+   "melodic black metal": 2
   },
   "mbid": "174d015e-234b-4313-afc3-4cd4a937c1b6",
   "nome": "Ninkharsag",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "nirvana": {
   "etiquetas": {
-   "90s": 4,
+   "90s": 5,
    "acoustic rock": 8,
    "alternative": 1,
    "alternative metal": 1,
    "alternative pop": 1,
-   "alternative rock": 30,
+   "alternative rock": 31,
    "alternative/indie rock": 1,
    "ambient": 1,
    "american": 8,
@@ -1939,7 +1955,7 @@
    "ethereal": 1,
    "ethnic": 1,
    "experimental": 1,
-   "grunge": 68,
+   "grunge": 70,
    "grunge rock": 1,
    "hard rock": 1,
    "hip hop": 1,
@@ -1956,7 +1972,7 @@
    "punk": 2,
    "punk rock": 1,
    "rock": 26,
-   "seattle": 6,
+   "seattle": 7,
    "sludge metal": 3,
    "underground hip hop": 1,
    "united states": 1,
@@ -1964,7 +1980,7 @@
   },
   "mbid": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
   "nome": "Nirvana",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "noctem": {
   "etiquetas": {
@@ -1972,13 +1988,13 @@
   },
   "mbid": "096f4a0c-d7e4-4bbe-8617-92c938566e2b",
   "nome": "Noctem",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "nox terror": {
   "etiquetas": {},
   "mbid": "e73012e9-d8f6-499d-bd09-921dcc01d166",
   "nome": "Nox Terror",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "obituary": {
   "etiquetas": {
@@ -1988,7 +2004,7 @@
   },
   "mbid": "2e8ac3ed-2a89-4377-ba80-790106aba554",
   "nome": "Obituary",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "obscura": {
   "etiquetas": {
@@ -2001,7 +2017,7 @@
   },
   "mbid": "f002e30d-401c-44b1-82e0-d6796870594d",
   "nome": "Obscura",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "odium humani generis": {
   "etiquetas": {
@@ -2010,7 +2026,7 @@
   },
   "mbid": "4b3008d2-408e-4866-820a-9ba450152445",
   "nome": "Odium Humani Generis",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "okkultist": {
   "etiquetas": {
@@ -2019,13 +2035,13 @@
   },
   "mbid": "157483c7-19cf-41c8-bec9-7a0c6ad70ecd",
   "nome": "Okkultist",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "olly steele": {
   "etiquetas": {},
   "mbid": "6c1dca73-f7ef-4902-bfd7-66e0c12aa10d",
   "nome": "Olly Steele",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "omnivide": {
   "etiquetas": {
@@ -2034,7 +2050,7 @@
   },
   "mbid": "870a1a09-4944-42ad-b23c-fc2fdffabb40",
   "nome": "Omnivide",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "onslaught": {
   "etiquetas": {
@@ -2051,7 +2067,7 @@
   },
   "mbid": "faa76524-c57c-4303-843e-925f5aa02f87",
   "nome": "Onslaught",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "opeth": {
   "etiquetas": {
@@ -2065,15 +2081,15 @@
    "melodic black metal": 1,
    "melodic death metal": 1,
    "metal": 6,
-   "progressive death metal": 19,
-   "progressive metal": 24,
-   "progressive rock": 14,
+   "progressive death metal": 20,
+   "progressive metal": 25,
+   "progressive rock": 15,
    "swedish": 2,
    "vyrzukhisuc-artiest": 1
   },
   "mbid": "c14b4180-dc87-481e-b17a-64e4150f90f6",
   "nome": "Opeth",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "orbit culture": {
   "etiquetas": {
@@ -2083,7 +2099,7 @@
   },
   "mbid": "c4f8b170-36cf-4774-bbe9-8d93d204a681",
   "nome": "Orbit Culture",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "orthodox": {
   "etiquetas": {
@@ -2094,7 +2110,7 @@
   },
   "mbid": "a7629008-f140-4880-9b4b-ced9a730b2c1",
   "nome": "Orthodox",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "overkill": {
   "etiquetas": {
@@ -2105,10 +2121,11 @@
   },
   "mbid": "97fa7dd1-4706-4fad-b6ff-e099a37837fc",
   "nome": "Overkill",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "ozzy osbourne": {
   "etiquetas": {
+   "alternative metal": 1,
    "british": 5,
    "glam metal": 4,
    "hard rock": 13,
@@ -2122,7 +2139,7 @@
   },
   "mbid": "8aa5b65a-5b3c-4029-92bf-47a544356934",
   "nome": "Ozzy Osbourne",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "panzerfaust": {
   "etiquetas": {
@@ -2130,7 +2147,7 @@
   },
   "mbid": "152f4837-ef8e-4cf2-8367-90d9117c5f87",
   "nome": "Panzerfaust",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "papa roach": {
   "etiquetas": {
@@ -2145,7 +2162,7 @@
   },
   "mbid": "c5eb9407-caeb-4303-b383-6929aa94021c",
   "nome": "Papa Roach",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "patristic": {
   "etiquetas": {
@@ -2157,7 +2174,7 @@
   },
   "mbid": "f130f05f-3afa-4bf5-b22d-334fa7534378",
   "nome": "Patristic",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "pentacle": {
   "etiquetas": {
@@ -2165,7 +2182,7 @@
   },
   "mbid": "d9d39caa-68bb-4b14-b3d4-4107daaf8877",
   "nome": "Pentacle",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "perennial isolation": {
   "etiquetas": {
@@ -2173,7 +2190,7 @@
   },
   "mbid": "901c9af3-617a-46f2-9b25-c1bc21633271",
   "nome": "Perennial Isolation",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "possessed": {
   "etiquetas": {
@@ -2187,7 +2204,7 @@
   },
   "mbid": "709e937c-496d-4b7f-9219-d5eb9d8b2e2f",
   "nome": "Possessed",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "primordial": {
   "etiquetas": {
@@ -2200,7 +2217,7 @@
   },
   "mbid": "eacf66a8-8ea0-41e4-879e-fcc61bcb03f0",
   "nome": "Primordial",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "progenie terrestre pura": {
   "etiquetas": {
@@ -2216,7 +2233,7 @@
   },
   "mbid": "0db0f02e-31fe-4251-82a6-d519648e7ef8",
   "nome": "Progenie Terrestre Pura",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "puscifer": {
   "etiquetas": {
@@ -2233,13 +2250,13 @@
   },
   "mbid": "6e4277d8-7b64-44a3-b823-13bd15114e22",
   "nome": "Puscifer",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "quantum to infinity": {
   "etiquetas": {},
   "mbid": null,
   "nome": "Quantum To Infinity",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "rage against the machine": {
   "etiquetas": {
@@ -2254,7 +2271,7 @@
   },
   "mbid": "3798b104-01cb-484c-a3b0-56adc6399b80",
   "nome": "Rage Against The Machine",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "redemptus": {
   "etiquetas": {},
@@ -2274,7 +2291,7 @@
   },
   "mbid": "2441c9e6-7e05-44f1-8da9-62025df367ab",
   "nome": "Revocation",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "richard dawkins": {
   "etiquetas": {
@@ -2285,7 +2302,7 @@
   },
   "mbid": "e6747806-0dcf-4688-91a0-a5ffb4143286",
   "nome": "Richard Dawkins",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "rivers of nihil": {
   "etiquetas": {
@@ -2296,7 +2313,7 @@
   },
   "mbid": "a802fee7-86d5-4043-94a3-a5cc5b121cc9",
   "nome": "Rivers of Nihil",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "rotting christ": {
   "etiquetas": {
@@ -2308,7 +2325,7 @@
   },
   "mbid": "2d576cfe-7669-4af0-a66a-86c8362f47c5",
   "nome": "Rotting Christ",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "sacred reich": {
   "etiquetas": {
@@ -2318,7 +2335,7 @@
   },
   "mbid": "05ada461-fa66-4c15-a1c1-206fda754d18",
   "nome": "Sacred Reich",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "sadus": {
   "etiquetas": {
@@ -2329,7 +2346,7 @@
   },
   "mbid": "235f642f-a66f-40fb-a585-13d05ecaee47",
   "nome": "Sadus",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "samael": {
   "etiquetas": {
@@ -2341,7 +2358,7 @@
   },
   "mbid": "6a2ca1ac-408d-49b0-a7f6-cd608f2f684f",
   "nome": "Samael",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "saor": {
   "etiquetas": {
@@ -2356,7 +2373,7 @@
   },
   "mbid": "cf55e880-3750-4e4f-a772-0482801a7d3a",
   "nome": "Saor",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "satyricon": {
   "etiquetas": {
@@ -2366,7 +2383,7 @@
   },
   "mbid": "8eed05a5-e9a1-4dda-8b33-e354c4ecc8b6",
   "nome": "Satyricon",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "scorching tomb": {
   "etiquetas": {
@@ -2374,7 +2391,7 @@
   },
   "mbid": "87bee4d2-6d97-4293-92bf-c5bc8c6d8c81",
   "nome": "Scorching Tomb",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "sear": {
   "etiquetas": {
@@ -2386,7 +2403,7 @@
   },
   "mbid": "c735a017-5dd9-4595-9d9a-eac151b2fd84",
   "nome": "Sear",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "septicflesh": {
   "etiquetas": {
@@ -2400,7 +2417,7 @@
   },
   "mbid": "f23d00be-5619-43aa-a9b0-b32b73e5ba4f",
   "nome": "Septicflesh",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "sepulchral curse": {
   "etiquetas": {
@@ -2408,7 +2425,7 @@
   },
   "mbid": "7c39b452-f549-4e91-b640-8f598d3af601",
   "nome": "Sepulchral Curse",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "setentia": {
   "etiquetas": {
@@ -2420,7 +2437,7 @@
   },
   "mbid": "34722ae7-2813-44a4-9ef3-14a5a0d9a080",
   "nome": "Setentia",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "seth": {
   "etiquetas": {
@@ -2428,7 +2445,7 @@
   },
   "mbid": "58a0859f-fddd-47f7-93f0-3a941a33d3a8",
   "nome": "Seth",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "sijjin": {
   "etiquetas": {
@@ -2437,13 +2454,13 @@
   },
   "mbid": "e81b5cac-043d-44ba-ab74-c84ba341b3d7",
   "nome": "Sijjin",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "sirius": {
   "etiquetas": {},
   "mbid": "b5fe15b8-478c-4142-bc1f-4e078024f1b0",
   "nome": "SiriuS",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "skeletonwitch": {
   "etiquetas": {
@@ -2454,20 +2471,22 @@
   },
   "mbid": "99b3468f-ade6-45b9-b3b8-edbcfd9d553a",
   "nome": "Skeletonwitch",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "slayer": {
   "etiquetas": {
-   "crossover thrash": 2,
+   "crossover thrash": 3,
+   "groove metal": 1,
+   "hardcore punk": 1,
    "heavy metal": 3,
    "metal": 4,
    "nu metal": 2,
    "speed metal": 4,
-   "thrash metal": 30
+   "thrash metal": 31
   },
   "mbid": "bdacc37b-8633-4bf8-9dd5-4662ee651aec",
   "nome": "Slayer",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "slipknot": {
   "etiquetas": {
@@ -2481,7 +2500,7 @@
   },
   "mbid": "a466c2a2-6517-42fb-a160-1087c3bafd9f",
   "nome": "Slipknot",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "slugdge": {
   "etiquetas": {
@@ -2494,7 +2513,7 @@
   },
   "mbid": "ff22863c-7d23-4c47-b41c-29c0d2ad999d",
   "nome": "Slugdge",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "snet": {
   "etiquetas": {
@@ -2502,7 +2521,7 @@
   },
   "mbid": "e9be48df-ab41-42b2-a239-5e7b1d4062c4",
   "nome": "Sněť",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "sodom": {
   "etiquetas": {
@@ -2514,7 +2533,7 @@
   },
   "mbid": "2251718f-7b5c-4a92-9267-895125c594d3",
   "nome": "Sodom",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "soulfly": {
   "etiquetas": {
@@ -2528,7 +2547,7 @@
   },
   "mbid": "832a43c7-aa7d-439b-a6b4-4f1afa671c24",
   "nome": "Soulfly",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "spectral wound": {
   "etiquetas": {
@@ -2536,7 +2555,7 @@
   },
   "mbid": "48346ead-4802-41ec-84e6-c2cf191b5ab2",
   "nome": "Spectral Wound",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "stargazer": {
   "etiquetas": {
@@ -2549,20 +2568,20 @@
   },
   "mbid": "f9ae2a17-e76d-40e3-9ebf-315655ae08ab",
   "nome": "StarGazer",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "stone sour": {
   "etiquetas": {
-   "alternative metal": 6,
+   "alternative metal": 7,
    "alternative rock": 3,
-   "hard rock": 5,
-   "heavy metal": 3,
+   "hard rock": 6,
+   "heavy metal": 4,
    "nu metal": 2,
    "post-grunge": 5
   },
   "mbid": "4ca783b7-5bf7-4348-b494-46680660050f",
   "nome": "Stone Sour",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "storm of darkness": {
   "etiquetas": {
@@ -2573,7 +2592,7 @@
   },
   "mbid": "8bf35b49-2f42-4184-a713-0105a0d8f58c",
   "nome": "Storm of Darkness",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "strapping young lad": {
   "etiquetas": {
@@ -2583,7 +2602,7 @@
   },
   "mbid": "584b72a4-45f7-46ce-b440-e9ee579d71c4",
   "nome": "Strapping Young Lad",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "suffocation": {
   "etiquetas": {
@@ -2595,7 +2614,7 @@
   },
   "mbid": "5db9f569-cadd-4f8b-b460-d4031b0b3716",
   "nome": "Suffocation",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "suicidal angels": {
   "etiquetas": {
@@ -2603,7 +2622,7 @@
   },
   "mbid": "b7aca0d1-d56d-4066-b204-58ecaafc88e6",
   "nome": "Suicidal Angels",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "system of a down": {
   "etiquetas": {
@@ -2615,7 +2634,7 @@
   },
   "mbid": "cc0b7089-c08d-4c10-b6b0-873582c17fd6",
   "nome": "System Of A Down",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "testament": {
   "etiquetas": {
@@ -2625,7 +2644,7 @@
   },
   "mbid": "05106775-5d45-4131-aecc-1177f813ba11",
   "nome": "Testament",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "the crown": {
   "etiquetas": {
@@ -2639,23 +2658,23 @@
   },
   "mbid": "19710493-0b3e-42de-bbff-eaf7b11b5c75",
   "nome": "The Crown",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "the day of the beast": {
   "etiquetas": {},
   "mbid": "369ce384-ac60-449c-991d-aa0d9ed39aa9",
   "nome": "The Day Of The Beast",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "the halo effect": {
   "etiquetas": {
    "death metal": 5,
-   "melodic death metal": 7,
+   "melodic death metal": 8,
    "metal": 4
   },
   "mbid": "4e6e78c6-160f-4e2b-8b25-3227a4ec677f",
   "nome": "The Halo Effect",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "the ocean": {
   "etiquetas": {
@@ -2669,7 +2688,7 @@
   },
   "mbid": "8d0acf0e-c099-49ac-b4b3-d57ca9eb2561",
   "nome": "The Ocean",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "the offspring": {
   "etiquetas": {
@@ -2687,7 +2706,7 @@
   },
   "mbid": "23a03e33-a603-404e-bcbf-2c00159d7067",
   "nome": "The Offspring",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "the ruins of beverast": {
   "etiquetas": {
@@ -2703,7 +2722,7 @@
   },
   "mbid": "e4ff2368-1744-4048-a338-5a5782499644",
   "nome": "The Ruins Of Beverast",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "thou": {
   "etiquetas": {
@@ -2713,25 +2732,26 @@
   },
   "mbid": "f8ba33be-c51b-4507-9de4-ea1e9f154e6c",
   "nome": "Thou",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "throwdown": {
   "etiquetas": {
-   "beatdown hardcore": 1,
+   "beatdown hardcore": 2,
    "groove metal": 1,
    "hardcore": 1,
+   "hardcore punk": 1,
    "metal": 1,
    "metalcore": 5
   },
   "mbid": "af7c56d2-8584-424a-97f9-f365f50e8868",
   "nome": "Throwdown",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "thy throne": {
   "etiquetas": {},
   "mbid": null,
   "nome": "Thy Throne",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "thyrfing": {
   "etiquetas": {
@@ -2743,7 +2763,7 @@
   },
   "mbid": "f2906f32-a018-4104-addc-8fe943d7e859",
   "nome": "Thyrfing",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "tiamat": {
   "etiquetas": {
@@ -2756,7 +2776,7 @@
   },
   "mbid": "8930ec4e-51c7-4905-ac40-684459878085",
   "nome": "Tiamat",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "tool": {
   "etiquetas": {
@@ -2774,7 +2794,7 @@
   },
   "mbid": "66fc5bf8-daa4-4241-b378-9bc9077939d2",
   "nome": "TOOL",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "torchia": {
   "etiquetas": {
@@ -2782,7 +2802,7 @@
   },
   "mbid": "2e841c91-6d23-42d2-b483-44fcd2b04605",
   "nome": "Torchia",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "triptykon": {
   "etiquetas": {
@@ -2800,7 +2820,7 @@
   },
   "mbid": "a939eab5-3d20-40e8-8edb-7207bc99cfc4",
   "nome": "Triptykon",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "tsatthoggua": {
   "etiquetas": {
@@ -2809,13 +2829,13 @@
   },
   "mbid": "82af4331-5447-4d1f-a519-eb4cd078b9c3",
   "nome": "Tsatthoggua",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "tvmvlo": {
   "etiquetas": {},
   "mbid": null,
   "nome": "Tvmvlo",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "uada": {
   "etiquetas": {
@@ -2829,7 +2849,7 @@
   },
   "mbid": "65332881-b3fa-45a9-ae8a-9fc921d42b6f",
   "nome": "Uada",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "ulcerate": {
   "etiquetas": {
@@ -2843,39 +2863,42 @@
   },
   "mbid": "bfe00ef8-f6f2-4810-999e-65e46b5970ab",
   "nome": "Ulcerate",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "ulver": {
   "etiquetas": {
-   "ambient": 6,
-   "art rock": 2,
-   "atmospheric black metal": 3,
+   "ambient": 7,
+   "art rock": 3,
+   "atmospheric black metal": 5,
    "avant-garde": 3,
    "avant-garde metal": 1,
-   "black metal": 9,
+   "black metal": 10,
    "dark ambient": 1,
    "drone metal": 1,
-   "electronic": 6,
+   "electronic": 7,
    "experimental": 2,
    "experimental rock": 1,
    "film score": 1,
-   "folk": 1,
-   "folk metal": 2,
-   "hard rock": 1,
+   "folk metal": 3,
    "heavy metal": 1,
    "industrial metal": 1,
-   "neofolk": 1,
+   "melodic black metal": 1,
+   "metal": 1,
    "norwegian": 2,
    "pagan black metal": 1,
+   "poetry": 1,
    "pop": 1,
-   "post black": 2,
+   "post black": 1,
    "post-industrial": 1,
    "progressive metal": 1,
-   "trip hop": 2
+   "psychedelic": 1,
+   "symphonic black metal": 1,
+   "synth-pop": 1,
+   "trip hop": 3
   },
   "mbid": "7d209631-ccb8-4a87-8516-64abe4c22dba",
   "nome": "Ulver",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "unleashed": {
   "etiquetas": {
@@ -2884,7 +2907,7 @@
   },
   "mbid": "4dffdaf8-8fb8-4b3d-8088-427b1e9d1af3",
   "nome": "Unleashed",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "urne": {
   "etiquetas": {
@@ -2894,7 +2917,7 @@
   },
   "mbid": "4409b3f3-a6f3-46c5-8339-dff67e7aaadb",
   "nome": "URNE",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "vacuous": {
   "etiquetas": {
@@ -2902,7 +2925,7 @@
   },
   "mbid": "8331d770-f379-420c-aabc-d8c1ebdc12f3",
   "nome": "Vacuous",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "vader": {
   "etiquetas": {
@@ -2914,7 +2937,7 @@
   },
   "mbid": "db859a53-b7ca-4892-bcda-5ef78d2c891f",
   "nome": "Vader",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "vastum": {
   "etiquetas": {
@@ -2923,7 +2946,7 @@
   },
   "mbid": "5b4e98d6-0b54-4728-92ff-cd34afe0fb98",
   "nome": "Vastum",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "vision divine": {
   "etiquetas": {
@@ -2932,7 +2955,7 @@
   },
   "mbid": "c8be19e8-b7fa-481e-b453-ee4214335824",
   "nome": "Vision Divine",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "vital remains": {
   "etiquetas": {
@@ -2940,7 +2963,7 @@
   },
   "mbid": "39977a2d-659a-43e6-b2ad-0c33687624f7",
   "nome": "Vital Remains",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "vltimas": {
   "etiquetas": {
@@ -2948,7 +2971,7 @@
   },
   "mbid": "d5c31f7c-f0c2-4703-b93c-893ba78716ae",
   "nome": "VLTIMAS",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "warbringer": {
   "etiquetas": {
@@ -2957,7 +2980,7 @@
   },
   "mbid": "089708ec-2c4a-4159-a3da-2fbb8119736e",
   "nome": "Warbringer",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "warfect": {
   "etiquetas": {
@@ -2965,7 +2988,7 @@
   },
   "mbid": "c57bc70c-ddcc-48f9-b5d5-cd5776e5a25c",
   "nome": "Warfect",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "watain": {
   "etiquetas": {
@@ -2974,7 +2997,7 @@
   },
   "mbid": "8c51b06d-b678-4bbf-aeac-7295dfb69d13",
   "nome": "Watain",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "whitechapel": {
   "etiquetas": {
@@ -2984,19 +3007,19 @@
   },
   "mbid": "56ba013c-610e-4d9b-98ed-c2ccff977a9e",
   "nome": "Whitechapel",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "wrath of logarius": {
   "etiquetas": {},
   "mbid": "348eeb1f-dba5-4e05-8f06-fb046d438692",
   "nome": "Wrath of Logarius",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "xenoblight": {
   "etiquetas": {},
   "mbid": "2efc6802-8eb2-4eaa-aa49-35f2c585ed22",
   "nome": "Xenoblight",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  },
  "yyrkoon": {
   "etiquetas": {
@@ -3007,6 +3030,6 @@
   },
   "mbid": "84f8fb72-77ff-4de7-8537-4a0581fe3cd7",
   "nome": "Yyrkoon",
-  "verificado": "2026-11-03"
+  "verificado": "2026-12-04"
  }
 }
