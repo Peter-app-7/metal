@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T15:57:26+00:00",
+ "atualizado": "2026-12-06T00:26:29+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
@@ -7,7 +7,7 @@
   "agenda": {
    "estado": "ok",
    "linhas": 126,
-   "futuras": 120,
+   "futuras": 110,
    "rejeitadas": [],
    "quase": [
     {
@@ -16892,61 +16892,6 @@
  ],
  "festivais": [
   {
-   "id": "fest-2026-12-04-butchery at christmas time",
-   "nome": "Butchery At Christmas Time",
-   "data_inicio": "2026-12-04",
-   "data_fim": "2026-12-05",
-   "local": "Neverlate",
-   "cidade": "Covilhã",
-   "link": "https://www.caminhosmetalicos.com/agenda/",
-   "bandas": [],
-   "tem_minhas": false,
-   "fontes": [
-    "Caminhos Metálicos"
-   ]
-  },
-  {
-   "id": "fest-2026-12-04-invicta requiem mass ix",
-   "nome": "Invicta Requiem Mass IX",
-   "data_inicio": "2026-12-04",
-   "data_fim": "2026-12-05",
-   "local": "Válega",
-   "cidade": "Válega – Ovar",
-   "link": "https://www.caminhosmetalicos.com/agenda/",
-   "bandas": [],
-   "tem_minhas": false,
-   "fontes": [
-    "Caminhos Metálicos"
-   ]
-  },
-  {
-   "id": "fest-2026-12-05-heavy duty fest warm up",
-   "nome": "Heavy Duty Fest Warm Up",
-   "data_inicio": "2026-12-05",
-   "data_fim": "2026-12-05",
-   "local": "Woodstock 69",
-   "cidade": "Porto",
-   "link": "https://www.caminhosmetalicos.com/agenda/",
-   "bandas": [
-    {
-     "nome": "Wanderer",
-     "minha": false
-    },
-    {
-     "nome": "Ladon Heads",
-     "minha": false
-    },
-    {
-     "nome": "Ashen Throne",
-     "minha": false
-    }
-   ],
-   "tem_minhas": false,
-   "fontes": [
-    "Caminhos Metálicos"
-   ]
-  },
-  {
    "id": "fest-2026-12-12-heavy duty fest",
    "nome": "Heavy Duty Fest",
    "data_inicio": "2026-12-12",
@@ -17550,20 +17495,6 @@
    ]
   },
   {
-   "id": "fest-2026-12-04-butchery at christmas time",
-   "nome": "Butchery At Christmas Time",
-   "data_inicio": "2026-12-04",
-   "data_fim": "2026-12-05",
-   "local": "Neverlate",
-   "cidade": "Covilhã",
-   "link": "https://www.caminhosmetalicos.com/agenda/",
-   "bandas": [],
-   "tem_minhas": false,
-   "fontes": [
-    "Caminhos Metálicos"
-   ]
-  },
-  {
    "id": "fest-2027-07-08-cerco de sortelha",
    "nome": "Cerco de Sortelha",
    "data_inicio": "2027-07-08",
@@ -17592,53 +17523,12 @@
    ]
   },
   {
-   "id": "fest-2026-12-05-heavy duty fest warm up",
-   "nome": "Heavy Duty Fest Warm Up",
-   "data_inicio": "2026-12-05",
-   "data_fim": "2026-12-05",
-   "local": "Woodstock 69",
-   "cidade": "Porto",
-   "link": "https://www.caminhosmetalicos.com/agenda/",
-   "bandas": [
-    {
-     "nome": "Wanderer",
-     "minha": false
-    },
-    {
-     "nome": "Ladon Heads",
-     "minha": false
-    },
-    {
-     "nome": "Ashen Throne",
-     "minha": false
-    }
-   ],
-   "tem_minhas": false,
-   "fontes": [
-    "Caminhos Metálicos"
-   ]
-  },
-  {
    "id": "fest-2027-07-24-insanu metal fest",
    "nome": "Insanu Metal Fest",
    "data_inicio": "2027-07-24",
    "data_fim": "2027-07-24",
    "local": "Serôa",
    "cidade": "Paços de Ferreira",
-   "link": "https://www.caminhosmetalicos.com/agenda/",
-   "bandas": [],
-   "tem_minhas": false,
-   "fontes": [
-    "Caminhos Metálicos"
-   ]
-  },
-  {
-   "id": "fest-2026-12-04-invicta requiem mass ix",
-   "nome": "Invicta Requiem Mass IX",
-   "data_inicio": "2026-12-04",
-   "data_fim": "2026-12-05",
-   "local": "Válega",
-   "cidade": "Válega – Ovar",
    "link": "https://www.caminhosmetalicos.com/agenda/",
    "bandas": [],
    "tem_minhas": false,
@@ -17955,6 +17845,66 @@
  ],
  "noticias": [
   {
+   "titulo": "\"It's a tribute band.\" Zakk Wylde tells fans not to expect any new music from Pantera",
+   "link": "https://www.loudersound.com/bands-artists/its-a-tribute-band-zakk-wylde-tells-fans-not-to-expect-any-new-music-from-pantera",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-05T22:00:00+00:00"
+  },
+  {
+   "titulo": "SEVENDUST's MORGAN ROSE Details Recent Back, Shoulder And Chest Injuries: 'It's Definitely Not Getting Easier'",
+   "link": "https://blabbermouth.net/news/sevendusts-morgan-rose-details-recent-back-shoulder-and-chest-injuries-its-definitely-not-getting-easier",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-05T21:53:49+00:00"
+  },
+  {
+   "titulo": "QUEEN's BRIAN MAY Says Smartphones Have Taken Away The Freedom To Improvise Live: 'You Are Playing For All Time, All The Time'",
+   "link": "https://blabbermouth.net/news/queens-brian-may-says-smartphones-have-taken-away-the-freedom-to-improvise-live-you-are-playing-for-all-time-all-the-time",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-05T20:52:17+00:00"
+  },
+  {
+   "titulo": "JETHRO TULL's IAN ANDERSON: DONALD TRUMP, J.D. VANCE And PETE HEGSETH Are 'The Most Un-Christian Trio On The Face Of The Earth'",
+   "link": "https://blabbermouth.net/news/jethro-tulls-ian-anderson-donald-trump-j-d-vance-and-pete-hegseth-are-the-most-un-christian-trio-on-the-face-of-the-earth",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-05T19:25:40+00:00"
+  },
+  {
+   "titulo": "CHAD GRAY Says MUDVAYNE Is Still Taking A Break: 'I'll Be Ready To Go When Anybody Else Is'",
+   "link": "https://blabbermouth.net/news/chad-gray-says-mudvayne-is-still-taking-a-break-ill-be-ready-to-go-when-anybody-else-is",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-05T18:45:00+00:00"
+  },
+  {
+   "titulo": "ZAKK WYLDE Rules Out New Music From PANTERA: 'It's A Tribute Band'",
+   "link": "https://blabbermouth.net/news/zakk-wylde-rules-out-new-music-from-pantera-its-a-tribute-band",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-05T18:02:52+00:00"
+  },
+  {
+   "titulo": "Avenged Sevenfold quiz: how much do you know?",
+   "link": "https://www.loudersound.com/culture/quiz/avenged-sevenfold-quiz",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-05T18:00:00+00:00"
+  },
+  {
+   "titulo": "POISON's RIKKI ROCKETT Explains Why He Didn't Record Audiobook Version Of His 'Ghost Notes' Memoir",
+   "link": "https://blabbermouth.net/news/poisons-rikki-rockett-explains-why-he-didnt-record-audiobook-version-of-his-ghost-notes-memoir",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-05T17:57:31+00:00"
+  },
+  {
+   "titulo": "KENNY ARONOFF Explains JOEY KRAMER's Limited Involvement In AEROSMITH's Hollywood Bowl Concerts",
+   "link": "https://blabbermouth.net/news/kenny-aronoff-explains-joey-kramers-limited-involvement-in-aerosmiths-hollywood-bowl-concerts",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-05T16:19:05+00:00"
+  },
+  {
+   "titulo": "Floor Jansen says Scottish metal heroes Bleed From Within inspired sound of her solo album Hytress",
+   "link": "https://www.loudersound.com/bands-artists/former-nightwish-vocalist-floor-jansen-reveals-scottish-metal-heroes-bleed-from-within-inspired-the-sound-of-her-upcoming-solo-album-hytress",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-05T15:59:14+00:00"
+  },
+  {
    "titulo": "Rob Halford's Industrial Detour: The Strange, Vital Story of 2wo",
    "link": "https://metalinjection.net/editorials/rob-halford-2wo-trent-reznor-industrial-album",
    "fonte": "Metal Injection",
@@ -17965,6 +17915,12 @@
    "link": "https://metalinjection.net/news/watch-rammsteins-till-lindemann-wrestles-little-people-in-nsfw-ohne-sex-video",
    "fonte": "Metal Injection",
    "data": "2026-12-05T15:24:26+00:00"
+  },
+  {
+   "titulo": "FLOOR JANSEN Says Leaving NIGHTWISH Allows Full Focus On Her Solo Career And Heavier New Album 'Hytress'",
+   "link": "https://blabbermouth.net/news/floor-jansen-says-leaving-nightwish-allows-full-focus-on-her-solo-career-and-heavier-new-album-hytress",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-05T15:05:45+00:00"
   },
   {
    "titulo": "Ozzy Osbourne Bourbon, Will Ramos Gets a Head Tattoo + More Top Stories of the Week",
@@ -18321,18 +18277,6 @@
    "data": "2026-12-03T22:38:53+00:00"
   },
   {
-   "titulo": "NICKELBACK's MIKE KROEGER Reflects On Classic Thrash And How METALLICA's 'Black Album' 'Changed Everything' For Him",
-   "link": "https://blabbermouth.net/news/nickelbacks-mike-kroeger-reflects-on-classic-thrash-and-how-metallicas-black-album-changed-everything-for-him",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-03T22:08:59+00:00"
-  },
-  {
-   "titulo": "SKID ROW Goes Behind The Scenes Of Recording THE WHO's 'Won't Get Fooled Again' With New Frontman JUSTIN SARGENT",
-   "link": "https://blabbermouth.net/news/skid-row-goes-behind-the-scenes-of-recording-the-whos-wont-get-fooled-again-with-new-frontman-justin-sargent",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-03T20:48:37+00:00"
-  },
-  {
    "titulo": "Textures - Announce New European Tour Dates",
    "link": "https://metalstorm.net/events/news_comments.php?news_id=64793",
    "fonte": "Metal Storm",
@@ -18349,12 +18293,6 @@
    "link": "https://metalstorm.net/events/news_comments.php?news_id=64792",
    "fonte": "Metal Storm",
    "data": "2026-12-03T20:21:13+00:00"
-  },
-  {
-   "titulo": "BRUCE DICKINSON Says 'There's No New IRON MAIDEN Album On The Horizon' As He Readies Cinematic Solo LP 'PsychoGod'",
-   "link": "https://blabbermouth.net/news/bruce-dickinson-says-theres-no-new-iron-maiden-album-on-the-horizon-as-he-readies-cinematic-solo-lp-psychogod",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-03T20:05:24+00:00"
   },
   {
    "titulo": "One of the Hottest Dudes in Metal Now Has His Own Haircare Line",
@@ -18375,19 +18313,13 @@
    "data": "2026-12-03T19:34:41+00:00"
   },
   {
-   "titulo": "DAVID REECE On Reuniting Onstage With ACCEPT's WOLF HOFFMANN After 37 Years: 'I've Come Full Circle'",
-   "link": "https://blabbermouth.net/news/david-reece-on-reuniting-onstage-with-accepts-wolf-hoffmann-after-37-years-ive-come-full-circle",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-03T19:12:47+00:00"
-  },
-  {
    "titulo": "Woman injured by smashed guitar at Wildhearts show speaks out",
    "link": "https://www.loudersound.com/bands-artists/woman-injured-by-smashed-guitar-at-wildhearts-show-speaks-out",
    "fonte": "Metal Hammer",
    "data": "2026-12-03T19:10:07+00:00"
   },
   {
-   "titulo": "Lorna Shore's Will Ramos Got a Tattoo of His Own Face on the Back of His Head",
+   "titulo": "Lorna Shore's Will Ramos Didn't Get His Own Face Tattooed on the Back of His Head: He Got Something Even Better",
    "link": "https://metalinjection.net/news/lorna-shore-will-ramos-face-tattoo",
    "fonte": "Metal Injection",
    "data": "2026-12-03T19:08:50+00:00"
@@ -18399,34 +18331,16 @@
    "data": "2026-12-03T18:58:55+00:00"
   },
   {
-   "titulo": "Archival 1977-1979 Demos From GEORGE LYNCH's Pre-DOKKEN Band XCITER Set For Ultra-Limited Vinyl Release",
-   "link": "https://blabbermouth.net/news/archival-1977-1979-demos-from-george-lynchs-pre-dokken-band-xciter-set-for-ultra-limited-vinyl-release",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-03T18:30:17+00:00"
-  },
-  {
    "titulo": "The Halo Effect Announces New Album ‘The Sum of Us,’ Hear Lead Single",
    "link": "https://metalinjection.net/new-music/the-halo-effect-announces-new-album-the-sum-of-us-hear-lead-single",
    "fonte": "Metal Injection",
    "data": "2026-12-03T18:24:26+00:00"
   },
   {
-   "titulo": "Sold-Out 2026 'Bowl For Ronnie' Celebrity Bowling Party Raises Over $110,000 For RONNIE JAMES DIO 'Stand Up And Shout Cancer Fund'",
-   "link": "https://blabbermouth.net/news/sold-out-2026-bowl-for-ronnie-celebrity-bowling-party-raises-over-110000-for-ronnie-james-dio-stand-up-and-shout-cancer-fund",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-03T18:05:17+00:00"
-  },
-  {
    "titulo": "SWR Barroselas Metalfest announces complete line-up for 2027",
    "link": "https://www.theblackplanet.org/swr-2027-complete-line-up/",
    "fonte": "The Black Planet",
    "data": "2026-12-03T17:59:58+00:00"
-  },
-  {
-   "titulo": "EYEHATEGOD Has Eight Songs Written For Follow-Up To 'A History Of Nomadic Behavior', Late 2027 Release Expected",
-   "link": "https://blabbermouth.net/news/eyehategod-has-eight-songs-written-for-follow-up-to-a-history-of-nomadic-behavior-late-2027-release-expected",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-03T17:37:00+00:00"
   },
   {
    "titulo": "Watch: Hanabie. Has a \"Perfect Matcha Day\" In Their New Video",
@@ -18451,12 +18365,6 @@
    "link": "https://metalinjection.net/new-music/dayseeker-reimagined-bloodlust-gabi-rose-saxophone",
    "fonte": "Metal Injection",
    "data": "2026-12-03T16:40:13+00:00"
-  },
-  {
-   "titulo": "Canada's Largest Rock And Metal Music Festival ORO Set For Summer 2027: More Than 100 Artists To Perform",
-   "link": "https://blabbermouth.net/news/canadas-largest-rock-and-metal-music-festival-oro-set-for-summer-2027-more-than-100-artists-to-perform",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-03T16:30:09+00:00"
   },
   {
    "titulo": "Interview: Company of Serpents on Their East Coast Run, Grief on the Stage, and Decibel’s Metal & Beer Fest",
@@ -18619,24 +18527,6 @@
    "link": "https://www.loudersound.com/news/guns-n-roses-depeche-mode-queens-of-the-stone-age-members-mark-lanegan-tribute-show-january-2027-screaming-trees",
    "fonte": "Metal Hammer",
    "data": "2026-12-02T11:51:36+00:00"
-  },
-  {
-   "titulo": "Jim Root reveals biggest change Slipknot are making on new album: “we’ve never really done that before to this extent”",
-   "link": "https://www.loudersound.com/news/jim-root-reveals-biggest-change-new-slipknot-album-2026",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-02T10:59:24+00:00"
-  },
-  {
-   "titulo": "The Temperance Movement are back but the journey hasn't been easy",
-   "link": "https://www.loudersound.com/bands-artists/the-temperance-movement-new-promise-land-incorporated-interview",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-02T10:05:00+00:00"
-  },
-  {
-   "titulo": "Britrock survivors Feeder look back on the album that started it all",
-   "link": "https://www.loudersound.com/bands-artists/feeder-polythene-london-shows",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-02T09:05:00+00:00"
   },
   {
    "titulo": "Interview: Temple of Bones Discuss Writing Debut EP, Walk the Winds",
