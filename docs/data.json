@@ -1,38 +1,17 @@
 {
- "atualizado": "2026-12-14T14:42:35+00:00",
+ "atualizado": "2026-12-15T14:21:14+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
   ],
   "agenda": {
-   "estado": "ok",
-   "linhas": 126,
-   "futuras": 105,
+   "estado": "indisponivel",
+   "linhas": 0,
+   "futuras": 0,
    "rejeitadas": [],
-   "quase": [
-    {
-     "agenda": "Hate Disposal",
-     "banda": "Hate"
-    },
-    {
-     "agenda": "Martyrium",
-     "banda": "Marthyrium"
-    },
-    {
-     "agenda": "Massacre Metal Fest",
-     "banda": "Massacre"
-    },
-    {
-     "agenda": "Monsters Of Death",
-     "banda": "Death"
-    },
-    {
-     "agenda": "Sadistic Overkill",
-     "banda": "Overkill"
-    }
-   ],
-   "atualizada": "2026-12-04",
-   "minhas": 8
+   "quase": [],
+   "atualizada": null,
+   "erro": "nenhuma linha lida: o formato da página pode ter mudado"
   },
   "bandas": "spotify",
   "feeds": [
@@ -73,14 +52,15 @@
    },
    {
     "nome": "The Black Planet",
-    "ok": true,
-    "artigos": 10
+    "ok": false,
+    "artigos": 9
    }
   ],
   "spotify_espera_ate": null
  },
  "avisos": [
-  "MusicBrainz falhou em 4 bandas; ficaram os dados anteriores."
+  "Agenda do Caminhos Metálicos indisponível (nenhuma linha lida: o formato da página pode ter mudado). Ficaram os concertos guardados.",
+  "Feeds sem resposta nesta atualização: The Black Planet."
  ],
  "bandas": [
   {
@@ -17785,10 +17765,448 @@
  ],
  "noticias": [
   {
+   "titulo": "Today In Metal History 🤘 December 15th, 2026 🤘 CARMINE APPICE, STRYPER, THE WHO, STATUS QUO, SAVATAGE, ENTROPY",
+   "link": "https://bravewords.com/today-in-metal/today-in-metal-history-%f0%9f%a4%98-december-15th-2026-%f0%9f%a4%98-carmine-appice-stryper-the-who-status-quo-savatage-entropy/",
+   "fonte": "BraveWords",
+   "data": "2026-12-15T13:39:02+00:00"
+  },
+  {
+   "titulo": "AIRBOURNE's JOEL O'KEEFFE: AC/DC's BON SCOTT Is 'The Greatest Frontman That Ever Lived'",
+   "link": "https://blabbermouth.net/news/airbournes-joel-okeeffe-ac-dcs-bon-scott-is-the-greatest-frontman-that-ever-lived",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-15T13:26:53+00:00"
+  },
+  {
+   "titulo": "Metal Church - European Spring/Summer Touring Plan Disclosed",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64913",
+   "fonte": "Metal Storm",
+   "data": "2026-12-15T13:00:27+00:00"
+  },
+  {
+   "titulo": "AUGUST BURNS RED's JAKE LUHRS On Metalcore Going Mainstream And Staying Authentic: 'I Don't Wanna Change Who I Am'",
+   "link": "https://blabbermouth.net/news/august-burns-reds-jake-luhrs-on-metalcore-going-mainstream-and-staying-authentic-i-dont-wanna-change-who-i-am",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-15T12:57:04+00:00"
+  },
+  {
+   "titulo": "Floating - Share New Single",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64912",
+   "fonte": "Metal Storm",
+   "data": "2026-12-15T12:55:22+00:00"
+  },
+  {
+   "titulo": "Katatonia unearth the vaults for new deluxe early years deluxe vinyl box set Finis Melancholium",
+   "link": "https://www.loudersound.com/music/albums/katatonia-unearth-the-vaults-for-new-deluxe-early-years-deluxe-vinyl-box-set-finis-melancholium",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-15T12:44:39+00:00"
+  },
+  {
+   "titulo": "AS I LAY DYING Releases New Single 'Relentless' From Upcoming Self-Titled Album",
+   "link": "https://blabbermouth.net/news/as-i-lay-dying-releases-new-single-relentless-from-upcoming-self-titled-album",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-15T12:19:33+00:00"
+  },
+  {
+   "titulo": "Zorya - Sophomore Record On The Way",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64911",
+   "fonte": "Metal Storm",
+   "data": "2026-12-15T11:19:52+00:00"
+  },
+  {
+   "titulo": "AS I LAY DYING Unleash New Single / Video “Relentless”",
+   "link": "https://bravewords.com/news/as-i-lay-dying-unleash-new-single-video-relentless/",
+   "fonte": "BraveWords",
+   "data": "2026-12-15T11:18:32+00:00"
+  },
+  {
+   "titulo": "Mastodon drummer underwent elective heart surgery because “I’m not one of those people that wants to die onstage”",
+   "link": "https://www.loudersound.com/news/mastodon-drummer-underwent-elective-heart-surgery-didnt-want-to-die-onstage-2026",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-15T11:00:00+00:00"
+  },
+  {
+   "titulo": "QUEENSRŸCHE – AudioMover Takes A Deep Dive Into The Warning: “Forty-Some-Odd Years Later, People Are Still Listening To This Album” (Video)",
+   "link": "https://bravewords.com/news/queensryche-audiomover-takes-a-deep-dive-into-the-warning-forty-some-odd-years-later-people-are-still-listening-to-this-album-video/",
+   "fonte": "BraveWords",
+   "data": "2026-12-15T10:52:16+00:00"
+  },
+  {
+   "titulo": "WOLFHEART To Release New Album In September 2027; Feathers Dark As Death Over Europe Headline Tour Announced",
+   "link": "https://bravewords.com/news/wolfheart-to-release-new-album-in-september-2027-feathers-dark-as-death-over-europe-headline-tour-announced/",
+   "fonte": "BraveWords",
+   "data": "2026-12-15T10:23:49+00:00"
+  },
+  {
+   "titulo": "SINGLE BULLET THEORY Frontman MATT DIFABIO Shares Vocal Cover Of DEATH ANGEL Classic “A Room With A View”",
+   "link": "https://bravewords.com/news/single-bullet-theory-frontman-matt-difabio-shares-vocal-cover-of-death-angel-classic-a-room-with-a-view/",
+   "fonte": "BraveWords",
+   "data": "2026-12-15T09:42:11+00:00"
+  },
+  {
+   "titulo": "STEVE VAI Pays Tribute To JOURNEY Drummer DEEN CASTRONOVO – “You Came Into This World With A Remarkable Gift And Shared It Generously With Us All”",
+   "link": "https://bravewords.com/news/steve-vai-pays-tribute-to-journey-drummer-deen-castronovo-you-came-into-this-world-with-a-remarkable-gift-and-shared-it-generously-with-us-all/",
+   "fonte": "BraveWords",
+   "data": "2026-12-15T09:08:31+00:00"
+  },
+  {
+   "titulo": "Rod Stewart and The Darkness to play Songs Of Freedom Ukraine benefit show",
+   "link": "https://www.loudersound.com/bands-artists/concerts-shows/rod-stewart-the-darkness-songs-of-freedom-ukraine-benefit",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-15T09:00:00+00:00"
+  },
+  {
+   "titulo": "As I Lay Dying - Unleash 'Relentless' Song",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64910",
+   "fonte": "Metal Storm",
+   "data": "2026-12-15T08:48:17+00:00"
+  },
+  {
+   "titulo": "Carnifex - Confirm Extensive North American Tour",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64909",
+   "fonte": "Metal Storm",
+   "data": "2026-12-15T08:36:56+00:00"
+  },
+  {
+   "titulo": "Aeonian Sorrow - Two New Members In The Ranks",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64907",
+   "fonte": "Metal Storm",
+   "data": "2026-12-15T08:18:32+00:00"
+  },
+  {
+   "titulo": "Dzö-nga - Reveal New Track",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64908",
+   "fonte": "Metal Storm",
+   "data": "2026-12-15T08:13:26+00:00"
+  },
+  {
+   "titulo": "Meet Eddir 9V, the Allmans-loving death metal drummer-turned-guitar-playing soul blueser",
+   "link": "https://www.loudersound.com/bands-artists/meet-eddir-9v-the-allmans-loving-death-metal-drummer-turned-guitar-playing-soul-blueser-its-impossible-not-to-listen-to-the-marshall-tucker-band-and-the-allman-brothers-when-youve-grown-up-where-i-have",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-15T05:55:00+00:00"
+  },
+  {
+   "titulo": "Steve Hogarth faces spiritual exhaustion on new Marillion album",
+   "link": "https://www.loudersound.com/bands-artists/steve-hogarth-marillion-album-2027",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-15T05:00:00+00:00"
+  },
+  {
+   "titulo": "SLASH Jams With AIRBOURNE Live In Australia; Fan-Filmed Video",
+   "link": "https://bravewords.com/news/slash-jams-with-airbourne-live-in-australia-fan-filmed-video/",
+   "fonte": "BraveWords",
+   "data": "2026-12-15T02:11:12+00:00"
+  },
+  {
+   "titulo": "Sari Schorr has a theory about why drugs and music don't mix",
+   "link": "https://www.loudersound.com/bands-artists/sari-schorr-running-wild-interview",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-15T01:45:00+00:00"
+  },
+  {
+   "titulo": "DARKTHRONE's TED 'NOCTURNO CULTO' SKJELLUM And AVRAK Bandmate ANDERS HEGNA Slam Modern Metal Overproduction",
+   "link": "https://blabbermouth.net/news/darkthrones-ted-nocturno-culto-skjellum-and-avrak-bandmate-anders-hegna-slam-modern-metal-overproduction",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-14T23:42:12+00:00"
+  },
+  {
+   "titulo": "Watch Mick Jagger's stellar performance as the Virgin Mary's mother on Saturday Night Live",
+   "link": "https://www.loudersound.com/culture/films-tv-shows/mick-jagger-stellar-virgin-mary-mother-saturday-night-live",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-14T23:11:33+00:00"
+  },
+  {
+   "titulo": "Tracy Marander, Kurt Cobain’s ex-girlfriend, and the inspiration behind Nirvana's About A Girl, dead at 61",
+   "link": "https://www.loudersound.com/bands-artists/tracy-marander-kurt-cobain-ex-girlfriend-inspiration-behind-nirvana-about-a-girl-dead-at-61",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-14T22:00:00+00:00"
+  },
+  {
+   "titulo": "PHIL COLLEN Talks DEF LEPPARD, Guitar Collection And More In New Episode Of “Life In Six Strings”; Video",
+   "link": "https://bravewords.com/news/phil-collen-talks-def-leppard-guitar-collection-and-more-in-new-episode-of-life-in-six-strings-video/",
+   "fonte": "BraveWords",
+   "data": "2026-12-14T21:55:28+00:00"
+  },
+  {
+   "titulo": "JEFF GUTT Says Next STONE TEMPLE PILOTS Album Will 'Most Likely Happen Quickly' Once Band Decides To Make It",
+   "link": "https://blabbermouth.net/news/jeff-gutt-says-next-stone-temple-pilots-album-will-most-likely-happen-quickly-once-band-decides-to-make-it",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-14T21:44:40+00:00"
+  },
+  {
+   "titulo": "JOE SATRIANI On Why Emotion Matters More Than Pure Speed: 'I Don't Like Performances That Are Demonstrations'",
+   "link": "https://blabbermouth.net/news/joe-satriani-on-why-emotion-matters-more-than-pure-speed-i-dont-like-performances-that-are-demonstrations",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-14T21:17:56+00:00"
+  },
+  {
+   "titulo": "David Bowie to be honoured with the United Nations' first ever Global Limelight Award",
+   "link": "https://www.loudersound.com/bands-artists/david-bowie-to-be-honoured-with-united-nations-first-ever-global-limelight-award",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-14T21:00:00+00:00"
+  },
+  {
+   "titulo": "CORROSION OF CONFORMITY's WOODY WEATHERMAN Looks Back On Recording 'Wiseblood': 'We Were Spending The Hell Out Of SONY's Money'",
+   "link": "https://blabbermouth.net/news/corrosion-of-conformitys-woody-weatherman-looks-back-on-recording-wiseblood-we-were-spending-the-hell-out-of-sonys-money",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-14T20:43:02+00:00"
+  },
+  {
+   "titulo": "Babymetal Is Throwing a Concert in ‘Fortnite’",
+   "link": "https://metalinjection.net/news/babymetal-is-throwing-a-concert-in-fortnite",
+   "fonte": "Metal Injection",
+   "data": "2026-12-14T20:20:46+00:00"
+  },
+  {
+   "titulo": "GREAT WHITE's MARK KENDALL Pays Tribute To Retiring JUDAS PRIEST Bassist IAN HILL: 'That Dude Could Play Bass'",
+   "link": "https://blabbermouth.net/news/great-whites-mark-kendall-pays-tribute-to-retiring-judas-priest-bassist-ian-hill-that-dude-could-play-bass",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-14T20:10:58+00:00"
+  },
+  {
+   "titulo": "Track Premiere: Iron Altar – “Psychosis”",
+   "link": "https://www.decibelmagazine.com/2026/12/14/track-premiere-iron-altar-psychosis/",
+   "fonte": "Decibel",
+   "data": "2026-12-14T20:00:48+00:00"
+  },
+  {
+   "titulo": "Kerry King reveals that new album track Insurgent was inspired by his anger at ICE killings in Minnesota",
+   "link": "https://www.loudersound.com/bands-artists/slayer-kerry-king-reveals-new-album-track-insurgent-was-inspired-by-his-anger-at-ice-killings",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-14T20:00:00+00:00"
+  },
+  {
+   "titulo": "DIE ENTWEIHUNG Confront Humanity’s Darkest Realities With New Album Worldwide Terror",
+   "link": "https://bravewords.com/news/die-entweihung-confront-humanitys-darkest-realities-with-new-album-worldwide-terror/",
+   "fonte": "BraveWords",
+   "data": "2026-12-14T19:57:28+00:00"
+  },
+  {
+   "titulo": "NICKELBACK's MIKE KROEGER On Internet Backlash: 'I Just Think People Got Kind Of Bored Of Doing It'",
+   "link": "https://blabbermouth.net/news/nickelbacks-mike-kroeger-on-internet-backlash-i-just-think-people-got-kind-of-bored-of-doing-it",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-14T19:48:42+00:00"
+  },
+  {
+   "titulo": "ARMAGELION – US Theatrical Hard Rock Band Unveils New Video “Welcome To The Show” Live From Los Angeles",
+   "link": "https://bravewords.com/news/armagelion-us-theatrical-hard-rock-band-unveils-new-video-welcome-to-the-show-live-from-los-angeles/",
+   "fonte": "BraveWords",
+   "data": "2026-12-14T19:37:47+00:00"
+  },
+  {
+   "titulo": "Carnifex Announces 2027 'North American Misery' Tour With Left to Suffer, Winds of Plague + More",
+   "link": "https://metalinjection.net/tour-dates/carnifex-2027-tour-dates",
+   "fonte": "Metal Injection",
+   "data": "2026-12-14T19:25:20+00:00"
+  },
+  {
+   "titulo": "MAKES MY BLOOD DANCE Return To The UK And Take Their Live Spectacle Across America",
+   "link": "https://bravewords.com/news/makes-my-blood-dance-return-to-the-uk-and-take-their-live-spectacle-across-america/",
+   "fonte": "BraveWords",
+   "data": "2026-12-14T19:24:50+00:00"
+  },
+  {
+   "titulo": "HENRY ROLLINS On Bootleg Records Vs. Counterfeit Merch: 'I Draw The Line At Cloth'",
+   "link": "https://blabbermouth.net/news/henry-rollins-on-bootleg-records-vs-counterfeit-merch-i-draw-the-line-at-cloth",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-14T19:19:13+00:00"
+  },
+  {
+   "titulo": "LOW-TICKET WARNING: Only 150 “Metal & Beer” Tickets Remain for Decibel Magazine Metal & Beer Fest: Philly",
+   "link": "https://www.decibelmagazine.com/2026/12/14/low-ticket-warning-only-150-metal-beer-tickets-remain-for-decibel-magazine-metal-beer-fest-philly/",
+   "fonte": "Decibel",
+   "data": "2026-12-14T19:07:18+00:00"
+  },
+  {
+   "titulo": "MANOWAR Release “The Greatest Fans In The World” Part 8: Zwickau; Video",
+   "link": "https://bravewords.com/news/manowar-release-the-greatest-fans-in-the-world-part-8-zwickau-video/",
+   "fonte": "BraveWords",
+   "data": "2026-12-14T18:48:45+00:00"
+  },
+  {
+   "titulo": "SHINEDOWN's ZACH MYERS On Band's Zero GRAMMY Nods: 'None Of Those Things Are My Currency'",
+   "link": "https://blabbermouth.net/news/shinedowns-zach-myers-on-bands-zero-grammy-nods-none-of-those-things-are-my-currency",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-14T18:42:29+00:00"
+  },
+  {
+   "titulo": "HOLLYWOOD VAMPIRES – “Unleashed Spirits – The Rise Of The Hollywood Vampires” To Make New York Premier At Dances With Films Festival; Video Trailer",
+   "link": "https://bravewords.com/news/hollywood-vampires-unleashed-spirits-the-rise-of-the-hollywood-vampires-to-make-new-york-premier-at-dances-with-films-festival-video-trailer/",
+   "fonte": "BraveWords",
+   "data": "2026-12-14T18:39:41+00:00"
+  },
+  {
+   "titulo": "METALLICA Performs “Holier Than Thou” Live In Connecticut; Official Video",
+   "link": "https://bravewords.com/news/metallica-performs-holier-than-thou-live-in-connecticut-official-video/",
+   "fonte": "BraveWords",
+   "data": "2026-12-14T18:12:57+00:00"
+  },
+  {
+   "titulo": "Kerry King’s Upcoming “Insurgent” Was Written In Response to U.S. ICE Raids",
+   "link": "https://metalinjection.net/news/kerry-king-ice-insurgent-retaliate-end-of-all-gods",
+   "fonte": "Metal Injection",
+   "data": "2026-12-14T17:59:44+00:00"
+  },
+  {
+   "titulo": "RICHIE KOTZEN Joins Lineup For Poland’s Forever Loud Festival",
+   "link": "https://bravewords.com/news/richie-kotzen-joins-lineup-for-polands-forever-loud-festival/",
+   "fonte": "BraveWords",
+   "data": "2026-12-14T17:52:47+00:00"
+  },
+  {
+   "titulo": "BILLY MORRISON Shares Official Lyric Video For “Butterfly Effect”",
+   "link": "https://bravewords.com/hard-rock/billy-morrison-shares-official-lyric-video-for-butterfly-effect/",
+   "fonte": "BraveWords",
+   "data": "2026-12-14T17:36:00+00:00"
+  },
+  {
+   "titulo": "Former ACCEPT Frontman DAVID REECE Explains Why He Slapped PETER BALTES In 1989 And How He Finally Cleared The Air With WOLF HOFFMANN",
+   "link": "https://blabbermouth.net/news/former-accept-frontman-david-reece-explains-why-he-slapped-peter-baltes-in-1989-and-how-he-finally-cleared-the-air-with-wolf-hoffmann",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-14T17:35:56+00:00"
+  },
+  {
+   "titulo": "JOHNNY THUNDERS Joins Forces With ROBERT GORDON For Limited Edition Jailhouse Rock Vinyl EP",
+   "link": "https://bravewords.com/news/johnny-thunders-joins-forces-with-robert-gordon-for-limited-edition-jailhouse-rock-vinyl-ep/",
+   "fonte": "BraveWords",
+   "data": "2026-12-14T17:17:28+00:00"
+  },
+  {
+   "titulo": "Vote in the Metal Hammer 2026 awards now!",
+   "link": "https://www.loudersound.com/music-industry/award-shows/vote-in-the-metal-hammer-2026-awards-now",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-14T17:00:59+00:00"
+  },
+  {
+   "titulo": "Q&A: Death Angel Guitarist Rob Cavestany Talks Holiday Shows, New Music and Upcoming Tours",
+   "link": "https://www.decibelmagazine.com/2026/12/14/qa-death-angel-guitarist-rob-cavestany-talks-holiday-shows-new-music-and-upcoming-tours/",
+   "fonte": "Decibel",
+   "data": "2026-12-14T17:00:08+00:00"
+  },
+  {
+   "titulo": "UNTO OTHERS Reveal Nothing Lasts Forever Album Details And Unleash First Single And Video “Negative Charge”",
+   "link": "https://bravewords.com/news/unto-others-reveal-nothing-lasts-forever-album-details-and-unleash-first-single-and-video-negative-charge/",
+   "fonte": "BraveWords",
+   "data": "2026-12-14T16:57:53+00:00"
+  },
+  {
+   "titulo": "CARMINE APPICE Embraces A.I. For CACTUS Music Videos And Song Ideas, Says He Would Never Release A.I.-Generated Audio",
+   "link": "https://blabbermouth.net/news/carmine-appice-embraces-a-i-for-cactus-music-videos-and-song-ideas-says-he-would-never-release-a-i-generated-audio",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-14T16:54:51+00:00"
+  },
+  {
+   "titulo": "In This Moment's Maria Brink Recovers From Ear Surgery",
+   "link": "https://metalinjection.net/news/in-this-moments-maria-brink-recovers-from-ear-surgery",
+   "fonte": "Metal Injection",
+   "data": "2026-12-14T16:45:33+00:00"
+  },
+  {
+   "titulo": "Wacken Open Air Pours More: Its Own Beer, Beck‘s, Spaten And “The Brewery”",
+   "link": "https://bravewords.com/news/wacken-open-air-pours-more-its-own-beer-becks-spaten-and-the-brewery/",
+   "fonte": "BraveWords",
+   "data": "2026-12-14T16:35:56+00:00"
+  },
+  {
+   "titulo": "THOSE DAMN CROWS Announce New UK Headline Dates For Spring 2027",
+   "link": "https://bravewords.com/news/those-damn-crows-announce-new-uk-headline-dates-for-spring-2027/",
+   "fonte": "BraveWords",
+   "data": "2026-12-14T16:28:31+00:00"
+  },
+  {
+   "titulo": "ASIA To Release Alpha – Live In England Album In February; “Don’t Cry” Live Video Streaming",
+   "link": "https://bravewords.com/news/asia-to-release-alpha-live-in-england-album-in-february-dont-cry-live-video-streaming/",
+   "fonte": "BraveWords",
+   "data": "2026-12-14T16:10:33+00:00"
+  },
+  {
+   "titulo": "METALLICA's KIRK HAMMETT Announces 'The Collection: Live' Book Event In Las Vegas",
+   "link": "https://blabbermouth.net/news/metallicas-kirk-hammett-announces-the-collection-live-book-event-in-las-vegas",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-14T16:06:18+00:00"
+  },
+  {
+   "titulo": "Unto Others Announces New Record 'Nothing Lasts Forever,' Get Exclusive Vinyl Variant From Metal Injection",
+   "link": "https://metalinjection.net/new-music/unto-others-nothing-last-forever-exclusive-vinyl-variant",
+   "fonte": "Metal Injection",
+   "data": "2026-12-14T15:58:34+00:00"
+  },
+  {
+   "titulo": "METALLICA Guitarist KIRK HAMMETT Set To Bring “The Collection: Live” To House Of Blues Las Vegas In February",
+   "link": "https://bravewords.com/news/metallica-guitarist-kirk-hammett-set-to-bring-the-collection-live-to-house-of-blues-las-vegas-in-february/",
+   "fonte": "BraveWords",
+   "data": "2026-12-14T15:57:03+00:00"
+  },
+  {
+   "titulo": "JOAN JETT AND THE BLACKHEARTS Returning To House Of Blues Las Vegas In June",
+   "link": "https://bravewords.com/news/joan-jett-and-the-blackhearts-returning-to-house-of-blues-las-vegas-in-june/",
+   "fonte": "BraveWords",
+   "data": "2026-12-14T15:40:19+00:00"
+  },
+  {
+   "titulo": "JOAN JETT AND THE BLACKHEARTS Announce June 2027 Las Vegas Residency At House Of Blues",
+   "link": "https://blabbermouth.net/news/joan-jett-and-the-blackhearts-announce-june-2027-las-vegas-residency-at-house-of-blues",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-14T15:37:33+00:00"
+  },
+  {
+   "titulo": "Late MOTÖRHEAD Frontman LEMMY’s Ashes To Be Enshrined At Melbourne’s Cherry Bar; “Lemmy Förever” Event Set For January 9",
+   "link": "https://bravewords.com/news/late-motorhead-frontman-lemmys-ashes-to-be-enshrined-at-melbournes-cherry-bar-lemmy-forever-event-set-for-january-9/",
+   "fonte": "BraveWords",
+   "data": "2026-12-14T15:26:49+00:00"
+  },
+  {
    "titulo": "SULLY ERNA Says GODSMACK Left BMG After Label 'Dropped The Ball' On 'Lighting Up The Sky', Teases New Label And New Album With Revamped Lineup",
    "link": "https://blabbermouth.net/news/sully-erna-says-godsmack-left-bmg-after-label-dropped-the-ball-on-lighting-up-the-sky-teases-new-label-and-new-album-with-revamped-lineup",
    "fonte": "Blabbermouth",
-   "data": "2026-12-14T13:58:55+00:00"
+   "data": "2026-12-14T15:20:03+00:00"
+  },
+  {
+   "titulo": "Wolfheart - Announce New LP Release & European Tour",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64905",
+   "fonte": "Metal Storm",
+   "data": "2026-12-14T15:14:15+00:00"
+  },
+  {
+   "titulo": "BUCKCHERRY's JOSH TODD Says Band Has Finished Tracking Its 12th Studio Album With Producer MARTI FREDERIKSEN",
+   "link": "https://blabbermouth.net/news/buckcherrys-josh-todd-says-band-has-finished-tracking-its-12th-studio-album-with-producer-marti-frederiksen",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-14T15:14:14+00:00"
+  },
+  {
+   "titulo": "Peaceville Records Founder HAMMY Breaks Six-Year Silence, Reveals Near-Fatal Heart & Lung Battle In New Documentary Interview; Video",
+   "link": "https://bravewords.com/news/peaceville-records-founder-hammy-breaks-six-year-silence-reveals-near-fatal-heart-video/",
+   "fonte": "BraveWords",
+   "data": "2026-12-14T15:09:54+00:00"
+  },
+  {
+   "titulo": "BravePicks 2026 – MOONSPELL’s Far From God #18",
+   "link": "https://bravewords.com/heavy-metal/bravepicks-2026-moonspells-far-from-god-18/",
+   "fonte": "BraveWords",
+   "data": "2026-12-14T15:00:57+00:00"
+  },
+  {
+   "titulo": "Unto Others - Deliver 'Negative Charge' Single & Video",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64904",
+   "fonte": "Metal Storm",
+   "data": "2026-12-14T14:53:28+00:00"
+  },
+  {
+   "titulo": "Facebreaker - From Now On Part Of Soulseller Records",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64903",
+   "fonte": "Metal Storm",
+   "data": "2026-12-14T14:44:25+00:00"
+  },
+  {
+   "titulo": "KID ROCK Opens Up About His Faith-Driven Album 'Halfway To Jesus': 'I Have A Very Good Relationship With God'",
+   "link": "https://blabbermouth.net/news/kid-rock-opens-up-about-his-faith-driven-album-halfway-to-jesus-i-have-a-very-good-relationship-with-god",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-14T14:36:54+00:00"
+  },
+  {
+   "titulo": "Harakiri For The Sky - Scandinavian Tour Dates Announced",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64902",
+   "fonte": "Metal Storm",
+   "data": "2026-12-14T14:12:32+00:00"
   },
   {
    "titulo": "Today In Metal History 🤘 December 14th, 2026 🤘 AC/DC, EVERGREY, MOTÖRHEAD, JOE WALSH, KATATONIA, VENOM",
@@ -17851,28 +18269,10 @@
    "data": "2026-12-14T11:13:44+00:00"
   },
   {
-   "titulo": "Psycho-Frame - Announce European Tour With No Cure",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64897",
-   "fonte": "Metal Storm",
-   "data": "2026-12-14T11:13:37+00:00"
-  },
-  {
-   "titulo": "Sagenbringer - New Single Out",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64896",
-   "fonte": "Metal Storm",
-   "data": "2026-12-14T10:59:11+00:00"
-  },
-  {
    "titulo": "SKID ROW Bassist RACHEL BOLAN Says The Band Is Focusing On Touring With New Vocalist JUSTIN SARGENT Over New Music – “We Need Those Live Shows To Get Comfortable With Each Other”",
    "link": "https://bravewords.com/news/skid-row-bassist-rachel-bolan-says-the-band-is-focusing-on-touring-with-new-vocalist-justin-sargent-over-new-music-we-need-those-live-shows-to-get-comfortable-with-each-other/",
    "fonte": "BraveWords",
    "data": "2026-12-14T10:55:18+00:00"
-  },
-  {
-   "titulo": "Septicflesh - Enter The Studio, Releasing New Album In 2027",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64895",
-   "fonte": "Metal Storm",
-   "data": "2026-12-14T10:24:42+00:00"
   },
   {
    "titulo": "A Look Back At ANDREW W.K. – “A Fascination For Fans Of Heavy Metal And Performance Art Alike” (Video)",
@@ -17887,22 +18287,10 @@
    "data": "2026-12-14T09:52:13+00:00"
   },
   {
-   "titulo": "MEMORIAM, SACRILEGE And DEATH COLLECTOR Members Launch FOR THE FALLEN – “We’ll Be Our Own Tribute Band”",
-   "link": "https://bravewords.com/news/memoriam-sacrilege-and-death-collector-members-launch-for-the-fallen-well-be-our-own-tribute-band/",
-   "fonte": "BraveWords",
-   "data": "2026-12-14T09:09:41+00:00"
-  },
-  {
    "titulo": "King Crimson ramp up the skronk and confusion on the jazz-friendly Islands",
    "link": "https://www.loudersound.com/music/albums/king-crimson-islands",
    "fonte": "Metal Hammer",
    "data": "2026-12-14T09:09:10+00:00"
-  },
-  {
-   "titulo": "OPETH Announce 10th Anniversary Reissue Of Sorceress",
-   "link": "https://bravewords.com/news/opeth-announce-10th-anniversary-reissue-of-sorceress/",
-   "fonte": "BraveWords",
-   "data": "2026-12-14T05:18:22+00:00"
   },
   {
    "titulo": "Dweezil Zappa marks 20 years of playing Frank Zappa with UK tour dates",
@@ -17915,36 +18303,6 @@
    "link": "https://www.loudersound.com/music/tracks-singles/classic-rock-tracks-of-the-week-december-14-2026",
    "fonte": "Metal Hammer",
    "data": "2026-12-14T04:55:00+00:00"
-  },
-  {
-   "titulo": "NEVERMORE Returns To Hometown Seattle For The First Time In 17 Years In 2027",
-   "link": "https://bravewords.com/news/nevermore-returns-to-hometown-seattle-for-the-first-time-in-17-years-in-2027/",
-   "fonte": "BraveWords",
-   "data": "2026-12-14T04:12:44+00:00"
-  },
-  {
-   "titulo": "REPUGNANCE Unleash “Festering Gore” Single / Video",
-   "link": "https://bravewords.com/news/repugnance-unleash-festering-gore-single-video/",
-   "fonte": "BraveWords",
-   "data": "2026-12-14T03:34:28+00:00"
-  },
-  {
-   "titulo": "NIGEL DUPREE Releases “Testify” Video",
-   "link": "https://bravewords.com/news/nigel-dupree-releases-testify-video/",
-   "fonte": "BraveWords",
-   "data": "2026-12-14T02:54:40+00:00"
-  },
-  {
-   "titulo": "THE DAMN TRUTH – “We’re Recording A Live Album And You Can Be There!”",
-   "link": "https://bravewords.com/news/the-damn-truth-were-recording-a-live-album-and-you-can-be-there/",
-   "fonte": "BraveWords",
-   "data": "2026-12-14T02:11:37+00:00"
-  },
-  {
-   "titulo": "MICHALE GRAVES Announces First Official Full-Band “American Psycho” 30th Anniversary Show With SLIKK WIKKED",
-   "link": "https://bravewords.com/news/michale-graves-announces-first-official-full-band-american-psycho-30th-anniversary-show-with-slikk-wikked/",
-   "fonte": "BraveWords",
-   "data": "2026-12-14T01:43:55+00:00"
   },
   {
    "titulo": "Gallery: Mick Jagger, Bruce Springsteen, Michael Stipe and more play all-star show in New York",
@@ -18025,46 +18383,16 @@
    "data": "2026-12-13T17:13:01+00:00"
   },
   {
-   "titulo": "JOURNEY Drummer Deen Castronovo Passes At 62",
-   "link": "https://bravewords.com/news/journey-drummer-deen-castronovo-passes-at-62/",
-   "fonte": "BraveWords",
-   "data": "2026-12-13T17:03:36+00:00"
-  },
-  {
    "titulo": "Longtime JOURNEY Drummer DEEN CASTRONOVO Dead At 62",
    "link": "https://blabbermouth.net/news/longtime-journey-drummer-deen-castronovo-dead-at-62",
    "fonte": "Blabbermouth",
    "data": "2026-12-13T16:43:09+00:00"
   },
   {
-   "titulo": "NITA STRAUSS Recalls Telling ALICE COOPER And His Wife She Was Pregnant: 'They Were Just So Thrilled And Happy'",
-   "link": "https://blabbermouth.net/news/nita-strauss-recalls-telling-alice-cooper-and-his-wife-she-was-pregnant-they-were-just-so-thrilled-and-happy",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-13T15:46:04+00:00"
-  },
-  {
-   "titulo": "DEATH Legend Chuck Schuldiner 25 Years Gone – “I Think Everything, Life In General, Is A Quest – You Want To Achieve Whatever You’re Looking For”",
-   "link": "https://bravewords.com/news/death-legend-chuck-schuldiner-25-years-gone-i-think-everything-life-in-general-is-a-quest-you-want-to-achieve-whatever-youre-looking-for/",
-   "fonte": "BraveWords",
-   "data": "2026-12-13T15:42:02+00:00"
-  },
-  {
-   "titulo": "JORN LANDE On TONY IOMMI’s New Album From The Dark – “Tony Didn’t Want This To Be A BLACK SABBATH Thing” (Video)",
-   "link": "https://bravewords.com/news/jorn-lande-on-tony-iommis-new-album-from-the-dark-tony-didnt-want-this-to-be-a-black-sabbath-thing-video/",
-   "fonte": "BraveWords",
-   "data": "2026-12-13T15:33:46+00:00"
-  },
-  {
    "titulo": "M Shadows Suggests Kerry King Kept Avenged Sevenfold Off Grand Theft Auto VI",
    "link": "https://metalinjection.net/news/m-shadows-suggests-kerry-king-kept-avenged-sevenfold-off-grand-theft-auto-vi",
    "fonte": "Metal Injection",
    "data": "2026-12-13T15:25:14+00:00"
-  },
-  {
-   "titulo": "BravePicks 2026 – EUROPE’s Come This Madness #19",
-   "link": "https://bravewords.com/hard-rock/bravepicks-2026-europes-come-this-madness-19/",
-   "fonte": "BraveWords",
-   "data": "2026-12-13T15:00:44+00:00"
   },
   {
    "titulo": "Watch Mick Jagger, Bruce Springsteen and Michael Stipe cover the Rolling Stones’ Sympathy For The Devil",
@@ -18079,130 +18407,16 @@
    "data": "2026-12-13T14:57:22+00:00"
   },
   {
-   "titulo": "Watch: NICKO MCBRAIN And TIM 'RIPPER' OWENS Perform IRON MAIDEN And JUDAS PRIEST Classics At Rock N Roll Ribs' 17th-Anniversary Celebration",
-   "link": "https://blabbermouth.net/news/watch-nicko-mcbrain-and-tim-ripper-owens-perform-iron-maiden-and-judas-priest-classics-at-rock-n-roll-ribs-17th-anniversary-celebration",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-13T14:39:57+00:00"
-  },
-  {
-   "titulo": "ALICE COOPER On Writing 'School's Out': 'We Had No Idea It Was Going To Be That Big, And It Became An Anthem'",
-   "link": "https://blabbermouth.net/news/alice-cooper-on-writing-schools-out-we-had-no-idea-it-was-going-to-be-that-big-and-it-became-an-anthem",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-13T14:07:14+00:00"
-  },
-  {
-   "titulo": "ANTHRAX's CHARLIE BENANTE Admits Playing Obscure Catalog Cuts Live Can Be 'Rough': 'It Just Goes Over Their Heads'",
-   "link": "https://blabbermouth.net/news/anthraxs-charlie-benante-admits-playing-obscure-catalog-cuts-live-can-be-rough-it-just-goes-over-their-heads",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-13T13:45:26+00:00"
-  },
-  {
-   "titulo": "New NEVERMORE Guitarist JACK CATTOI On Stepping Into Reunited Band: 'This Is Exceeding My Expectations By All Means'",
-   "link": "https://blabbermouth.net/news/new-nevermore-guitarist-jack-cattoi-on-stepping-into-reunited-band-this-is-exceeding-my-expectations-by-all-means",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-13T13:15:17+00:00"
-  },
-  {
-   "titulo": "Today In Metal History 🤘 December 13th, 2026 🤘 CHUCK SCHULDINER / DEATH, WARREL DANE / NEVERMORE, TED NUGENT, WHITESNAKE, SLAUGHTER",
-   "link": "https://bravewords.com/today-in-metal/today-in-metal-history-%f0%9f%a4%98-december-13th-2026-%f0%9f%a4%98-chuck-schuldiner-death-warrel-dane-nevermore-ted-nugent-whitesnake-slaughter/",
-   "fonte": "BraveWords",
-   "data": "2026-12-13T12:32:56+00:00"
-  },
-  {
-   "titulo": "Ex-FEAR FACTORY Singer BURTON C. BELL Completes Recording Debut Album With BURTON C. BELL AND THE VOID",
-   "link": "https://blabbermouth.net/news/ex-fear-factory-singer-burton-c-bell-completes-recording-debut-album-with-burton-c-bell-and-the-void",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-13T12:23:47+00:00"
-  },
-  {
-   "titulo": "Dust Bolt - Streaming New Track And Video",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64894",
-   "fonte": "Metal Storm",
-   "data": "2026-12-13T12:05:35+00:00"
-  },
-  {
-   "titulo": "Love Is Noise - Touring Europe Next Spring",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64893",
-   "fonte": "Metal Storm",
-   "data": "2026-12-13T11:58:52+00:00"
-  },
-  {
-   "titulo": "IN THIS MOMENT Vocalist MARIA BRINK Recovering From Ear Surgery – “Now I’m In The Healing Part; Very Painful But Worth It If It Fixes The Problem”",
-   "link": "https://bravewords.com/news/in-this-moment-vocalist-maria-brink-recovering-from-ear-surgery-now-im-in-the-healing-part-very-painful-but-worth-it-if-it-fixes-the-problem/",
-   "fonte": "BraveWords",
-   "data": "2026-12-13T11:35:59+00:00"
-  },
-  {
-   "titulo": "Project Silence - 'Replaced' Song Debuts",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64892",
-   "fonte": "Metal Storm",
-   "data": "2026-12-13T11:27:28+00:00"
-  },
-  {
-   "titulo": "Hemotoxin - Announce & Detail Fifth Studio Record",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64891",
-   "fonte": "Metal Storm",
-   "data": "2026-12-13T11:19:29+00:00"
-  },
-  {
    "titulo": "Avenged Sevenfold’s M Shadows claims Kerry King blocked them from appearing in Grand Theft Auto VI",
    "link": "https://www.loudersound.com/bands-artists/avenged-sevenfold-blocked-grand-theft-auto-by-kerry-king",
    "fonte": "Metal Hammer",
    "data": "2026-12-13T11:12:37+00:00"
   },
   {
-   "titulo": "SINGLE BULLET THEORY Frontman MATT DIFABIO Shares Vocal Cover Of ANNIHILATOR’s “Stonewall” In Tribute To Late Singer COBURN PHARR",
-   "link": "https://bravewords.com/news/single-bullet-theory-frontman-matt-difabio-shares-vocal-cover-of-annihilators-stonewall-in-tribute-to-late-singer-coburn-pharr/",
-   "fonte": "BraveWords",
-   "data": "2026-12-13T11:00:07+00:00"
-  },
-  {
-   "titulo": "A Look Back At VELVET REVOLVER – “The Explosive Rise And Rapid Unravelling” (Video)",
-   "link": "https://bravewords.com/news/a-look-back-at-velvet-revolver-the-explosive-rise-and-rapid-unravelling-video/",
-   "fonte": "BraveWords",
-   "data": "2026-12-13T10:24:03+00:00"
-  },
-  {
-   "titulo": "Terrifier - Drop New Single",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64890",
-   "fonte": "Metal Storm",
-   "data": "2026-12-13T10:16:04+00:00"
-  },
-  {
-   "titulo": "Freedom Of Fear - Shows In Australia Confirmed",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64889",
-   "fonte": "Metal Storm",
-   "data": "2026-12-13T10:02:03+00:00"
-  },
-  {
    "titulo": "Chuck Schuldiner: the blazing life and tragic death of the godfather of extremity",
    "link": "https://www.loudersound.com/bands-artists/chuck-schuldiner-the-blazing-life-and-tragic-death-of-the-godfather-of-extremity",
    "fonte": "Metal Hammer",
    "data": "2026-12-13T10:00:00+00:00"
-  },
-  {
-   "titulo": "Archangel - Ink Deal With Mighty Music",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64888",
-   "fonte": "Metal Storm",
-   "data": "2026-12-13T09:53:02+00:00"
-  },
-  {
-   "titulo": "Watch TIMO KOTIPELTO, TONY KAKKO And SAMY ELBANNA Perform STRATOVARIUS Classic “Hunting High And Low” Live At Finland’s Independence Day Presidential Reception 2026; Pro-Shot Video",
-   "link": "https://bravewords.com/news/watch-timo-kotipelto-tony-kakko-and-samy-elbanna-perform-stratovarius-classic-hunting-high-and-low-live-at-finlands-independence-day-presidential-reception-2026-pro-shot-video/",
-   "fonte": "BraveWords",
-   "data": "2026-12-13T09:45:41+00:00"
-  },
-  {
-   "titulo": "Voidspere - Reveal 'Sjelens Svikt' Track",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64887",
-   "fonte": "Metal Storm",
-   "data": "2026-12-13T09:40:35+00:00"
-  },
-  {
-   "titulo": "KISS Inside The Mix: Episode 1 – “I Want You” (Video)",
-   "link": "https://bravewords.com/news/kiss-inside-the-mix-episode-1-i-want-you-video/",
-   "fonte": "BraveWords",
-   "data": "2026-12-13T09:15:41+00:00"
   },
   {
    "titulo": "“Let’s be brutal, evil and dark”: The epic story behind the 1986 thrash album that rewired metal forever",
@@ -18229,64 +18443,16 @@
    "data": "2026-12-12T21:00:00+00:00"
   },
   {
-   "titulo": "ULI JON ROTH – “The SCORPIONS Were Absolutely Not Metal – They Were Forerunners Of Metal”",
-   "link": "https://bravewords.com/news/uli-jon-roth-the-scorpions-were-absolutely-not-metal-they-were-forerunners-of-metal/",
-   "fonte": "BraveWords",
-   "data": "2026-12-12T20:58:10+00:00"
-  },
-  {
-   "titulo": "Watch: All Appetite No Destruction As GUNS N’ ROSES Deal With Technical Issues In Melbourne",
-   "link": "https://bravewords.com/news/watch-all-appetite-no-destruction-as-guns-n-roses-deal-with-technical-issues-in-melbourne/",
-   "fonte": "BraveWords",
-   "data": "2026-12-12T19:15:10+00:00"
-  },
-  {
-   "titulo": "Watch LEX LEGION Perform KING DIAMOND Medley And MOTÖRHEAD Classics At First-Ever Concert In Gothenburg",
-   "link": "https://blabbermouth.net/news/watch-lex-legion-perform-king-diamond-medley-and-motorhead-classics-at-first-ever-concert-in-gothenburg",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-12T18:55:15+00:00"
-  },
-  {
-   "titulo": "STAIND's AARON LEWIS Says Only One Song On 'The Space Between The Darkness And The Light' Comes Close To Being A Ballad",
-   "link": "https://blabbermouth.net/news/stainds-aaron-lewis-says-only-one-song-on-the-space-between-the-darkness-and-the-light-comes-close-to-being-a-ballad",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-12T18:48:44+00:00"
-  },
-  {
-   "titulo": "CLUTCH Bassist DAN MAINES Pushes Back Against Finger-Style Stigma: 'A Real Bass Player Is Somebody Who Knows How To Play With A Pick And With Their Fingers'",
-   "link": "https://blabbermouth.net/news/clutch-bassist-dan-maines-pushes-back-against-finger-style-stigma-a-real-bass-player-is-somebody-who-knows-how-to-play-with-a-pick-and-with-their-fingers",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-12T18:12:30+00:00"
-  },
-  {
    "titulo": "Megadeth quiz: How much do you know about the world's state-of-the-art speed metal band?",
    "link": "https://www.loudersound.com/culture/quiz/megadeth-quiz",
    "fonte": "Metal Hammer",
    "data": "2026-12-12T18:00:00+00:00"
   },
   {
-   "titulo": "Ex-BATTLE BEAST Frontwoman NOORA LOUHIMO On Leaving The Band After 13 Years: 'It Was Very Scary, Because My Biggest Fear Of All Time Is Being Abandoned'",
-   "link": "https://blabbermouth.net/news/ex-battle-beast-frontwoman-noora-louhimo-on-leaving-the-band-after-13-years-it-was-very-scary-because-my-biggest-fear-of-all-time-is-being-abandoned",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-12T17:28:59+00:00"
-  },
-  {
    "titulo": "Watch Metallica's induction into California Hall of Fame",
    "link": "https://www.loudersound.com/bands-artists/watch-metallicas-induction-into-california-hall-of-fame-as-the-artists-who-have-written-the-soundtrack-of-the-golden-state",
    "fonte": "Metal Hammer",
    "data": "2026-12-12T17:00:00+00:00"
-  },
-  {
-   "titulo": "JESSE LEACH Says KILLSWITCH ENGAGE Never Set Out To Pioneer Metalcore: 'It Just Happened'",
-   "link": "https://blabbermouth.net/news/jesse-leach-says-killswitch-engage-never-set-out-to-pioneer-metalcore-it-just-happened",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-12T16:49:41+00:00"
-  },
-  {
-   "titulo": "SOIL Prepares Early 2027 Album Following Release Of First New Song In Over A Decade 'Enemy X'",
-   "link": "https://blabbermouth.net/news/soil-prepares-early-2027-album-following-release-of-first-new-song-in-over-a-decade-enemy-x",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-12T16:12:54+00:00"
   },
   {
    "titulo": "Anthrax and Dave Grohl come together to talk thrash metal, rock legends and AC/DC tattoos",
@@ -18307,124 +18473,10 @@
    "data": "2026-12-12T15:41:33+00:00"
   },
   {
-   "titulo": "THREE DAYS GRACE Vocalists ADAM GONTIER And MATT WALST Eye New Music In 2027, Say Sharing Frontman Duties Is 'A Team Effort'",
-   "link": "https://blabbermouth.net/news/three-days-grace-vocalists-adam-gontier-and-matt-walst-eye-new-music-in-2027-say-sharing-frontman-duties-is-a-team-effort",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-12T15:16:20+00:00"
-  },
-  {
-   "titulo": "BravePicks 2026 – BLACK LABEL SOCIETY’s Engines Of Demolition #20",
-   "link": "https://bravewords.com/heavy-metal/bravepicks-2026-black-label-societys-engines-of-demolition-20/",
-   "fonte": "BraveWords",
-   "data": "2026-12-12T15:00:32+00:00"
-  },
-  {
-   "titulo": "TESTAMENT's CHUCK BILLY Explains How Writing His Memoir And Seeing JERRY CANTRELL's New Look Inspired Him To Cut Off His Signature Long Hair",
-   "link": "https://blabbermouth.net/news/testaments-chuck-billy-explains-how-writing-his-memoir-and-seeing-jerry-cantrells-new-look-inspired-him-to-cut-off-his-signature-long-hair",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-12T14:49:32+00:00"
-  },
-  {
-   "titulo": "MOTIONLESS IN WHITE's CHRIS MOTIONLESS On How He Developed His Signature Vocal Growl: 'Years Of Very Embarrassing Failure'",
-   "link": "https://blabbermouth.net/news/motionless-in-whites-chris-motionless-on-how-he-developed-his-signature-vocal-growl-years-of-very-embarrassing-failure",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-12T14:19:09+00:00"
-  },
-  {
-   "titulo": "Watch HEART Perform “Crazy On You” Live At The 2026 Grammy Hall Of Fame Gala; Pro-Shot Video",
-   "link": "https://bravewords.com/news/watch-heart-perform-crazy-on-you-live-at-the-2026-grammy-hall-of-fame-gala-pro-shot-video/",
-   "fonte": "BraveWords",
-   "data": "2026-12-12T14:10:23+00:00"
-  },
-  {
-   "titulo": "Listen: EXTREME Is The Featured Interview On This Week’s Metalshop; MEGADETH’S DAVE MUSTAINE Drops In",
-   "link": "https://bravewords.com/news/listen-extreme-is-the-featured-interview-on-this-weeks-metalshop-megadeths-dave-mustaine-drops-in/",
-   "fonte": "BraveWords",
-   "data": "2026-12-12T14:00:58+00:00"
-  },
-  {
-   "titulo": "ALTER BRIDGE / CREED Guitarist MARK TREMONTI – “I Don’t Feel Like I Have Any More Talent Than The Next Person; I Just Work Very, Very Hard At It” (Video)",
-   "link": "https://bravewords.com/news/alter-bridge-creed-guitarist-mark-tremonti-i-dont-feel-like-i-have-any-more-talent-than-the-next-person-i-just-work-very-very-hard-at-it-video/",
-   "fonte": "BraveWords",
-   "data": "2026-12-12T13:45:22+00:00"
-  },
-  {
-   "titulo": "Watch WITHIN TEMPTATION Perform “Faster” Live At Rock Am Ring 2026; Pro-Shot Video",
-   "link": "https://bravewords.com/news/watch-within-temptation-perform-faster-live-at-rock-am-ring-2026-pro-shot-video/",
-   "fonte": "BraveWords",
-   "data": "2026-12-12T13:02:31+00:00"
-  },
-  {
-   "titulo": "IN THIS MOMENT's MARIA BRINK Recovering From Surgery To Repair Ruptured Eardrum",
-   "link": "https://blabbermouth.net/news/in-this-moments-maria-brink-recovering-from-surgery-to-repair-ruptured-eardrum",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-12T12:48:39+00:00"
-  },
-  {
-   "titulo": "SLAYER Professionally Films And Records 'Reign In Blood' 40th-Anniversary Concert In Santiago For Possible Future Release",
-   "link": "https://blabbermouth.net/news/slayer-professionally-films-and-records-reign-in-blood-40th-anniversary-concert-in-santiago-for-possible-future-release",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-12T12:32:19+00:00"
-  },
-  {
-   "titulo": "Today In Metal History 🤘 December 12th, 2026 🤘 Y&T, JETHRO TULL, BRUCE KULICK, MC5, ARCH ENEMY",
-   "link": "https://bravewords.com/today-in-metal/today-in-metal-history-%f0%9f%a4%98-december-12th-2026-%f0%9f%a4%98-yt-jethro-tull-bruce-kulick-mc5-arch-enemy/",
-   "fonte": "BraveWords",
-   "data": "2026-12-12T12:24:55+00:00"
-  },
-  {
-   "titulo": "Watch: LEX LEGION Makes Live Debut In Gothenburg",
-   "link": "https://bravewords.com/heavy-metal/watch-lex-legion-makes-live-debut-in-gothenburg/",
-   "fonte": "BraveWords",
-   "data": "2026-12-12T12:00:26+00:00"
-  },
-  {
    "titulo": "How David Bowie's Top Of The Pops performance of Starman blew the minds of a generation",
    "link": "https://www.loudersound.com/bands-artists/how-david-bowies-top-of-the-pops-performance-of-starman-blew-the-minds-of-a-generation",
    "fonte": "Metal Hammer",
    "data": "2026-12-12T11:00:00+00:00"
-  },
-  {
-   "titulo": "“I broke down when I came off stage after my last Iron Maiden gig”: Inside Nicko McBrain’s wild life, from UFOs to partying with Keith Moon",
-   "link": "https://www.loudersound.com/bands-artists/interviews/nicko-mcbrain-iron-maiden-interview-2026",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-12T10:00:00+00:00"
-  },
-  {
-   "titulo": "Peter Gabriel’s parents were right about his childhood rebellion",
-   "link": "https://www.loudersound.com/bands-artists/peter-gabriel-childhood-rebellion",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-12T05:00:00+00:00"
-  },
-  {
-   "titulo": "How an unknown folk singer wrote one of the most enduring and mysterious songs in American music history",
-   "link": "https://www.loudersound.com/music/tracks-singles/don-mclean-story-behind-the-song",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-12T04:00:00+00:00"
-  },
-  {
-   "titulo": "Watch Guns N' Roses suffer every band's worst onstage nightmare",
-   "link": "https://www.loudersound.com/bands-artists/watch-guns-n-roses-suffer-every-bands-worst-nightmare-as-start-to-giant-stadium-show-twice-derailed-by-sound-failure",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-12T03:17:36+00:00"
-  },
-  {
-   "titulo": "Cradle Of Filth’s Dani Filth hits out at black metal gatekeepers: “They can’t deny the fact we projected this music into a much bigger gene pool”",
-   "link": "https://www.loudersound.com/bands-artists/cradle-of-filths-dani-filth-hits-out-at-black-metal-gatekeepers",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-12T01:00:00+00:00"
-  },
-  {
-   "titulo": "How No Doubt, Rancid, Sublime, and a generation of US ska-punks spread the Two Tone gospel to the world",
-   "link": "https://www.loudersound.com/bands-artists/how-no-doubt-rancid-sublime-spread-the-two-tone-gospel-to-the-world",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-11T23:00:00+00:00"
-  },
-  {
-   "titulo": "Why the world's biggest independent punk rock label passed on signing Blink-182",
-   "link": "https://www.loudersound.com/bands-artists/why-epitaph-passed-on-signing-blink-182-and-regrets-not-signing-another-iconic-californian-rock-band",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-11T21:00:00+00:00"
   },
   {
    "titulo": "Spiritbox Releases Jujutsu Kaisen Collaboration Merch Capsule",
@@ -18437,12 +18489,6 @@
    "link": "https://metalinjection.net/news/stage-tour-guitar-hero-successor-full-soundtrack",
    "fonte": "Metal Injection",
    "data": "2026-12-11T19:11:19+00:00"
-  },
-  {
-   "titulo": "How David Bowie turned \"an epitaph of the 1970s\" into one of his biggest hits",
-   "link": "https://www.loudersound.com/music/tracks-singles/david-bowie-ashes-to-ashes",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-11T18:00:00+00:00"
   },
   {
    "titulo": "\"I Hate This F*cking Band\": Kerry King on Fighting Rockstar Games Over GTA VI's Metal Radio Station",
@@ -18469,12 +18515,6 @@
    "data": "2026-12-11T16:10:37+00:00"
   },
   {
-   "titulo": "Sharon Osbourne names most talented artist she managed who never got big in America: “he was a legendary player”",
-   "link": "https://www.loudersound.com/news/sharon-osbourne-best-artist-managed-never-got-big-2026",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-11T16:00:00+00:00"
-  },
-  {
    "titulo": "Opeth Mark 10 Years of 'Sorceress' With Remixed and Remastered Reissue, Share New Version of \"Chrysalis\"",
    "link": "https://metalinjection.net/new-music/opeth-remaster-sorceress-new-single-chrysalis",
    "fonte": "Metal Injection",
@@ -18491,18 +18531,6 @@
    "link": "https://metalinjection.net/upcoming-releases/heavy-new-releases/the-weekly-injection-new-releases-from-black-sabbath-ozzy-osbourne-heilung-knife-and-more-out-12-11-12-25",
    "fonte": "Metal Injection",
    "data": "2026-12-11T14:04:41+00:00"
-  },
-  {
-   "titulo": "Pink Floyd stream rediscovered live tracks from 1977’s In The Flesh tour: “You feel right in the middle of it”",
-   "link": "https://www.loudersound.com/bands-artists/pink-floyd-stream-live-recordings-in-the-flesh-1977-portland-or",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-11T14:00:00+00:00"
-  },
-  {
-   "titulo": "Slayer’s Kerry King had the final say on Grand Theft Auto VI’s heavy metal radio station: “the first pass at it, I was probably not interested at all”",
-   "link": "https://www.loudersound.com/news/slayer-kerry-king-final-say-grand-theft-auto-vi-heavy-metal-playlist-2026",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-11T12:00:00+00:00"
   },
   {
    "titulo": "Heavy riffs and underground bonds: Chaosaddiction at Casa do Salgueiros",
@@ -18589,22 +18617,10 @@
    "data": "2026-12-10T15:00:43+00:00"
   },
   {
-   "titulo": "Listen: Bring Me The Horizon Release New Song “Prototype” For ‘Sonic the Hedgehog 4’ Soundtrack",
-   "link": "https://metalinjection.net/new-music/bring-me-the-horizon-prototype-sonic-4-soundtrack",
-   "fonte": "Metal Injection",
-   "data": "2026-12-10T14:42:28+00:00"
-  },
-  {
    "titulo": "It’s a Literal “World in a World” as Absolute Darkness’ Ron Dorn Plays Metal and Helps Your Metal Fest Experience",
    "link": "https://www.decibelmagazine.com/2026/12/10/its-a-literal-world-in-a-world-as-absolute-darkness-ron-dorn-plays-metal-and-helps-your-metal-fest-experience/",
    "fonte": "Decibel",
    "data": "2026-12-10T14:30:47+00:00"
-  },
-  {
-   "titulo": "Watch: Kerry King Drops Uncensored “Brutal Bloody Cut” of “My War” Video",
-   "link": "https://metalinjection.net/news/watch-kerry-king-drops-uncensored-brutal-bloody-cut-of-my-war-video",
-   "fonte": "Metal Injection",
-   "data": "2026-12-09T21:01:28+00:00"
   },
   {
    "titulo": "Full Album Stream: Book of Wyrms –Megacelestial",
@@ -18613,52 +18629,16 @@
    "data": "2026-12-09T20:00:58+00:00"
   },
   {
-   "titulo": "Jack Black Joins Campaign to Rename Birmingham Airport \"Ozzy Osbourne International\"",
-   "link": "https://metalinjection.net/news/jack-black-signs-petition-rename-birmingham-airport-ozzy-osbourne",
-   "fonte": "Metal Injection",
-   "data": "2026-12-09T19:10:58+00:00"
-  },
-  {
-   "titulo": "Of Mice & Men Announces 2027 U.S. Tour With Kingdom of Giants and bødyWash",
-   "link": "https://metalinjection.net/tour-dates/of-mice-and-men-2027-spring-tour-dates",
-   "fonte": "Metal Injection",
-   "data": "2026-12-09T18:10:32+00:00"
-  },
-  {
-   "titulo": "Silent Planet Drop New Video For \"Magnolia\"",
-   "link": "https://metalinjection.net/new-music/silent-planet-drop-new-video-for-magnolia",
-   "fonte": "Metal Injection",
-   "data": "2026-12-09T17:31:27+00:00"
-  },
-  {
    "titulo": "Track Premiere: Hemotoxin – “Dissolved in Acid”",
    "link": "https://www.decibelmagazine.com/2026/12/09/track-premiere-hemotoxin-dissolved-in-acid/",
    "fonte": "Decibel",
    "data": "2026-12-09T14:30:09+00:00"
   },
   {
-   "titulo": "Video Premiere: Exiled Hope – “Arms of Eventide”",
-   "link": "https://www.decibelmagazine.com/2026/12/08/video-premiere-exiled-hope-arms-of-eventide/",
-   "fonte": "Decibel",
-   "data": "2026-12-08T17:00:50+00:00"
-  },
-  {
    "titulo": "DISGRUNTLED DAD REVIEWS With DAVE MUSTCOMPLAIN: INFANT ANNIHILATOR – THE SOMNIAL PLUNGE Into CYCLIC EBULLITION",
    "link": "https://www.metalsucks.net/2026/12/08/disgruntled-dad-reviews-with-dave-mustcomplain-infant-annihilator-the-somnial-plunge-into-cyclic-ebullition/",
    "fonte": "MetalSucks",
    "data": "2026-12-08T15:00:00+00:00"
-  },
-  {
-   "titulo": "Midwest Grind Fest Grindchella Reveals Its 2027 Lineup",
-   "link": "https://www.decibelmagazine.com/2026/12/08/midwest-grind-fest-grindchella-reveals-its-2027-lineup/",
-   "fonte": "Decibel",
-   "data": "2026-12-08T14:36:31+00:00"
-  },
-  {
-   "titulo": "Full Album Stream: Sergeant Thunderhoof –Hot Hits, Heavy Hooves",
-   "link": "https://www.decibelmagazine.com/2026/12/07/full-album-stream-sergeant-thunderhoof-hot-hits-heavy-hooves/",
-   "fonte": "Decibel",
-   "data": "2026-12-07T20:00:29+00:00"
   },
   {
    "titulo": "Mangualde HardMetalFest returns with Vomitory, Hellripper and Nightfall",
