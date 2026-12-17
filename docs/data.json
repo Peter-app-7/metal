@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T21:25:58+00:00",
+ "atualizado": "2026-12-17T06:17:33+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
@@ -79,9 +79,7 @@
   ],
   "spotify_espera_ate": null
  },
- "avisos": [
-  "MusicBrainz falhou em 1 bandas; ficaram os dados anteriores."
- ],
+ "avisos": [],
  "bandas": [
   {
    "id": "redemptus",
@@ -17785,6 +17783,60 @@
  ],
  "noticias": [
   {
+   "titulo": "Steven Wilson says Pink Floyd will stand the test of time, but Yes might not. Is he right?",
+   "link": "https://www.loudersound.com/bands-artists/steven-wilson-says-pink-floyd-will-stand-the-test-of-time-but-yes-might-not-is-he-right",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-17T05:00:00+00:00"
+  },
+  {
+   "titulo": "The story of the night Kiss's theatrics sent Peter Criss to hospital",
+   "link": "https://www.loudersound.com/bands-artists/the-night-kiss-theatrical-tricks-backfired",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-17T04:15:00+00:00"
+  },
+  {
+   "titulo": "Shooter Jennings is breathing life into his father's musical archive",
+   "link": "https://www.loudersound.com/bands-artists/shooter-jennings-diamonds-interview",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-17T01:05:00+00:00"
+  },
+  {
+   "titulo": "Plans announced to build a 18,000-seat Sphere venue in Florida",
+   "link": "https://www.loudersound.com/bands-artists/plans-announced-sphere-venue-florida",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-17T00:05:00+00:00"
+  },
+  {
+   "titulo": "Blaze Bayley opens up on the serious mental health challenges he has faced",
+   "link": "https://www.loudersound.com/bands-artists/former-iron-maiden-frontman-blaze-bayley-admits-to-past-suicidal-ideations",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-16T23:00:00+00:00"
+  },
+  {
+   "titulo": "City Council in Birmingham, Alabama, endorse plan to rename airport in Birmingham, UK, after Ozzy Osbourne",
+   "link": "https://www.loudersound.com/bands-artists/city-council-in-birmingham-alabama-endorses-plan-to-rename-airport-in-birmingham-uk-after-ozzy-osbourne",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-16T22:43:34+00:00"
+  },
+  {
+   "titulo": "PARADISE LOST's NICK HOLMES Confirms Band Will Not Retire In 2027",
+   "link": "https://blabbermouth.net/news/paradise-losts-nick-holmes-confirms-band-will-not-retire-in-2027",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-16T22:36:26+00:00"
+  },
+  {
+   "titulo": "DAVID ELLEFSON Praises METALLICA's Sphere Residency In Las Vegas: 'It's Literally Like Going To The Moon'",
+   "link": "https://blabbermouth.net/news/david-ellefson-praises-metallicas-sphere-residency-in-las-vegas-its-literally-like-going-to-the-moon",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-16T21:37:56+00:00"
+  },
+  {
+   "titulo": "Mar De Grises - Releasing New Album In February, Premiere New Video",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64927",
+   "fonte": "Metal Storm",
+   "data": "2026-12-16T21:15:14+00:00"
+  },
+  {
    "titulo": "AUGUST BURNS RED Announces Spring 2027 North American Headline Tour With CURRENTS, MALEVOLENCE And SYNESTIA",
    "link": "https://blabbermouth.net/news/august-burns-red-announces-spring-2027-north-american-headline-tour-with-currents-malevolence-and-synestia",
    "fonte": "Blabbermouth",
@@ -17825,6 +17877,12 @@
    "link": "https://bravewords.com/news/eddie-trunk-to-take-the-stage-at-the-copa-room-inside-tuscany-suites-casino-for-two-shows-in-february-and-march/",
    "fonte": "BraveWords",
    "data": "2026-12-16T20:00:37+00:00"
+  },
+  {
+   "titulo": "The Sphere Is Coming to Universal’s Epic Universe in Orlando, FL",
+   "link": "https://metalinjection.net/news/the-sphere-is-coming-to-universals-epic-universe-in-orlando-fl",
+   "fonte": "Metal Injection",
+   "data": "2026-12-16T19:52:00+00:00"
   },
   {
    "titulo": "SEBASTIAN BACH Traces His “Unlikely Journey From Anglican Choirboy To Teenage Pinup” And Beyond On “The Magnificent Others With Billy Corgan”; Video",
@@ -18373,18 +18431,6 @@
    "data": "2026-12-15T17:40:01+00:00"
   },
   {
-   "titulo": "DREAM THEATER Is 'Taking A Little Breather' From Working On New Studio Album, Says JORDAN RUDESS: 'It's Been Very Busy'",
-   "link": "https://blabbermouth.net/news/dream-theater-is-taking-a-little-breather-from-working-on-new-studio-album-says-jordan-rudess-its-been-very-busy",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-15T17:39:09+00:00"
-  },
-  {
-   "titulo": "JUDAS PRIEST Announces Spring 2027 U.S. Tour Dates With IN THIS MOMENT",
-   "link": "https://blabbermouth.net/news/judas-priest-announces-spring-2027-u-s-tour-dates-with-in-this-moment",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-15T17:28:34+00:00"
-  },
-  {
    "titulo": "Ciemra - Announce Second Full Length",
    "link": "https://metalstorm.net/events/news_comments.php?news_id=64915",
    "fonte": "Metal Storm",
@@ -18457,12 +18503,6 @@
    "data": "2026-12-15T14:30:00+00:00"
   },
   {
-   "titulo": "Metal Church - European Spring/Summer Touring Plan Disclosed",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64913",
-   "fonte": "Metal Storm",
-   "data": "2026-12-15T13:00:27+00:00"
-  },
-  {
    "titulo": "Katatonia unearth the vaults for new deluxe early years deluxe vinyl box set Finis Melancholium",
    "link": "https://www.loudersound.com/music/albums/katatonia-unearth-the-vaults-for-new-deluxe-early-years-deluxe-vinyl-box-set-finis-melancholium",
    "fonte": "Metal Hammer",
@@ -18487,8 +18527,8 @@
    "data": "2026-12-15T09:00:00+00:00"
   },
   {
-   "titulo": "Meet Eddir 9V, the Allmans-loving death metal drummer-turned-guitar-playing soul blueser",
-   "link": "https://www.loudersound.com/bands-artists/meet-eddir-9v-the-allmans-loving-death-metal-drummer-turned-guitar-playing-soul-blueser-its-impossible-not-to-listen-to-the-marshall-tucker-band-and-the-allman-brothers-when-youve-grown-up-where-i-have",
+   "titulo": "Meet Eddie 9V, the Allmans-loving death metal drummer-turned-guitar-playing soul blueser",
+   "link": "https://www.loudersound.com/bands-artists/eddie-9v-down-here-interview",
    "fonte": "Metal Hammer",
    "data": "2026-12-15T05:55:00+00:00"
   },
@@ -18505,24 +18545,6 @@
    "data": "2026-12-15T01:45:00+00:00"
   },
   {
-   "titulo": "Watch Mick Jagger's stellar performance as the Virgin Mary's mother on Saturday Night Live",
-   "link": "https://www.loudersound.com/culture/films-tv-shows/mick-jagger-stellar-virgin-mary-mother-saturday-night-live",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-14T23:11:33+00:00"
-  },
-  {
-   "titulo": "Tracy Marander, Kurt Cobain’s ex-girlfriend, and the inspiration behind Nirvana's About A Girl, dead at 61",
-   "link": "https://www.loudersound.com/bands-artists/tracy-marander-kurt-cobain-ex-girlfriend-inspiration-behind-nirvana-about-a-girl-dead-at-61",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-14T22:00:00+00:00"
-  },
-  {
-   "titulo": "David Bowie to be honoured with the United Nations' first ever Global Limelight Award",
-   "link": "https://www.loudersound.com/bands-artists/david-bowie-to-be-honoured-with-united-nations-first-ever-global-limelight-award",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-14T21:00:00+00:00"
-  },
-  {
    "titulo": "Babymetal Is Throwing a Concert in ‘Fortnite’",
    "link": "https://metalinjection.net/news/babymetal-is-throwing-a-concert-in-fortnite",
    "fonte": "Metal Injection",
@@ -18533,12 +18555,6 @@
    "link": "https://www.decibelmagazine.com/2026/12/14/track-premiere-iron-altar-psychosis/",
    "fonte": "Decibel",
    "data": "2026-12-14T20:00:48+00:00"
-  },
-  {
-   "titulo": "Kerry King reveals that new album track Insurgent was inspired by his anger at ICE killings in Minnesota",
-   "link": "https://www.loudersound.com/bands-artists/slayer-kerry-king-reveals-new-album-track-insurgent-was-inspired-by-his-anger-at-ice-killings",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-14T20:00:00+00:00"
   },
   {
    "titulo": "Carnifex Announces 2027 'North American Misery' Tour With Left to Suffer, Winds of Plague + More",
@@ -18557,12 +18573,6 @@
    "link": "https://metalinjection.net/news/kerry-king-ice-insurgent-retaliate-end-of-all-gods",
    "fonte": "Metal Injection",
    "data": "2026-12-14T17:59:44+00:00"
-  },
-  {
-   "titulo": "Vote in the Metal Hammer 2026 awards now!",
-   "link": "https://www.loudersound.com/music-industry/award-shows/vote-in-the-metal-hammer-2026-awards-now",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-14T17:00:59+00:00"
   },
   {
    "titulo": "Q&A: Death Angel Guitarist Rob Cavestany Talks Holiday Shows, New Music and Upcoming Tours",
@@ -18593,12 +18603,6 @@
    "link": "https://www.theblackplanet.org/within-temptation-portugal-2027/",
    "fonte": "The Black Planet",
    "data": "2026-12-14T11:43:22+00:00"
-  },
-  {
-   "titulo": "King Crimson ramp up the skronk and confusion on the jazz-friendly Islands",
-   "link": "https://www.loudersound.com/music/albums/king-crimson-islands",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-14T09:09:10+00:00"
   },
   {
    "titulo": "M Shadows Suggests Kerry King Kept Avenged Sevenfold Off Grand Theft Auto VI",
@@ -18653,12 +18657,6 @@
    "link": "https://metalinjection.net/new-music/nightwish-dark-chest-of-wonders-live-video-greatest-30-years-on-earth",
    "fonte": "Metal Injection",
    "data": "2026-12-11T16:17:50+00:00"
-  },
-  {
-   "titulo": "Watch Calva Louise's New Short Film 'The Wanderer'",
-   "link": "https://metalinjection.net/news/calva-louise-short-film-the-wanderer",
-   "fonte": "Metal Injection",
-   "data": "2026-12-11T16:10:37+00:00"
   },
   {
    "titulo": "LAST CHANCE to Get Decibel Books Before X-Mas! Order TODAY!",
