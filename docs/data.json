@@ -1,19 +1,15 @@
 {
- "atualizado": "2026-12-17T06:17:33+00:00",
+ "atualizado": "2026-12-17T13:42:25+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
   ],
   "agenda": {
    "estado": "ok",
-   "linhas": 126,
-   "futuras": 105,
+   "linhas": 123,
+   "futuras": 123,
    "rejeitadas": [],
    "quase": [
-    {
-     "agenda": "Hate Disposal",
-     "banda": "Hate"
-    },
     {
      "agenda": "Martyrium",
      "banda": "Marthyrium"
@@ -31,8 +27,8 @@
      "banda": "Overkill"
     }
    ],
-   "atualizada": "2026-12-04",
-   "minhas": 8
+   "atualizada": "2026-12-17",
+   "minhas": 10
   },
   "bandas": "spotify",
   "feeds": [
@@ -79,7 +75,9 @@
   ],
   "spotify_espera_ate": null
  },
- "avisos": [],
+ "avisos": [
+  "MusicBrainz falhou em 8 bandas; ficaram os dados anteriores."
+ ],
  "bandas": [
   {
    "id": "redemptus",
@@ -16638,6 +16636,43 @@
    "link": "https://www.caminhosmetalicos.com/agenda/"
   },
   {
+   "id": "cm-2027-01-16-sobral ourem-equaleft",
+   "data": "2027-01-16",
+   "bandas": [
+    {
+     "nome": "Equaleft",
+     "minha": true
+    },
+    {
+     "nome": "Allamedah",
+     "minha": false
+    },
+    {
+     "nome": "Destroyers Of All",
+     "minha": true
+    },
+    {
+     "nome": "Yaatana",
+     "minha": false
+    },
+    {
+     "nome": "The Black Toast",
+     "minha": false
+    }
+   ],
+   "categorias": [
+    "Thrash",
+    "Death"
+   ],
+   "sala": "G.D.Sobralense",
+   "cidade": "Sobral – Ourém",
+   "evento": "Sobralternativo Underground Fest",
+   "fontes": [
+    "Caminhos Metálicos"
+   ],
+   "link": "https://www.caminhosmetalicos.com/agenda/"
+  },
+  {
    "id": "cm-2027-02-08-lisboa-obscura",
    "data": "2027-02-08",
    "bandas": [
@@ -16754,6 +16789,34 @@
     "Thrash"
    ],
    "sala": "Campo Pequeno",
+   "cidade": "Lisboa",
+   "evento": "",
+   "fontes": [
+    "Caminhos Metálicos"
+   ],
+   "link": "https://www.caminhosmetalicos.com/agenda/"
+  },
+  {
+   "id": "cm-2027-05-10-lisboa-carach angren",
+   "data": "2027-05-10",
+   "bandas": [
+    {
+     "nome": "Carach Angren",
+     "minha": true
+    },
+    {
+     "nome": "Ex Deo",
+     "minha": false
+    },
+    {
+     "nome": "Ignea",
+     "minha": false
+    }
+   ],
+   "categorias": [
+    "Black"
+   ],
+   "sala": "República da Música",
    "cidade": "Lisboa",
    "evento": "",
    "fontes": [
@@ -16985,15 +17048,36 @@
    ]
   },
   {
-   "id": "fest-2027-01-16-sobtalternativo underground fest",
-   "nome": "Sobtalternativo Underground Fest",
+   "id": "fest-2027-01-16-sobralternativo underground fest",
+   "nome": "Sobralternativo Underground Fest",
    "data_inicio": "2027-01-16",
    "data_fim": "2027-01-16",
-   "local": "Sobral",
-   "cidade": "Ourém",
+   "local": "G.D.Sobralense",
+   "cidade": "Sobral – Ourém",
    "link": "https://www.caminhosmetalicos.com/agenda/",
-   "bandas": [],
-   "tem_minhas": false,
+   "bandas": [
+    {
+     "nome": "Equaleft",
+     "minha": true
+    },
+    {
+     "nome": "Allamedah",
+     "minha": false
+    },
+    {
+     "nome": "Destroyers Of All",
+     "minha": true
+    },
+    {
+     "nome": "Yaatana",
+     "minha": false
+    },
+    {
+     "nome": "The Black Toast",
+     "minha": false
+    }
+   ],
+   "tem_minhas": true,
    "fontes": [
     "Caminhos Metálicos"
    ]
@@ -17147,6 +17231,33 @@
    "cidade": "V.F. de Xira",
    "link": "https://www.caminhosmetalicos.com/agenda/",
    "bandas": [],
+   "tem_minhas": false,
+   "fontes": [
+    "Caminhos Metálicos"
+   ]
+  },
+  {
+   "id": "fest-2027-05-15-goat fest",
+   "nome": "GOAT Fest",
+   "data_inicio": "2027-05-15",
+   "data_fim": "2027-05-15",
+   "local": "",
+   "cidade": "Casais de Matos – Porto de Mós",
+   "link": "https://www.caminhosmetalicos.com/agenda/",
+   "bandas": [
+    {
+     "nome": "Grievance",
+     "minha": false
+    },
+    {
+     "nome": "Vizir",
+     "minha": false
+    },
+    {
+     "nome": "Orar",
+     "minha": false
+    }
+   ],
    "tem_minhas": false,
    "fontes": [
     "Caminhos Metálicos"
@@ -17359,6 +17470,20 @@
    "fontes": [
     "Caminhos Metálicos"
    ]
+  },
+  {
+   "id": "fest-2027-12-02-invicta requiem mass x",
+   "nome": "Invicta Requiem Mass X",
+   "data_inicio": "2027-12-02",
+   "data_fim": "2027-12-04",
+   "local": "Válega",
+   "cidade": "Ovar",
+   "link": "https://www.caminhosmetalicos.com/agenda/",
+   "bandas": [],
+   "tem_minhas": false,
+   "fontes": [
+    "Caminhos Metálicos"
+   ]
   }
  ],
  "festivais_agenda": [
@@ -17461,12 +17586,53 @@
    ]
   },
   {
+   "id": "fest-2027-05-15-goat fest",
+   "nome": "GOAT Fest",
+   "data_inicio": "2027-05-15",
+   "data_fim": "2027-05-15",
+   "local": "",
+   "cidade": "Casais de Matos – Porto de Mós",
+   "link": "https://www.caminhosmetalicos.com/agenda/",
+   "bandas": [
+    {
+     "nome": "Grievance",
+     "minha": false
+    },
+    {
+     "nome": "Vizir",
+     "minha": false
+    },
+    {
+     "nome": "Orar",
+     "minha": false
+    }
+   ],
+   "tem_minhas": false,
+   "fontes": [
+    "Caminhos Metálicos"
+   ]
+  },
+  {
    "id": "fest-2027-07-24-insanu metal fest",
    "nome": "Insanu Metal Fest",
    "data_inicio": "2027-07-24",
    "data_fim": "2027-07-24",
    "local": "Serôa",
    "cidade": "Paços de Ferreira",
+   "link": "https://www.caminhosmetalicos.com/agenda/",
+   "bandas": [],
+   "tem_minhas": false,
+   "fontes": [
+    "Caminhos Metálicos"
+   ]
+  },
+  {
+   "id": "fest-2027-12-02-invicta requiem mass x",
+   "nome": "Invicta Requiem Mass X",
+   "data_inicio": "2027-12-02",
+   "data_fim": "2027-12-04",
+   "local": "Válega",
+   "cidade": "Ovar",
    "link": "https://www.caminhosmetalicos.com/agenda/",
    "bandas": [],
    "tem_minhas": false,
@@ -17720,15 +17886,36 @@
    ]
   },
   {
-   "id": "fest-2027-01-16-sobtalternativo underground fest",
-   "nome": "Sobtalternativo Underground Fest",
+   "id": "fest-2027-01-16-sobralternativo underground fest",
+   "nome": "Sobralternativo Underground Fest",
    "data_inicio": "2027-01-16",
    "data_fim": "2027-01-16",
-   "local": "Sobral",
-   "cidade": "Ourém",
+   "local": "G.D.Sobralense",
+   "cidade": "Sobral – Ourém",
    "link": "https://www.caminhosmetalicos.com/agenda/",
-   "bandas": [],
-   "tem_minhas": false,
+   "bandas": [
+    {
+     "nome": "Equaleft",
+     "minha": true
+    },
+    {
+     "nome": "Allamedah",
+     "minha": false
+    },
+    {
+     "nome": "Destroyers Of All",
+     "minha": true
+    },
+    {
+     "nome": "Yaatana",
+     "minha": false
+    },
+    {
+     "nome": "The Black Toast",
+     "minha": false
+    }
+   ],
+   "tem_minhas": true,
    "fontes": [
     "Caminhos Metálicos"
    ]
@@ -17782,6 +17969,72 @@
   }
  ],
  "noticias": [
+  {
+   "titulo": "Today In Metal History 🤘 December 17th, 2026 🤘 PAUL RODGERS, THE WILDHEARTS, GRIM REAPER, BRITNY FOX, ANGRA",
+   "link": "https://bravewords.com/today-in-metal/today-in-metal-history-%f0%9f%a4%98-december-17th-2026-%f0%9f%a4%98-paul-rodgers-the-wildhearts-grim-reaper-britny-fox-angra/",
+   "fonte": "BraveWords",
+   "data": "2026-12-17T13:37:28+00:00"
+  },
+  {
+   "titulo": "LEE AARON Releases Official Music Video For 'Fight Like A Girl' From Upcoming 'Re-Vamp' Album",
+   "link": "https://blabbermouth.net/news/lee-aaron-releases-official-music-video-for-fight-like-a-girl-from-upcoming-re-vamp-album",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-17T13:10:07+00:00"
+  },
+  {
+   "titulo": "Karnivool and VOLA to headline next year's Be Prog! My Friend festival!",
+   "link": "https://www.loudersound.com/bands-artists/music-festivals/karnivool-and-vola-to-headline-next-years-be-prog-my-friend-festival",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-17T12:55:10+00:00"
+  },
+  {
+   "titulo": "Former IRON MAIDEN Drummer Nicko McBrain To Join 70000 Tons Of Metal",
+   "link": "https://bravewords.com/news/former-iron-maiden-drummer-nicko-mcbrain-to-join-70000-tons-of-metal/",
+   "fonte": "BraveWords",
+   "data": "2026-12-17T12:50:46+00:00"
+  },
+  {
+   "titulo": "Former IRON MAIDEN Drummer NICKO MCBRAIN To Appear On 2027 Edition Of 70000 TONS OF METAL Cruise",
+   "link": "https://blabbermouth.net/news/former-iron-maiden-drummer-nicko-mcbrain-to-appear-on-2027-edition-of-70000-tons-of-metal-cruise",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-17T12:50:26+00:00"
+  },
+  {
+   "titulo": "Former SODOM Guitarist ANDY BRINGS Launches New Thrash Metal Band MONOCCULT",
+   "link": "https://blabbermouth.net/news/former-sodom-guitarist-andy-brings-launches-new-thrash-metal-band-monoccult",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-17T12:30:33+00:00"
+  },
+  {
+   "titulo": "A Look Back At The Rise Of ALICE IN CHAINS – “A Deep Dive Into The Grit And Brilliance Of A True Rock Juggernaut” (Video)",
+   "link": "https://bravewords.com/news/a-look-back-at-the-rise-of-alice-in-chains-a-deep-dive-into-the-grit-and-brilliance-of-a-true-rock-juggernaut-video/",
+   "fonte": "BraveWords",
+   "data": "2026-12-17T11:13:36+00:00"
+  },
+  {
+   "titulo": "CAGE FIGHT Unleash “Pig V2” Featuring “Nine Of The World’s Most Powerful Female Screamers” (Video)",
+   "link": "https://bravewords.com/news/cage-fight-unleash-pig-v2-featuring-nine-of-the-worlds-most-powerful-female-screamers-video/",
+   "fonte": "BraveWords",
+   "data": "2026-12-17T10:44:25+00:00"
+  },
+  {
+   "titulo": "MARTY FRIEDMAN Pays Tribute To JOURNEY Drummer DEEN CASTRONOVO – “He Was Otherworldly On The Drums And A Sweet And Deeply Loving Person, Too”",
+   "link": "https://bravewords.com/news/marty-friedman-pays-tribute-to-journey-drummer-deen-castronovo-he-was-otherworldly-on-the-drums-and-a-sweet-and-deeply-loving-person-too/",
+   "fonte": "BraveWords",
+   "data": "2026-12-17T10:07:35+00:00"
+  },
+  {
+   "titulo": "Former SODOM Guitarist ANDY BRINGS Returns To His Thrash Metal Roots With MONOCCULT; Debut Single / Video “Zerstörungswut” Available",
+   "link": "https://bravewords.com/news/former-sodom-guitarist-andy-brings-returns-to-his-thrash-metal-roots-with-monoccult-debut-single-video-zerstorungswut-available/",
+   "fonte": "BraveWords",
+   "data": "2026-12-17T09:45:18+00:00"
+  },
+  {
+   "titulo": "SEVEN KINGDOMS Questions Our Perception Of Reality With New Single / Video “Five Tones”",
+   "link": "https://bravewords.com/news/seven-kingdoms-questions-our-perception-of-reality-with-new-single-video-five-tones/",
+   "fonte": "BraveWords",
+   "data": "2026-12-17T09:04:39+00:00"
+  },
   {
    "titulo": "Steven Wilson says Pink Floyd will stand the test of time, but Yes might not. Is he right?",
    "link": "https://www.loudersound.com/bands-artists/steven-wilson-says-pink-floyd-will-stand-the-test-of-time-but-yes-might-not-is-he-right",
@@ -18209,18 +18462,6 @@
    "data": "2026-12-16T10:08:14+00:00"
   },
   {
-   "titulo": "EXTREME’s NUNO BETTENCOURT Goes Behind The Build At Nuno Guitars; Signature Models Now Available (Video)",
-   "link": "https://bravewords.com/news/extremes-nuno-bettencourt-goes-behind-the-build-at-nuno-guitars-signature-models-now-available-video/",
-   "fonte": "BraveWords",
-   "data": "2026-12-16T09:44:15+00:00"
-  },
-  {
-   "titulo": "Watch HARDLINE Perform “Hot Cherie” At Wacken Open Air 2026; Pro-Shot Video",
-   "link": "https://bravewords.com/news/watch-hardline-perform-hot-cherie-at-wacken-open-air-2026-pro-shot-video/",
-   "fonte": "BraveWords",
-   "data": "2026-12-16T09:19:41+00:00"
-  },
-  {
    "titulo": "Iggy Pop, Lorna Shore, Enter Shikari, Skindred, Converge, Mel C (yes, really) and more to join headliners Blink-182, Faith No More and Parkway Drive at Czech festival Rock For People",
    "link": "https://www.loudersound.com/news/iggy-pop-lorna-shore-skindred-added-rock-for-people-2027-blink-182-faith-no-more-parkway-drive",
    "fonte": "Metal Hammer",
@@ -18263,12 +18504,6 @@
    "data": "2026-12-16T07:49:11+00:00"
   },
   {
-   "titulo": "How to Localize an E-Commerce Site for Canada: Bilingual Content, CAD Pricing and Province-Aware Checkout",
-   "link": "https://bravewords.com/partners/how-to-localize-an-e-commerce-site-for-canada-bilingual-content-cad-pricing-and-province-aware-checkout/",
-   "fonte": "BraveWords",
-   "data": "2026-12-16T07:02:46+00:00"
-  },
-  {
    "titulo": "Want to play like Dream Theater’s Jordan Rudess? Stand on one leg: “I’m almost in a meditation”",
    "link": "https://www.loudersound.com/bands-artists/want-to-play-like-dream-theaters-jordan-rudess-stand-on-one-leg-im-almost-in-a-meditation",
    "fonte": "Metal Hammer",
@@ -18281,28 +18516,10 @@
    "data": "2026-12-16T04:00:00+00:00"
   },
   {
-   "titulo": "CORROSION OF CONFORMITY Performs “Clean My Wounds” Live At Mystic Festival 2026; Pro-Shot Video",
-   "link": "https://bravewords.com/news/corrosion-of-conformity-performs-clean-my-wounds-live-at-mystic-festival-2026-pro-shot-video/",
-   "fonte": "BraveWords",
-   "data": "2026-12-16T02:22:05+00:00"
-  },
-  {
    "titulo": "Every Red Hot Chili Peppers album ranked from worst to best",
    "link": "https://www.loudersound.com/music/albums/every-red-hot-chili-peppers-album-ranked-from-worst-to-best",
    "fonte": "Metal Hammer",
    "data": "2026-12-16T02:00:27+00:00"
-  },
-  {
-   "titulo": "AIRBOURNE Frontman JOEL O’KEEFFE – “The First Time I Heard BON SCOTT Literally Changed My Life”",
-   "link": "https://bravewords.com/news/airbourne-frontman-joel-okeeffe-the-first-time-i-heard-bon-scott-literally-changed-my-life/",
-   "fonte": "BraveWords",
-   "data": "2026-12-16T01:44:59+00:00"
-  },
-  {
-   "titulo": "Ex-IN FLAMES Bassist PETER IWERS On 'Gothenburg Sound' Tribute By Swedish National Philharmonic Orchestra: 'There Was Not A Dry Eye In The Hall'",
-   "link": "https://blabbermouth.net/news/ex-in-flames-bassist-peter-iwers-on-gothenburg-sound-tribute-by-swedish-national-philharmonic-orchestra-there-was-not-a-dry-eye-in-the-hall",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-16T01:37:20+00:00"
   },
   {
    "titulo": "Axl Rose involved in confrontation with Guns N' Roses fan in Sydney hotel lobby",
@@ -18323,22 +18540,10 @@
    "data": "2026-12-15T22:43:41+00:00"
   },
   {
-   "titulo": "AC/DC Lands In Pollstar’s Top Ten Tours Of 2026",
-   "link": "https://bravewords.com/classic-rock/ac-dc-lands-in-pollstars-top-ten-tours-of-2026/",
-   "fonte": "BraveWords",
-   "data": "2026-12-15T22:38:51+00:00"
-  },
-  {
    "titulo": "WILLIAM SHATNER Says He Will Film Music Video For His BRIAN MAY Collaboration 'In A Couple Of Weeks'",
    "link": "https://blabbermouth.net/news/william-shatner-says-he-will-film-music-video-for-his-brian-may-collaboration-in-a-couple-of-weeks",
    "fonte": "Blabbermouth",
    "data": "2026-12-15T21:29:32+00:00"
-  },
-  {
-   "titulo": "KNOCK OUT FESTIVAL 2026 – Kristmas Gift To Karlsruhe: Musical 6-Pack!",
-   "link": "https://bravewords.com/concert-reviews/knockout-festival-2026-kristmas-gift-to-karlsruhe-musical-6-pack/",
-   "fonte": "BraveWords",
-   "data": "2026-12-15T21:21:46+00:00"
   },
   {
    "titulo": "Judas Priest announce Only The Strong Survive tour with In This Moment",
@@ -18389,22 +18594,10 @@
    "data": "2026-12-15T19:34:48+00:00"
   },
   {
-   "titulo": "TESTAMENT Frontman CHUCK BILLY Opens Up About Staying Sober On Tour And His 90-Minute Vocal Warm-Up Routine",
-   "link": "https://blabbermouth.net/news/testament-frontman-chuck-billy-opens-up-about-staying-sober-on-tour-and-his-90-minute-vocal-warm-up-routine",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-15T19:11:05+00:00"
-  },
-  {
    "titulo": "Korpiklaani Announces New Album ‘Kaarne,’ 2027 Tour With Trollfest",
    "link": "https://metalinjection.net/news/korpiklaani-announces-new-album-kaarne-2027-tour-with-trollfest",
    "fonte": "Metal Injection",
    "data": "2026-12-15T18:53:32+00:00"
-  },
-  {
-   "titulo": "PRIMUS Announces Spring 2027 U.S. Tour With Special Guest AMIGO THE DEVIL",
-   "link": "https://blabbermouth.net/news/primus-announces-spring-2027-u-s-tour-with-special-guest-amigo-the-devil",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-15T18:37:42+00:00"
   },
   {
    "titulo": "Dream Theater - Releasing New Live Album In February",
@@ -18473,14 +18666,14 @@
    "data": "2026-12-15T16:35:28+00:00"
   },
   {
-   "titulo": "Every Queens Of The Stone Age album ranked from worst to best",
-   "link": "https://www.loudersound.com/music/albums/every-queens-of-the-stone-age-album-ranked-from-worst-to-best",
+   "titulo": "When a tiger stopped ELP avoiding a German TV show",
+   "link": "https://www.loudersound.com/bands-artists/emerson-lake-palmer-tiger-tv-show",
    "fonte": "Metal Hammer",
    "data": "2026-12-15T16:00:00+00:00"
   },
   {
-   "titulo": "When a tiger stopped ELP avoiding a German TV show",
-   "link": "https://www.loudersound.com/bands-artists/emerson-lake-palmer-tiger-tv-show",
+   "titulo": "Every Queens Of The Stone Age album ranked from worst to best",
+   "link": "https://www.loudersound.com/music/albums/every-queens-of-the-stone-age-album-ranked-from-worst-to-best",
    "fonte": "Metal Hammer",
    "data": "2026-12-15T16:00:00+00:00"
   },
@@ -18537,12 +18730,6 @@
    "link": "https://www.loudersound.com/bands-artists/steve-hogarth-marillion-album-2027",
    "fonte": "Metal Hammer",
    "data": "2026-12-15T05:00:00+00:00"
-  },
-  {
-   "titulo": "Sari Schorr has a theory about why drugs and music don't mix",
-   "link": "https://www.loudersound.com/bands-artists/sari-schorr-running-wild-interview",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-15T01:45:00+00:00"
   },
   {
    "titulo": "Babymetal Is Throwing a Concert in ‘Fortnite’",
