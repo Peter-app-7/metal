@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T22:26:43+00:00",
+ "atualizado": "2026-12-18T05:48:20+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
@@ -7,7 +7,7 @@
   "agenda": {
    "estado": "ok",
    "linhas": 123,
-   "futuras": 123,
+   "futuras": 122,
    "rejeitadas": [],
    "quase": [
     {
@@ -17970,6 +17970,66 @@
  ],
  "noticias": [
   {
+   "titulo": "JACKYL Guitarist JEFF WORLEY – “It Ain’t The Two Hours Onstage, It’s The Other 22 That Kill People”",
+   "link": "https://bravewords.com/news/jackyl-guitarist-jeff-worley-it-aint-the-two-hours-onstage-its-the-other-22-that-kill-people/",
+   "fonte": "BraveWords",
+   "data": "2026-12-18T04:16:00+00:00"
+  },
+  {
+   "titulo": "What Jeff Beck really thought of Jimi Hendrix, John McLaughlin, the Rolling Stones and Stevie Wonder",
+   "link": "https://www.loudersound.com/bands-artists/what-jeff-beck-really-thought",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-18T03:41:23+00:00"
+  },
+  {
+   "titulo": "Video Game Inspired Power Metal Band POWERGLOVE Unveil Video For “Temple Of Time” Featuring The Nostalgia Symphony",
+   "link": "https://bravewords.com/news/video-game-inspired-power-metal-band-powerglove-unveil-video-for-temple-of-time-featuring-the-nostalgia-symphony/",
+   "fonte": "BraveWords",
+   "data": "2026-12-18T03:38:09+00:00"
+  },
+  {
+   "titulo": "TESLA’s DAVE RUDE Shares New Video, “I Love Playing Slow Guitar Solos”",
+   "link": "https://bravewords.com/news/teslas-dave-rude-shares-new-video-i-love-playing-slow-guitar-solos/",
+   "fonte": "BraveWords",
+   "data": "2026-12-18T03:03:42+00:00"
+  },
+  {
+   "titulo": "Led Zeppelin and Stairway To Heaven: A comprehensive breakdown for guitar nerds",
+   "link": "https://www.loudersound.com/features/led-zeppelin-jimmy-page-stairway-to-heaven-breakdown",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-18T02:53:51+00:00"
+  },
+  {
+   "titulo": "Watch: SOPHIE LLOYD Performs Guitar Shred Version Of “All I Want For Christmas Is You”; Video",
+   "link": "https://bravewords.com/news/watch-sophie-lloyd-performs-guitar-shred-version-of-all-i-want-for-christmas-is-you-video/",
+   "fonte": "BraveWords",
+   "data": "2026-12-18T02:42:35+00:00"
+  },
+  {
+   "titulo": "JOHN CORABI & FRIENDS Perform “Midnight Moses” Live At WinterStorm; Pro-Shot Video",
+   "link": "https://bravewords.com/news/john-corabi-pro-shot-video/",
+   "fonte": "BraveWords",
+   "data": "2026-12-18T02:11:29+00:00"
+  },
+  {
+   "titulo": "Dan Reed and Tommy Thayer have a new band, and they're not afraid of some social commentary",
+   "link": "https://www.loudersound.com/bands-artists/dan-reed-tommy-thayer-shogun-mojo-interview",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-18T02:10:40+00:00"
+  },
+  {
+   "titulo": "WARRANT Video Vixen BOBBIE JEAN BROWN Publishes New Book, From Broken To Chosen: More Than Cherry Pie",
+   "link": "https://bravewords.com/news/warrant-video-vixen-bobbie-jean-brown-publishes-new-book-from-broken-to-chosen-more-than-cherry-pie/",
+   "fonte": "BraveWords",
+   "data": "2026-12-18T01:42:39+00:00"
+  },
+  {
+   "titulo": "New trailer for Scorpions' Wind Of Change movie released",
+   "link": "https://www.loudersound.com/culture/films-tv-shows/new-trailer-for-scorpions-wind-of-change-movie",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-18T01:06:32+00:00"
+  },
+  {
    "titulo": "Former HADES Bassist JIMMY SCHULMAN Talks RAMONES Auditions And More; Video",
    "link": "https://bravewords.com/news/former-hades-bassist-jimmy-schulman-talks-ramones-auditions-and-more-video/",
    "fonte": "BraveWords",
@@ -18450,12 +18510,6 @@
    "data": "2026-12-16T21:15:14+00:00"
   },
   {
-   "titulo": "THE HAUNTED’s Patrik Jensen Answers The Rapid Fire Questions – “The First Real Show I Went To Was HELIX And Everyone Knew That Song “Rock You”!”",
-   "link": "https://bravewords.com/news/the-haunteds-patrik-jensen-answers-the-rapid-fire-questions-the-first-real-show-i-went-to-was-helix-and-everyone-knew-that-song-rock-you/",
-   "fonte": "BraveWords",
-   "data": "2026-12-16T21:07:23+00:00"
-  },
-  {
    "titulo": "Paradise Lost singer shoots down heavy metal veterans’ retirement rumours: “I saw the post and thought, ‘What is this?!’”",
    "link": "https://www.loudersound.com/news/paradise-lost-nick-holmes-shoots-down-retirement-rumours-2026",
    "fonte": "Metal Hammer",
@@ -18480,40 +18534,16 @@
    "data": "2026-12-16T20:00:52+00:00"
   },
   {
-   "titulo": "EDDIE TRUNK To Take The Stage At The Copa Room Inside Tuscany Suites & Casino For Two Shows In February And March",
-   "link": "https://bravewords.com/news/eddie-trunk-to-take-the-stage-at-the-copa-room-inside-tuscany-suites-casino-for-two-shows-in-february-and-march/",
-   "fonte": "BraveWords",
-   "data": "2026-12-16T20:00:37+00:00"
-  },
-  {
    "titulo": "The Sphere Is Coming to Universal’s Epic Universe in Orlando, FL",
    "link": "https://metalinjection.net/news/the-sphere-is-coming-to-universals-epic-universe-in-orlando-fl",
    "fonte": "Metal Injection",
    "data": "2026-12-16T19:52:00+00:00"
   },
   {
-   "titulo": "SEBASTIAN BACH Traces His “Unlikely Journey From Anglican Choirboy To Teenage Pinup” And Beyond On “The Magnificent Others With Billy Corgan”; Video",
-   "link": "https://bravewords.com/news/sebastian-bach-traces-his-unlikely-journey-from-anglican-choirboy-to-teenage-pinup-and-beyond-on-the-magnificent-others-with-billy-corgan-video/",
-   "fonte": "BraveWords",
-   "data": "2026-12-16T19:51:39+00:00"
-  },
-  {
    "titulo": "AVATAR Frontman Explains How Band Balances Darkness And Circus-Like Theatricality: 'We Live Always In That Weird Borderland'",
    "link": "https://blabbermouth.net/news/avatar-frontman-explains-how-band-balances-darkness-and-circus-like-theatricality-we-live-always-in-that-weird-borderland",
    "fonte": "Blabbermouth",
    "data": "2026-12-16T19:50:14+00:00"
-  },
-  {
-   "titulo": "REVIEW: KNIFE’s Into Your Nightmare – “Vicious Intensity!”",
-   "link": "https://bravewords.com/album-reviews/review-knifes-into-your-nightmare-vicious-intensity/",
-   "fonte": "BraveWords",
-   "data": "2026-12-16T19:48:52+00:00"
-  },
-  {
-   "titulo": "“Fat Bottomed Girls”: Behind QUEEN’s Loving Tribute To The Tush – “It’s Actually Not So Much Of A Heterosexual Song As You Might Think”; Official Music Video Remastered In HD",
-   "link": "https://bravewords.com/news/fat-bottomed-girls-behind-queens-loving-tribute-to-the-tush-its-actually-not-so-much-of-a-heterosexual-song-as-you-might-think-official-music-video-remastered-in-hd/",
-   "fonte": "BraveWords",
-   "data": "2026-12-16T19:02:11+00:00"
   },
   {
    "titulo": "NICKO MCBRAIN Reflects On Stepping Away From IRON MAIDEN: 'I Miss My Five Brothers'",
@@ -18526,12 +18556,6 @@
    "link": "https://metalinjection.net/tour-dates/comeback-kid-2027-us-tour-big-ass-truck",
    "fonte": "Metal Injection",
    "data": "2026-12-16T18:49:46+00:00"
-  },
-  {
-   "titulo": "MEGADETH Introduce The Peace Sells… Plushie, Available Now",
-   "link": "https://bravewords.com/news/megadeth-introduce-the-peace-sells-plushie-available-now/",
-   "fonte": "BraveWords",
-   "data": "2026-12-16T18:36:34+00:00"
   },
   {
    "titulo": "YNGWIE MALMSTEEN Dismisses Critics of His Guitar Playing Who Focus Only On His Speed As 'Tone-Deaf'",
@@ -18720,12 +18744,6 @@
    "data": "2026-12-15T20:00:19+00:00"
   },
   {
-   "titulo": "Primus unveil 2027 tour plans for the United States, Europe and the UK",
-   "link": "https://www.loudersound.com/bands-artists/primus-unveil-2027-tour-plans-for-the-united-states-europe-and-the-uk",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-15T20:00:00+00:00"
-  },
-  {
    "titulo": "Korpiklaani Announces New Album ‘Kaarne,’ 2027 Tour With Trollfest",
    "link": "https://metalinjection.net/news/korpiklaani-announces-new-album-kaarne-2027-tour-with-trollfest",
    "fonte": "Metal Injection",
@@ -18750,28 +18768,10 @@
    "data": "2026-12-15T17:00:39+00:00"
   },
   {
-   "titulo": "Do heavy metal drummers really die the most? The British Medical Journal has published a paper disputing the Spinal Tap myth",
-   "link": "https://www.loudersound.com/news/british-medical-journal-explores-heavy-metal-drummers-death-spinal-tap-2026",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-15T17:00:00+00:00"
-  },
-  {
    "titulo": "August Burns Red Announces 2027 Tour With Malevolence, Currents, and Synestia",
    "link": "https://metalinjection.net/tour-dates/august-burns-red-2027-tour-malevolence-currents",
    "fonte": "Metal Injection",
    "data": "2026-12-15T16:35:28+00:00"
-  },
-  {
-   "titulo": "When a tiger stopped ELP avoiding a German TV show",
-   "link": "https://www.loudersound.com/bands-artists/emerson-lake-palmer-tiger-tv-show",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-15T16:00:00+00:00"
-  },
-  {
-   "titulo": "Every Queens Of The Stone Age album ranked from worst to best",
-   "link": "https://www.loudersound.com/music/albums/every-queens-of-the-stone-age-album-ranked-from-worst-to-best",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-15T16:00:00+00:00"
   },
   {
    "titulo": "Lamb of God's Randy Blythe Bought a Kid In Need a Barbie DreamHouse and Wrote a Great Essay About It",
