@@ -1,34 +1,17 @@
 {
- "atualizado": "2026-12-18T22:24:50+00:00",
+ "atualizado": "2026-12-19T05:39:28+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
   ],
   "agenda": {
-   "estado": "ok",
-   "linhas": 123,
-   "futuras": 122,
+   "estado": "indisponivel",
+   "linhas": 0,
+   "futuras": 0,
    "rejeitadas": [],
-   "quase": [
-    {
-     "agenda": "Martyrium",
-     "banda": "Marthyrium"
-    },
-    {
-     "agenda": "Massacre Metal Fest",
-     "banda": "Massacre"
-    },
-    {
-     "agenda": "Monsters Of Death",
-     "banda": "Death"
-    },
-    {
-     "agenda": "Sadistic Overkill",
-     "banda": "Overkill"
-    }
-   ],
-   "atualizada": "2026-12-17",
-   "minhas": 10
+   "quase": [],
+   "atualizada": null,
+   "erro": "www.caminhosmetalicos.com não respondeu (URLError)"
   },
   "bandas": "spotify",
   "feeds": [
@@ -64,7 +47,7 @@
    },
    {
     "nome": "Metal Storm",
-    "ok": false,
+    "ok": true,
     "artigos": 15
    },
    {
@@ -76,7 +59,8 @@
   "spotify_espera_ate": null
  },
  "avisos": [
-  "Feeds sem resposta nesta atualização: Metal Storm."
+  "MusicBrainz falhou em 5 bandas; ficaram os dados anteriores.",
+  "Agenda do Caminhos Metálicos indisponível (www.caminhosmetalicos.com não respondeu (URLError)). Ficaram os concertos guardados."
  ],
  "bandas": [
   {
@@ -10872,6 +10856,14 @@
      "spotify": "https://open.spotify.com/search/Metallica%20Leftovers%20From%20the%20Black%20Album%20Box%20Set"
     },
     {
+     "id": "78573bae-35f4-41ee-8ced-1a6bfdc0cc32",
+     "titulo": "2019-03-11: Indianapolis, Indiana",
+     "tipo": "Álbum",
+     "data": "2019",
+     "capa": "https://coverartarchive.org/release-group/78573bae-35f4-41ee-8ced-1a6bfdc0cc32/front-250",
+     "spotify": "https://open.spotify.com/search/Metallica%202019-03-11%3A%20Indianapolis%2C%20Indiana"
+    },
+    {
      "id": "54e5d366-05e8-42dd-9942-77d2060673c1",
      "titulo": "Live in Concert",
      "tipo": "Álbum",
@@ -10926,14 +10918,6 @@
      "data": "2008-09-06",
      "capa": "https://coverartarchive.org/release-group/5c8a25bf-4764-3cce-8f37-30af79d3b101/front-250",
      "spotify": "https://open.spotify.com/search/Metallica%20Death%20Magnetic"
-    },
-    {
-     "id": "69e28b4d-7509-392d-999d-46792277879d",
-     "titulo": "Some Kind of Monster",
-     "tipo": "EP",
-     "data": "2004-07-13",
-     "capa": "https://coverartarchive.org/release-group/69e28b4d-7509-392d-999d-46792277879d/front-250",
-     "spotify": "https://open.spotify.com/search/Metallica%20Some%20Kind%20of%20Monster"
     }
    ]
   },
@@ -16921,37 +16905,6 @@
  ],
  "festivais": [
   {
-   "id": "fest-2026-12-18-thrashin the hills",
-   "nome": "Thrashin the Hills",
-   "data_inicio": "2026-12-18",
-   "data_fim": "2026-12-18",
-   "local": "UDCA",
-   "cidade": "Á dos Loucos – VFX",
-   "link": "https://www.caminhosmetalicos.com/agenda/",
-   "bandas": [
-    {
-     "nome": "Speedemon",
-     "minha": false
-    },
-    {
-     "nome": "Ural",
-     "minha": false
-    },
-    {
-     "nome": "Capela Mortuária",
-     "minha": false
-    },
-    {
-     "nome": "Legacy Of Payne",
-     "minha": false
-    }
-   ],
-   "tem_minhas": false,
-   "fontes": [
-    "Manual"
-   ]
-  },
-  {
    "id": "fest-2026-12-19-laurus nobilis xmas gathering",
    "nome": "Laurus Nobilis Xmas Gathering",
    "data_inicio": "2026-12-19",
@@ -17970,6 +17923,24 @@
  ],
  "noticias": [
   {
+   "titulo": "How Neurosis returned from the darkest period of their career to make the year’s greatest comeback album",
+   "link": "https://www.loudersound.com/music/albums/there-were-moments-where-we-werent-sure-we-should-or-could-neurosis-didnt-know-if-theyd-ever-return-after-the-darkest-period-of-their-career-instead-they-made-the-greatest-comeback-album-of-2026",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-19T05:00:00+00:00"
+  },
+  {
+   "titulo": "Ministry’s Al Jourgensen reveals that he accidentally spiked Tool’s whiskey with LSD",
+   "link": "https://www.loudersound.com/bands-artists/ministry-al-jourgensen-bonded-with-tool-lsd-whiskey",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-19T01:00:00+00:00"
+  },
+  {
+   "titulo": "Ex-MEGADETH Guitarist JEFF YOUNG Says He Would Never Play With The Band Again: 'There's No Benefit In It'",
+   "link": "https://blabbermouth.net/news/ex-megadeth-guitarist-jeff-young-says-he-would-never-play-with-the-band-again-theres-no-benefit-in-it",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-18T22:29:25+00:00"
+  },
+  {
    "titulo": "A “Physical Boundary Was Crossed” – AXL ROSE’s Rep On Sydney Fan Altercation",
    "link": "https://bravewords.com/hard-rock/a-physical-boundary-was-crossed-axl-roses-rep-on-sydney-fan-altercation/",
    "fonte": "BraveWords",
@@ -17980,6 +17951,12 @@
    "link": "https://www.loudersound.com/bands-artists/ozzy-osbourne-and-black-sabbath-crack-uk-top-10-with-live-album-documenting-their-final-show",
    "fonte": "Metal Hammer",
    "data": "2026-12-18T22:00:00+00:00"
+  },
+  {
+   "titulo": "Metal Injection's 2026 Holiday Rager Got Wild as Hell (Photos)",
+   "link": "https://metalinjection.net/photos/metal-injection-holiday-rager-2026",
+   "fonte": "Metal Injection",
+   "data": "2026-12-18T21:59:57+00:00"
   },
   {
    "titulo": "JOHN BUSH Confirms CATEGORY 7 Is Working On Second Album, Discusses Release Plans For His ELECTRIC SPAGHETTI Project",
@@ -18642,12 +18619,6 @@
    "data": "2026-12-17T15:55:33+00:00"
   },
   {
-   "titulo": "Former BLACK SABBATH Singer TONY MARTIN Releases Christmas Single 'Who Put The Devil In Santa'",
-   "link": "https://blabbermouth.net/news/former-black-sabbath-singer-tony-martin-releases-christmas-single-who-put-the-devil-in-santa",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-17T15:42:34+00:00"
-  },
-  {
    "titulo": "Disfear Adds Todd Burdette (His Hero Is Gone, Tragedy) and Peter Stjärnvind (ex-Entombed) to Lineup",
    "link": "https://metalinjection.net/news/disfear-todd-burdette-peter-stjarnvind-new-lineup",
    "fonte": "Metal Injection",
@@ -18708,12 +18679,6 @@
    "data": "2026-12-16T22:43:34+00:00"
   },
   {
-   "titulo": "Paradise Lost singer shoots down heavy metal veterans’ retirement rumours: “I saw the post and thought, ‘What is this?!’”",
-   "link": "https://www.loudersound.com/news/paradise-lost-nick-holmes-shoots-down-retirement-rumours-2026",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-16T21:00:00+00:00"
-  },
-  {
    "titulo": "Full Album Stream: Various Artists –The King’s Curse: Death Metal Tribute to King Diamond",
    "link": "https://www.decibelmagazine.com/2026/12/16/full-album-stream-various-artists-the-kings-curse-death-metal-tribute-to-king-diamond/",
    "fonte": "Decibel",
@@ -18736,12 +18701,6 @@
    "link": "https://metalinjection.net/tour-dates/festivals/rock-for-people-adds-iggy-pop-lorna-shore-converge-and-more-to-2027-lineup",
    "fonte": "Metal Injection",
    "data": "2026-12-16T18:16:20+00:00"
-  },
-  {
-   "titulo": "Deftones awarded keys to their hometown",
-   "link": "https://www.loudersound.com/bands-artists/deftones-awarded-keys-to-sacramento",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-16T18:00:00+00:00"
   },
   {
    "titulo": "Q&A: Udo Dirkschneider on His 20th Album, His Autobiography, and Turning 75",
@@ -18802,12 +18761,6 @@
    "link": "https://metalinjection.net/news/korpiklaani-announces-new-album-kaarne-2027-tour-with-trollfest",
    "fonte": "Metal Injection",
    "data": "2026-12-15T18:53:32+00:00"
-  },
-  {
-   "titulo": "Alicia Taylor Auctions Off Signed Memorabilia From Slipknot, Papa Roach, Motionless In White + More to Help Children In Need",
-   "link": "https://metalinjection.net/news/alicia-taylor-auctions-off-signed-memorabilia-from-slipknot-papa-roach-motionless-in-white-more-to-help-children-in-need",
-   "fonte": "Metal Injection",
-   "data": "2026-12-15T17:25:32+00:00"
   },
   {
    "titulo": "Video Premiere: Seven Kingdoms – “Five Tones”",
