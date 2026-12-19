@@ -1,17 +1,34 @@
 {
- "atualizado": "2026-12-19T05:39:28+00:00",
+ "atualizado": "2026-12-19T12:41:57+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
   ],
   "agenda": {
-   "estado": "indisponivel",
-   "linhas": 0,
-   "futuras": 0,
+   "estado": "ok",
+   "linhas": 123,
+   "futuras": 119,
    "rejeitadas": [],
-   "quase": [],
-   "atualizada": null,
-   "erro": "www.caminhosmetalicos.com não respondeu (URLError)"
+   "quase": [
+    {
+     "agenda": "Martyrium",
+     "banda": "Marthyrium"
+    },
+    {
+     "agenda": "Massacre Metal Fest",
+     "banda": "Massacre"
+    },
+    {
+     "agenda": "Monsters Of Death",
+     "banda": "Death"
+    },
+    {
+     "agenda": "Sadistic Overkill",
+     "banda": "Overkill"
+    }
+   ],
+   "atualizada": "2026-12-17",
+   "minhas": 10
   },
   "bandas": "spotify",
   "feeds": [
@@ -58,10 +75,7 @@
   ],
   "spotify_espera_ate": null
  },
- "avisos": [
-  "MusicBrainz falhou em 5 bandas; ficaram os dados anteriores.",
-  "Agenda do Caminhos Metálicos indisponível (www.caminhosmetalicos.com não respondeu (URLError)). Ficaram os concertos guardados."
- ],
+ "avisos": [],
  "bandas": [
   {
    "id": "redemptus",
@@ -17923,13 +17937,67 @@
  ],
  "noticias": [
   {
+   "titulo": "ALICE COOPER, SAMMY HAGAR, DUFF MCKAGAN And MICK FLEETWOOD To Perform At January 2027 'Friends Of Maui' Benefit Concert",
+   "link": "https://blabbermouth.net/news/alice-cooper-sammy-hagar-duff-mckagan-and-mick-fleetwood-to-perform-at-january-2027-friends-of-maui-benefit-concert",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-19T12:11:10+00:00"
+  },
+  {
+   "titulo": "FAITH NO MORE Reunite For First Show In Over A Decade In Oakland; Fan-Recorded Audio Of Entire Gig Streaming",
+   "link": "https://bravewords.com/news/faith-no-more-reunite-for-first-show-in-over-a-decade-in-oakland-fan-recorded-audio-of-entire-gig-streaming/",
+   "fonte": "BraveWords",
+   "data": "2026-12-19T12:09:46+00:00"
+  },
+  {
+   "titulo": "Dieth - Present 'Revenant' Song",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64949",
+   "fonte": "Metal Storm",
+   "data": "2026-12-19T11:32:10+00:00"
+  },
+  {
+   "titulo": "KERRY KING Shares From Hell I Rise Full Album Hellfire Yule Log (Video)",
+   "link": "https://bravewords.com/news/kerry-king-shares-from-hell-i-rise-full-album-hellfire-yule-log-video/",
+   "fonte": "BraveWords",
+   "data": "2026-12-19T11:10:21+00:00"
+  },
+  {
+   "titulo": "AudioMover Takes A Look Back At The OZZY OSBOURNE / BLACK SABBATH 1983 Rivalry – Speak Of The Devil Versus Live Evil (Video)",
+   "link": "https://bravewords.com/news/audiomover-takes-a-look-back-at-the-ozzy-osbourne-black-sabbath-1983-rivalry-speak-of-the-devil-versus-live-evil-video/",
+   "fonte": "BraveWords",
+   "data": "2026-12-19T10:49:17+00:00"
+  },
+  {
+   "titulo": "RAMMSTEIN Drummer CHRISTOPH SCHNEIDER Hears SHINEDOWN For The First Time Without Drum Tracks; Teaches Himself To Play “Sound Of Madness” (Video)",
+   "link": "https://bravewords.com/news/rammstein-drummer-christoph-schneider-hears-shinedown-for-the-first-time-without-drum-tracks-teaches-himself-to-play-sound-of-madness-video/",
+   "fonte": "BraveWords",
+   "data": "2026-12-19T10:17:14+00:00"
+  },
+  {
+   "titulo": "Evanescence’s Amy Lee refuses to be defined by Bring Me To Life",
+   "link": "https://www.loudersound.com/bands-artists/evanscence-amy-lee-refuses-to-trade-in-nostalgia",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-19T10:00:00+00:00"
+  },
+  {
+   "titulo": "HALESTORM Share Official Live Video For “Shiver”",
+   "link": "https://bravewords.com/news/halestorm-share-official-live-video-for-shiver/",
+   "fonte": "BraveWords",
+   "data": "2026-12-19T09:57:45+00:00"
+  },
+  {
+   "titulo": "ANNIHILATOR Guitarist / Founder JEFF WATERS Invites Fans To Live Online Hangouts Over Christmas",
+   "link": "https://bravewords.com/news/annihilator-guitarist-founder-jeff-waters-invites-fans-to-live-online-hangouts-over-christmas/",
+   "fonte": "BraveWords",
+   "data": "2026-12-19T09:20:46+00:00"
+  },
+  {
    "titulo": "How Neurosis returned from the darkest period of their career to make the year’s greatest comeback album",
    "link": "https://www.loudersound.com/music/albums/there-were-moments-where-we-werent-sure-we-should-or-could-neurosis-didnt-know-if-theyd-ever-return-after-the-darkest-period-of-their-career-instead-they-made-the-greatest-comeback-album-of-2026",
    "fonte": "Metal Hammer",
    "data": "2026-12-19T05:00:00+00:00"
   },
   {
-   "titulo": "Ministry’s Al Jourgensen reveals that he accidentally spiked Tool’s whiskey with LSD",
+   "titulo": "Ministry’s Al Jourgensen once accidentally spiked Tool’s whiskey with LSD",
    "link": "https://www.loudersound.com/bands-artists/ministry-al-jourgensen-bonded-with-tool-lsd-whiskey",
    "fonte": "Metal Hammer",
    "data": "2026-12-19T01:00:00+00:00"
@@ -18313,12 +18381,6 @@
    "data": "2026-12-18T10:00:00+00:00"
   },
   {
-   "titulo": "ORIANTHI Releases New Single “You’re My Church”",
-   "link": "https://bravewords.com/news/orianthi-releases-new-single-youre-my-church/",
-   "fonte": "BraveWords",
-   "data": "2026-12-18T09:57:06+00:00"
-  },
-  {
    "titulo": "Ershetu - New Material In The Making",
    "link": "https://metalstorm.net/events/news_comments.php?news_id=64948",
    "fonte": "Metal Storm",
@@ -18329,12 +18391,6 @@
    "link": "https://metalstorm.net/events/news_comments.php?news_id=64947",
    "fonte": "Metal Storm",
    "data": "2026-12-18T09:43:54+00:00"
-  },
-  {
-   "titulo": "THE HAUNTED Guitarist OLA ENGLUND Uses AI To Create Guitar And Bass Amp Plugins In Two Hours – “We’re Living In Some Very Interesting Times” (Video)",
-   "link": "https://bravewords.com/news/the-haunted-guitarist-ola-englund-uses-ai-to-create-guitar-and-bass-amp-plugins-in-two-hours-were-living-in-some-very-interesting-times-video/",
-   "fonte": "BraveWords",
-   "data": "2026-12-18T09:19:20+00:00"
   },
   {
    "titulo": "Tax The Heat call it quits after frustrating year",
@@ -18385,40 +18441,16 @@
    "data": "2026-12-18T07:11:05+00:00"
   },
   {
-   "titulo": "JACKYL Guitarist JEFF WORLEY – “It Ain’t The Two Hours Onstage, It’s The Other 22 That Kill People”",
-   "link": "https://bravewords.com/news/jackyl-guitarist-jeff-worley-it-aint-the-two-hours-onstage-its-the-other-22-that-kill-people/",
-   "fonte": "BraveWords",
-   "data": "2026-12-18T04:16:00+00:00"
-  },
-  {
    "titulo": "What Jeff Beck really thought of Jimi Hendrix, John McLaughlin, the Rolling Stones and Stevie Wonder",
    "link": "https://www.loudersound.com/bands-artists/what-jeff-beck-really-thought",
    "fonte": "Metal Hammer",
    "data": "2026-12-18T03:41:23+00:00"
   },
   {
-   "titulo": "Video Game Inspired Power Metal Band POWERGLOVE Unveil Video For “Temple Of Time” Featuring The Nostalgia Symphony",
-   "link": "https://bravewords.com/news/video-game-inspired-power-metal-band-powerglove-unveil-video-for-temple-of-time-featuring-the-nostalgia-symphony/",
-   "fonte": "BraveWords",
-   "data": "2026-12-18T03:38:09+00:00"
-  },
-  {
-   "titulo": "TESLA’s DAVE RUDE Shares New Video, “I Love Playing Slow Guitar Solos”",
-   "link": "https://bravewords.com/news/teslas-dave-rude-shares-new-video-i-love-playing-slow-guitar-solos/",
-   "fonte": "BraveWords",
-   "data": "2026-12-18T03:03:42+00:00"
-  },
-  {
    "titulo": "Led Zeppelin and Stairway To Heaven: A comprehensive breakdown for guitar nerds",
    "link": "https://www.loudersound.com/features/led-zeppelin-jimmy-page-stairway-to-heaven-breakdown",
    "fonte": "Metal Hammer",
    "data": "2026-12-18T02:53:51+00:00"
-  },
-  {
-   "titulo": "Watch: SOPHIE LLOYD Performs Guitar Shred Version Of “All I Want For Christmas Is You”; Video",
-   "link": "https://bravewords.com/news/watch-sophie-lloyd-performs-guitar-shred-version-of-all-i-want-for-christmas-is-you-video/",
-   "fonte": "BraveWords",
-   "data": "2026-12-18T02:42:35+00:00"
   },
   {
    "titulo": "Dan Reed and Tommy Thayer have a new band, and they're not afraid of some social commentary",
@@ -18589,12 +18621,6 @@
    "data": "2026-12-17T16:14:23+00:00"
   },
   {
-   "titulo": "HENRY ROLLINS Slams TRUMP's Approach To NATO, Ukraine And PUTIN, Calls J.D. VANCE 'Bizarre'",
-   "link": "https://blabbermouth.net/news/henry-rollins-slams-trumps-approach-to-nato-ukraine-and-putin-calls-j-d-vance-bizarre",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-17T16:10:04+00:00"
-  },
-  {
    "titulo": "Knife - Premiere 'Teeth Of The Devil' Track",
    "link": "https://metalstorm.net/events/news_comments.php?news_id=64935",
    "fonte": "Metal Storm",
@@ -18605,12 +18631,6 @@
    "link": "https://www.loudersound.com/culture/films-tv-shows/elp-mis-adventures-cliff-booth-soundtrack",
    "fonte": "Metal Hammer",
    "data": "2026-12-17T16:00:00+00:00"
-  },
-  {
-   "titulo": "Korpiklaani - Announce US Tour Dates",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64934",
-   "fonte": "Metal Storm",
-   "data": "2026-12-17T15:56:30+00:00"
   },
   {
    "titulo": "Haywire Debuts New Video For \"Trouble In Paradise\"",
@@ -18671,12 +18691,6 @@
    "link": "https://www.loudersound.com/bands-artists/former-iron-maiden-frontman-blaze-bayley-admits-to-past-suicidal-ideations",
    "fonte": "Metal Hammer",
    "data": "2026-12-16T23:00:00+00:00"
-  },
-  {
-   "titulo": "City Council in Birmingham, Alabama, endorse plan to rename airport in Birmingham, UK, after Ozzy Osbourne",
-   "link": "https://www.loudersound.com/bands-artists/city-council-in-birmingham-alabama-endorses-plan-to-rename-airport-in-birmingham-uk-after-ozzy-osbourne",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-16T22:43:34+00:00"
   },
   {
    "titulo": "Full Album Stream: Various Artists –The King’s Curse: Death Metal Tribute to King Diamond",
