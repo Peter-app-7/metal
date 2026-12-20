@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T21:41:44+00:00",
+ "atualizado": "2026-12-20T05:31:10+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
@@ -7,7 +7,7 @@
   "agenda": {
    "estado": "ok",
    "linhas": 123,
-   "futuras": 119,
+   "futuras": 110,
    "rejeitadas": [],
    "quase": [
     {
@@ -28,7 +28,7 @@
     }
    ],
    "atualizada": "2026-12-17",
-   "minhas": 10
+   "minhas": 9
   },
   "bandas": "spotify",
   "feeds": [
@@ -16610,30 +16610,6 @@
  ],
  "concertos": [
   {
-   "id": "cm-2026-12-19-lisboa-corpus christii",
-   "data": "2026-12-19",
-   "bandas": [
-    {
-     "nome": "Corpus Christii",
-     "minha": false
-    },
-    {
-     "nome": "Irae",
-     "minha": true
-    }
-   ],
-   "categorias": [
-    "Black"
-   ],
-   "sala": "República da Música",
-   "cidade": "Lisboa",
-   "evento": "",
-   "fontes": [
-    "Caminhos Metálicos"
-   ],
-   "link": "https://www.caminhosmetalicos.com/agenda/"
-  },
-  {
    "id": "cm-2027-01-16-sobral ourem-equaleft",
    "data": "2027-01-16",
    "bandas": [
@@ -16918,47 +16894,6 @@
   }
  ],
  "festivais": [
-  {
-   "id": "fest-2026-12-19-laurus nobilis xmas gathering",
-   "nome": "Laurus Nobilis Xmas Gathering",
-   "data_inicio": "2026-12-19",
-   "data_fim": "2026-12-19",
-   "local": "Casa Artista Amador",
-   "cidade": "Famalicão",
-   "link": "https://www.caminhosmetalicos.com/agenda/",
-   "bandas": [],
-   "tem_minhas": false,
-   "fontes": [
-    "Caminhos Metálicos"
-   ]
-  },
-  {
-   "id": "fest-2026-12-19-terapia natalicia",
-   "nome": "Terapia Natalicia",
-   "data_inicio": "2026-12-19",
-   "data_fim": "2026-12-19",
-   "local": "Woodstock 69",
-   "cidade": "Porto",
-   "link": "https://www.caminhosmetalicos.com/agenda/",
-   "bandas": [
-    {
-     "nome": "Serrabulho",
-     "minha": false
-    },
-    {
-     "nome": "Jarda",
-     "minha": false
-    },
-    {
-     "nome": "Yaatana",
-     "minha": false
-    }
-   ],
-   "tem_minhas": false,
-   "fontes": [
-    "Manual"
-   ]
-  },
   {
    "id": "fest-2026-12-26-assembleia do metal",
    "nome": "Assembleia do Metal",
@@ -17622,20 +17557,6 @@
    ]
   },
   {
-   "id": "fest-2026-12-19-laurus nobilis xmas gathering",
-   "nome": "Laurus Nobilis Xmas Gathering",
-   "data_inicio": "2026-12-19",
-   "data_fim": "2026-12-19",
-   "local": "Casa Artista Amador",
-   "cidade": "Famalicão",
-   "link": "https://www.caminhosmetalicos.com/agenda/",
-   "bandas": [],
-   "tem_minhas": false,
-   "fontes": [
-    "Caminhos Metálicos"
-   ]
-  },
-  {
    "id": "fest-2027-01-09-mangualde hardmetal fest",
    "nome": "Mangualde Hardmetal Fest",
    "data_inicio": "2027-01-09",
@@ -17937,6 +17858,36 @@
  ],
  "noticias": [
   {
+   "titulo": "Mastodon’s Brann Dailor reveals his highlight of 2026, and it involves Keanu Reeves",
+   "link": "https://www.loudersound.com/bands-artists/mastodons-brann-dailor-reveals-his-highlight-of-2026-and-it-involves-keanu-reeves-i-probably-thoroughly-creeped-him-out",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-20T05:00:00+00:00"
+  },
+  {
+   "titulo": "Rush star Geddy Lee is addicted to fellow Canadians Angine de Poitrine",
+   "link": "https://www.loudersound.com/bands-artists/i-think-theyre-great-i-love-them-rush-star-geddy-lee-is-addicted-to-fellow-canadians-angine-de-poitrine",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-20T04:00:00+00:00"
+  },
+  {
+   "titulo": "Every Faith No More album ranked from worst to best",
+   "link": "https://www.loudersound.com/music/albums/faith-no-more-albums-worst-to-best",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-20T01:00:00+00:00"
+  },
+  {
+   "titulo": "LISTEN: 15th Annual METALSHOP Christmas Special",
+   "link": "https://bravewords.com/hard-rock/listen-15th-annual-metalshop-christmas-special/",
+   "fonte": "BraveWords",
+   "data": "2026-12-19T23:35:16+00:00"
+  },
+  {
+   "titulo": "NICKELBACK's MIKE KROEGER Explains Why Band Keeps Politics Out Of Music And Live Shows: 'It's Not Our Place'",
+   "link": "https://blabbermouth.net/news/nickelbacks-mike-kroeger-explains-why-band-keeps-politics-out-of-music-and-live-shows-its-not-our-place",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-19T21:44:37+00:00"
+  },
+  {
    "titulo": "SKILLET Frontman JOHN COOPER Opens Up About Keeping His Faith After Church Hurt: 'It Was Very Hard'",
    "link": "https://blabbermouth.net/news/skillet-frontman-john-cooper-opens-up-about-keeping-his-faith-after-church-hurt-it-was-very-hard",
    "fonte": "Blabbermouth",
@@ -17947,6 +17898,18 @@
    "link": "https://www.loudersound.com/bands-artists/kings-of-chaos-rocks-billion-dollar-covers-band",
    "fonte": "Metal Hammer",
    "data": "2026-12-19T21:00:00+00:00"
+  },
+  {
+   "titulo": "The Halo Effect - Deliver New Track And Lyric Video",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64956",
+   "fonte": "Metal Storm",
+   "data": "2026-12-19T20:59:44+00:00"
+  },
+  {
+   "titulo": "Gorgasm - Complete First Studio Album In 12 Years",
+   "link": "https://metalstorm.net/events/news_comments.php?news_id=64955",
+   "fonte": "Metal Storm",
+   "data": "2026-12-19T20:56:44+00:00"
   },
   {
    "titulo": "EVANESCENCE's AMY LEE Predicts 'Pendulum Swing' Back To Human Creativity Amid A.I. Overload",
@@ -18459,12 +18422,6 @@
    "data": "2026-12-18T15:21:32+00:00"
   },
   {
-   "titulo": "BravePicks 2026 – BULLET’s Kickstarter #14",
-   "link": "https://bravewords.com/heavy-metal/bravepicks-2026-bullets-kickstarter-14/",
-   "fonte": "BraveWords",
-   "data": "2026-12-18T15:00:54+00:00"
-  },
-  {
    "titulo": "WEDNESDAY 13 Doesn't Rule Out New MURDERDOLLS Music: 'I Don't Say No To Any Of That Stuff'",
    "link": "https://blabbermouth.net/news/wednesday-13-doesnt-rule-out-new-murderdolls-music-i-dont-say-no-to-any-of-that-stuff",
    "fonte": "Blabbermouth",
@@ -18493,12 +18450,6 @@
    "link": "https://blabbermouth.net/news/bang-tango-frontman-joe-leste-reflects-on-2023-stroke-ongoing-recovery-and-potential-return-to-the-stage",
    "fonte": "Blabbermouth",
    "data": "2026-12-18T13:54:54+00:00"
-  },
-  {
-   "titulo": "Watch: TOWARDS THE SINISTER, Featuring Four Original MY DYING BRIDE Members, Plays First-Ever Concert In Manchester",
-   "link": "https://blabbermouth.net/news/watch-towards-the-sinister-featuring-four-original-my-dying-bride-members-plays-first-ever-concert-in-manchester",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-18T13:20:26+00:00"
   },
   {
    "titulo": "Michael Stipe teases new song I’m The Charge",
@@ -18577,18 +18528,6 @@
    "link": "https://metalstorm.net/events/news_comments.php?news_id=64942",
    "fonte": "Metal Storm",
    "data": "2026-12-18T07:26:08+00:00"
-  },
-  {
-   "titulo": "Robse - Launch New Song",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64941",
-   "fonte": "Metal Storm",
-   "data": "2026-12-18T07:17:10+00:00"
-  },
-  {
-   "titulo": "Snakemother - Sophomore Record Coming Out Early February",
-   "link": "https://metalstorm.net/events/news_comments.php?news_id=64940",
-   "fonte": "Metal Storm",
-   "data": "2026-12-18T07:11:05+00:00"
   },
   {
    "titulo": "What Jeff Beck really thought of Jimi Hendrix, John McLaughlin, the Rolling Stones and Stevie Wonder",
@@ -18697,24 +18636,6 @@
    "link": "https://metalinjection.net/news/disfear-todd-burdette-peter-stjarnvind-new-lineup",
    "fonte": "Metal Injection",
    "data": "2026-12-17T14:59:12+00:00"
-  },
-  {
-   "titulo": "The Wildhearts announce new album Northern Spirit, share single Motherf**ker In The Sky, reveal live plans for 2027",
-   "link": "https://www.loudersound.com/bands-artists/the-wildhearts-announce-new-album-northern-spirit-new-single-motherf-ker-in-the-sky-live-plans",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-17T14:00:00+00:00"
-  },
-  {
-   "titulo": "Harvey Goldsmith, legendary Live Aid and Led Zeppelin promoter, dead at 80",
-   "link": "https://www.loudersound.com/news/harvey-goldsmith-live-aid-led-zeppelin-dead-80-2026",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-17T13:58:29+00:00"
-  },
-  {
-   "titulo": "Karnivool and VOLA to headline next year's Be Prog! My Friend festival!",
-   "link": "https://www.loudersound.com/bands-artists/music-festivals/karnivool-and-vola-to-headline-next-years-be-prog-my-friend-festival",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-17T12:55:10+00:00"
   },
   {
    "titulo": "Full Album Stream: Various Artists –The King’s Curse: Death Metal Tribute to King Diamond",
