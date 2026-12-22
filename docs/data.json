@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T01:19:47+00:00",
+ "atualizado": "2026-12-22T14:38:35+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
@@ -64,7 +64,7 @@
    },
    {
     "nome": "Metal Storm",
-    "ok": true,
+    "ok": false,
     "artigos": 15
    },
    {
@@ -76,7 +76,8 @@
   "spotify_espera_ate": null
  },
  "avisos": [
-  "MusicBrainz falhou em 23 bandas; ficaram os dados anteriores."
+  "MusicBrainz falhou em 25 bandas; ficaram os dados anteriores.",
+  "Feeds sem resposta nesta atualização: Metal Storm."
  ],
  "bandas": [
   {
@@ -17860,6 +17861,132 @@
  ],
  "noticias": [
   {
+   "titulo": "Lagwagon bring Californian Skate Punk back to Portugal",
+   "link": "https://www.theblackplanet.org/lagwagon-bring-californian-skate-punk-back-to-portugal/",
+   "fonte": "The Black Planet",
+   "data": "2026-12-22T13:54:02+00:00"
+  },
+  {
+   "titulo": "JOE LYNN TURNER Reflects On Personal Toll Of 1980s Touring: 'I Missed A Lot Of My Daughter's Childhood'",
+   "link": "https://blabbermouth.net/news/joe-lynn-turner-reflects-on-personal-toll-of-1980s-touring-i-missed-a-lot-of-my-daughters-childhood",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-22T13:36:31+00:00"
+  },
+  {
+   "titulo": "Watch: PRETTY MAIDS Performs New Song 'Planet Cool' Live In Aarhus, Denmark",
+   "link": "https://blabbermouth.net/news/watch-pretty-maids-performs-new-song-planet-cool-live-in-aarhus-denmark",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-22T13:04:14+00:00"
+  },
+  {
+   "titulo": "Bring Me The Horizon, Nita Strauss, Lzzy Hale and Rob Trujillo amongst first ever Metal Hammer Fan Award winners",
+   "link": "https://www.loudersound.com/music-industry/award-shows/metal-hammer-fan-awards-2026-winners",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-22T13:00:00+00:00"
+  },
+  {
+   "titulo": "HELLOWEEN's KAI HANSEN Finally Embraces Title Of 'Godfather Of Power Metal'",
+   "link": "https://blabbermouth.net/features/helloweens-kai-hansen-finally-embraces-title-of-godfather-of-power-metal",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-22T12:25:16+00:00"
+  },
+  {
+   "titulo": "Here are the 20 best metal songs of 2026, as picked by you",
+   "link": "https://www.loudersound.com/music/tracks-singles/the-20-best-metal-songs-of-2026",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-22T12:22:01+00:00"
+  },
+  {
+   "titulo": "HEART's ANN WILSON Makes Authorized Documentary 'In My Voice' Available For Free On YouTube",
+   "link": "https://blabbermouth.net/news/hearts-ann-wilson-makes-authorized-documentary-in-my-voice-available-for-free-on-youtube",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-22T12:10:00+00:00"
+  },
+  {
+   "titulo": "Queen's Roger Taylor shares early memories of Freddie Mercury: \"He sounded a little bit like a strangled sheep\"",
+   "link": "https://www.loudersound.com/bands-artists/queen-roger-taylor-shares-early-memories-of-freddie-mercury-he-sounded-like-a-strangled-sheep",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-22T11:00:00+00:00"
+  },
+  {
+   "titulo": "ZOË MARIE FEDEROFF Celebrates Joining LEAVES’ EYES – “I Was 13 Years Old When I Bought My First Leaves’ Eyes Record…”",
+   "link": "https://bravewords.com/news/zoe-marie-federoff-celebrates-joining-leaves-eyes-i-was-13-years-old-when-i-bought-my-first-leaves-eyes-record/",
+   "fonte": "BraveWords",
+   "data": "2026-12-22T10:47:39+00:00"
+  },
+  {
+   "titulo": "HEART’s ANN WILSON Shares “In My Voice” Documentary",
+   "link": "https://bravewords.com/news/hearts-ann-wilson-shares-in-my-voice-documentary/",
+   "fonte": "BraveWords",
+   "data": "2026-12-22T10:15:36+00:00"
+  },
+  {
+   "titulo": "Every Steven Wilson solo album ranked from worst to best",
+   "link": "https://www.loudersound.com/music/albums/steven-wilson-albums-ranked",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-22T10:05:00+00:00"
+  },
+  {
+   "titulo": "WITHIN TEMPTATION’s SHARON DEN ADEL On Recording Vocals For The Band’s New Album – “It’s Nice To Be Challenged” (Video)",
+   "link": "https://bravewords.com/news/within-temptations-sharon-den-adel-on-recording-vocals-for-the-bands-new-album-its-nice-to-be-challenged-video/",
+   "fonte": "BraveWords",
+   "data": "2026-12-22T09:48:23+00:00"
+  },
+  {
+   "titulo": "THE HAUNTED Guitarist OLA ENGLUND Shares November 2026 Höganäs Show Vlog",
+   "link": "https://bravewords.com/news/the-haunted-guitarist-ola-englund-shares-november-2026-hoganas-show-vlog/",
+   "fonte": "BraveWords",
+   "data": "2026-12-22T09:20:04+00:00"
+  },
+  {
+   "titulo": "Top 5 Indonesian Football Betting Agents Compared",
+   "link": "https://bravewords.com/partners/top-5-indonesian-football-betting-agents-compared/",
+   "fonte": "BraveWords",
+   "data": "2026-12-22T06:00:27+00:00"
+  },
+  {
+   "titulo": "Dream Theater plan to release new album in September",
+   "link": "https://www.loudersound.com/music/albums/dream-theater-plan-to-release-new-album-in-september-were-thrilled-with-where-its-going",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-22T05:00:00+00:00"
+  },
+  {
+   "titulo": "Former FEAR FACTORY Singer BURTON C. BELL Announces Obsolete By Word Of Mouth Spoken Word Tour Of UK And Ireland",
+   "link": "https://bravewords.com/news/former-fear-factory-singer-burton-c-bell-announces-obsolete-by-word-of-mouth-spoken-word-tour-of-uk-and-ireland/",
+   "fonte": "BraveWords",
+   "data": "2026-12-22T04:29:51+00:00"
+  },
+  {
+   "titulo": "The surprising musical taste of Nickelback's Mike Kroeger",
+   "link": "https://www.loudersound.com/bands-artists/surprising-musical-taste-nickelback-mike-kroeger",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-22T04:05:00+00:00"
+  },
+  {
+   "titulo": "BLACK VEIL BRIDES – Re/Venger EP Due In January 2027",
+   "link": "https://bravewords.com/news/black-veil-brides-re-venger-ep-due-in-january-2027/",
+   "fonte": "BraveWords",
+   "data": "2026-12-22T03:55:55+00:00"
+  },
+  {
+   "titulo": "MEMORIAM Drummer DIRK VERBEUREN Presents “Nothing More To Say” Playthrough Video",
+   "link": "https://bravewords.com/news/memoriam-drummer-dirk-verbeuren-presents-nothing-more-to-say-playthrough-video/",
+   "fonte": "BraveWords",
+   "data": "2026-12-22T02:35:51+00:00"
+  },
+  {
+   "titulo": "Ann Wilson's In My Voice documentary is now free to watch on YouTube",
+   "link": "https://www.loudersound.com/bands-artists/ann-wilson-in-my-voice-documentary-youtube",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-22T02:20:09+00:00"
+  },
+  {
+   "titulo": "OAKS Unveil New Single / Video “The Crunch” Ahead Of February 2027 Album Release",
+   "link": "https://bravewords.com/news/oaks-unveil-new-single-video-the-crunch-ahead-of-february-2027-album-release/",
+   "fonte": "BraveWords",
+   "data": "2026-12-22T01:49:31+00:00"
+  },
+  {
    "titulo": "Pro-shot footage of Velvet Revolver rehearsing after Scott Weiland's sacking has emerged online",
    "link": "https://www.loudersound.com/bands-artists/footage-velvet-revolver-rehearsal",
    "fonte": "Metal Hammer",
@@ -18220,46 +18347,10 @@
    "data": "2026-12-21T09:53:36+00:00"
   },
   {
-   "titulo": "LEAVES’ EYES And Vocalist ELINA SIIRALA Part Ways; CATALYST CRIME Singer ZOË MARIE FEDEROFF Revealed As Replacement",
-   "link": "https://bravewords.com/news/leaves-eyes-and-vocalist-elina-siirala-part-ways-catalyst-crime-singer-zoe-marie-federoff-revealed-as-replacement/",
-   "fonte": "BraveWords",
-   "data": "2026-12-21T09:23:07+00:00"
-  },
-  {
-   "titulo": "How Nine Inch Nails’ Quake Soundtrack Changed the Role of Industrial Rock in Video Games",
-   "link": "https://bravewords.com/partners/how-nine-inch-nails-quake-soundtrack-changed-the-role-of-industrial-rock-in-video-games/",
-   "fonte": "BraveWords",
-   "data": "2026-12-21T06:02:19+00:00"
-  },
-  {
    "titulo": "Classic Rock Tracks Of The Week: December 21, 2026",
    "link": "https://www.loudersound.com/music/tracks-singles/classic-rock-tracks-of-the-week-december-21-2026",
    "fonte": "Metal Hammer",
    "data": "2026-12-21T04:55:00+00:00"
-  },
-  {
-   "titulo": "VANDEN PLAS Vocalist ANDY KUNTZ – “I’m At The Hospital… But Please, Do Not Worry”",
-   "link": "https://bravewords.com/news/vanden-plas-vocalist-andy-kuntz-im-at-the-hospital-but-please-do-not-worry/",
-   "fonte": "BraveWords",
-   "data": "2026-12-21T04:53:43+00:00"
-  },
-  {
-   "titulo": "MACHINE HEAD Frontman ROBB FLYNN Presents Xmas Xtravaganza 2026 During Electric Happy Hour",
-   "link": "https://bravewords.com/news/machine-head-frontman-robb-flynn-presents-xmas-xtravaganza-2026-during-electric-happy-hour/",
-   "fonte": "BraveWords",
-   "data": "2026-12-21T04:22:15+00:00"
-  },
-  {
-   "titulo": "DIRTY HONEY Streams New Song “Good For You” From Upcoming Album, Catch My Butterfly",
-   "link": "https://bravewords.com/news/dirty-honey-streams-new-song-good-for-you-2/",
-   "fonte": "BraveWords",
-   "data": "2026-12-21T03:29:54+00:00"
-  },
-  {
-   "titulo": "THE PRETTY RECKLESS Perform “Where Are You Christmas?” Live On The Graham Norton Show; Pro-Shot Video",
-   "link": "https://bravewords.com/news/the-pretty-reckless-perform-where-are-you-christmas-live-on-the-graham-norton-show-pro-shot-video/",
-   "fonte": "BraveWords",
-   "data": "2026-12-21T03:10:54+00:00"
   },
   {
    "titulo": "UFO capture hard rock lightning in a bottle on Strangers In The Night",
@@ -18268,22 +18359,10 @@
    "data": "2026-12-21T03:06:40+00:00"
   },
   {
-   "titulo": "QUIET RIOT Vocalist JOHN TORRA Guests On In The Trenches With RYAN ROXIE – “This Was My Dream!”",
-   "link": "https://bravewords.com/news/quiet-riot-vocalist-john-torra-guests-on-in-the-trenches-with-ryan-roxie-this-was-my-dream/",
-   "fonte": "BraveWords",
-   "data": "2026-12-21T02:34:19+00:00"
-  },
-  {
    "titulo": "Gallows reunite with Frank Carter, share new songs Chaos and Rot, announce London show",
    "link": "https://www.loudersound.com/bands-artists/gallows-reunite-with-frank-carter-share-new-songs-chaos-and-rot-announce-london-show",
    "fonte": "Metal Hammer",
    "data": "2026-12-21T02:00:00+00:00"
-  },
-  {
-   "titulo": "JOURNEY Drummer DEEN CASTRONOVO Remembered By His Sister, Lori – “He Was Excited About The Possibilities That Lay Ahead”",
-   "link": "https://bravewords.com/news/journey-drummer-deen-castronovo-remembered-by-his-sister-lori-he-was-excited-about-the-possibilities-that-lay-ahead/",
-   "fonte": "BraveWords",
-   "data": "2026-12-21T01:47:36+00:00"
   },
   {
    "titulo": "Vinnie Vincent's archive demo album can be yours for $250, but there's a catch",
@@ -18302,12 +18381,6 @@
    "link": "https://blabbermouth.net/news/david-ellefson-on-why-it-was-difficult-to-collaborate-in-megadeth-dave-mustaine-had-this-axe-to-grind-this-chip-on-his-shoulder",
    "fonte": "Blabbermouth",
    "data": "2026-12-20T20:42:35+00:00"
-  },
-  {
-   "titulo": "AXE Founder, Former BLACKFOOT Frontman BOBBY BARTH Passes At 74",
-   "link": "https://bravewords.com/news/axe-founder-former-blackfoot-frontman-bobby-barth-passes-at-74/",
-   "fonte": "BraveWords",
-   "data": "2026-12-20T19:50:55+00:00"
   },
   {
    "titulo": "LAST IN LINE Is Working On New Album With As-Yet-Unannounced Singer: 'We Came Up With A Couple Of Dozen Embryonic Ideas'",
@@ -18400,18 +18473,6 @@
    "data": "2026-12-20T14:04:28+00:00"
   },
   {
-   "titulo": "CRADLE OF FILTH's DANI FILTH Is Hoping To Have Next Album 'Done, Mixed, Everything By The End Of January'",
-   "link": "https://blabbermouth.net/news/cradle-of-filths-dani-filth-is-hoping-to-have-next-album-done-mixed-everything-by-the-end-of-january",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-20T13:26:27+00:00"
-  },
-  {
-   "titulo": "SOCIAL DISTORTION's MIKE NESS On Politics, Escapism And Drawing 'A Line In The Sand' On Immigration",
-   "link": "https://blabbermouth.net/news/social-distortions-mike-ness-on-politics-escapism-and-drawing-a-line-in-the-sand-on-immigration",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-20T13:00:45+00:00"
-  },
-  {
    "titulo": "Atomwinter - Fifth Studio Record Arrives In February",
    "link": "https://metalstorm.net/events/news_comments.php?news_id=64963",
    "fonte": "Metal Storm",
@@ -18478,18 +18539,6 @@
    "data": "2026-12-20T01:00:00+00:00"
   },
   {
-   "titulo": "NICKELBACK's MIKE KROEGER Explains Why Band Keeps Politics Out Of Music And Live Shows: 'It's Not Our Place'",
-   "link": "https://blabbermouth.net/news/nickelbacks-mike-kroeger-explains-why-band-keeps-politics-out-of-music-and-live-shows-its-not-our-place",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-19T21:44:37+00:00"
-  },
-  {
-   "titulo": "SKILLET Frontman JOHN COOPER Opens Up About Keeping His Faith After Church Hurt: 'It Was Very Hard'",
-   "link": "https://blabbermouth.net/news/skillet-frontman-john-cooper-opens-up-about-keeping-his-faith-after-church-hurt-it-was-very-hard",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-19T21:15:42+00:00"
-  },
-  {
    "titulo": "“I called Keith Richards about doing it. His manager said: ‘Keith has already got a band. They’re called the Rolling Stones’”: The epic story of Kings Of Chaos, rock’s billion dollar covers band",
    "link": "https://www.loudersound.com/bands-artists/kings-of-chaos-rocks-billion-dollar-covers-band",
    "fonte": "Metal Hammer",
@@ -18532,58 +18581,16 @@
    "data": "2026-12-19T16:30:56+00:00"
   },
   {
-   "titulo": "Steve Howe settles copyright lawsuit over Yes song Dare To Know",
-   "link": "https://www.loudersound.com/bands-artists/yes-steve-howe-lawsuit-riz-story-dare-to-know",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-19T16:00:00+00:00"
-  },
-  {
    "titulo": "Watch Primus' Insane Bass Magazine Award Performance Featuring Members of Tool, Green Day, Metallica + More",
    "link": "https://metalinjection.net/news/watch-primus-insane-bass-magazine-award-performance-featuring-members-of-tool-green-day-metallica-more",
    "fonte": "Metal Injection",
    "data": "2026-12-19T15:09:55+00:00"
   },
   {
-   "titulo": "Faith No More dusted down classics, deep cuts and covers at their first show in 10 years",
-   "link": "https://www.loudersound.com/bands-artists/live-performances/faith-no-more-setlist-first-show-in-10-years",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-19T13:00:00+00:00"
-  },
-  {
-   "titulo": "Evanescence’s Amy Lee refuses to be defined by Bring Me To Life",
-   "link": "https://www.loudersound.com/bands-artists/evanscence-amy-lee-refuses-to-trade-in-nostalgia",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-19T10:00:00+00:00"
-  },
-  {
-   "titulo": "How Neurosis returned from the darkest period of their career to make the year’s greatest comeback album",
-   "link": "https://www.loudersound.com/music/albums/there-were-moments-where-we-werent-sure-we-should-or-could-neurosis-didnt-know-if-theyd-ever-return-after-the-darkest-period-of-their-career-instead-they-made-the-greatest-comeback-album-of-2026",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-19T05:00:00+00:00"
-  },
-  {
-   "titulo": "Ministry’s Al Jourgensen once accidentally spiked Tool’s whiskey with LSD",
-   "link": "https://www.loudersound.com/bands-artists/ministry-al-jourgensen-bonded-with-tool-lsd-whiskey",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-19T01:00:00+00:00"
-  },
-  {
-   "titulo": "Ozzy Osbourne and Black Sabbath crack UK Top 10 with live album documenting their final show",
-   "link": "https://www.loudersound.com/bands-artists/ozzy-osbourne-and-black-sabbath-crack-uk-top-10-with-live-album-documenting-their-final-show",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-18T22:00:00+00:00"
-  },
-  {
    "titulo": "Metal Injection's 2026 Holiday Rager Got Wild as Hell (Photos)",
    "link": "https://metalinjection.net/photos/metal-injection-holiday-rager-2026",
    "fonte": "Metal Injection",
    "data": "2026-12-18T21:59:57+00:00"
-  },
-  {
-   "titulo": "Soulfly announce American tour with Nailbomb",
-   "link": "https://www.loudersound.com/bands-artists/soulfly-announce-american-tour-with-nailbomb",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-18T21:00:00+00:00"
   },
   {
    "titulo": "Thrown Announce 2027 North American Spring Tour with Guilt Trip, Psycho-Frame & Fromjoy",
@@ -18752,12 +18759,6 @@
    "link": "https://www.theblackplanet.org/within-temptation-portugal-2027/",
    "fonte": "The Black Planet",
    "data": "2026-12-14T11:43:22+00:00"
-  },
-  {
-   "titulo": "Heavy riffs and underground bonds: Chaosaddiction at Casa do Salgueiros",
-   "link": "https://www.theblackplanet.org/chaosaddiction-casa-do-salgueiros-report/",
-   "fonte": "The Black Planet",
-   "data": "2026-12-11T11:20:05+00:00"
   }
  ]
 }
