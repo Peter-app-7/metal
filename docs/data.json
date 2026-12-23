@@ -1,17 +1,34 @@
 {
- "atualizado": "2026-12-22T23:32:56+00:00",
+ "atualizado": "2026-12-23T06:28:00+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
   ],
   "agenda": {
-   "estado": "indisponivel",
-   "linhas": 0,
-   "futuras": 0,
+   "estado": "ok",
+   "linhas": 123,
+   "futuras": 110,
    "rejeitadas": [],
-   "quase": [],
-   "atualizada": null,
-   "erro": "nenhuma linha lida: o formato da página pode ter mudado"
+   "quase": [
+    {
+     "agenda": "Martyrium",
+     "banda": "Marthyrium"
+    },
+    {
+     "agenda": "Massacre Metal Fest",
+     "banda": "Massacre"
+    },
+    {
+     "agenda": "Monsters Of Death",
+     "banda": "Death"
+    },
+    {
+     "agenda": "Sadistic Overkill",
+     "banda": "Overkill"
+    }
+   ],
+   "atualizada": "2026-12-17",
+   "minhas": 9
   },
   "bandas": "spotify",
   "feeds": [
@@ -52,16 +69,14 @@
    },
    {
     "nome": "The Black Planet",
-    "ok": false,
-    "artigos": 8
+    "ok": true,
+    "artigos": 10
    }
   ],
   "spotify_espera_ate": null
  },
  "avisos": [
-  "MusicBrainz falhou em 12 bandas; ficaram os dados anteriores.",
-  "Agenda do Caminhos Metálicos indisponível (nenhuma linha lida: o formato da página pode ter mudado). Ficaram os concertos guardados.",
-  "Feeds sem resposta nesta atualização: The Black Planet."
+  "MusicBrainz falhou em 2 bandas; ficaram os dados anteriores."
  ],
  "bandas": [
   {
@@ -10857,28 +10872,12 @@
      "spotify": "https://open.spotify.com/search/Metallica%20Leftovers%20From%20the%20Black%20Album%20Box%20Set"
     },
     {
-     "id": "54e5d366-05e8-42dd-9942-77d2060673c1",
-     "titulo": "Live in Concert",
-     "tipo": "Álbum",
-     "data": "2017-11-17",
-     "capa": "https://coverartarchive.org/release-group/54e5d366-05e8-42dd-9942-77d2060673c1/front-250",
-     "spotify": "https://open.spotify.com/search/Metallica%20Live%20in%20Concert"
-    },
-    {
      "id": "55d8ab42-990b-4c94-93c8-9ca7927b5fc0",
      "titulo": "Hardwired… to Self‐Destruct",
      "tipo": "Álbum",
      "data": "2016-11-08",
      "capa": "https://coverartarchive.org/release-group/55d8ab42-990b-4c94-93c8-9ca7927b5fc0/front-250",
      "spotify": "https://open.spotify.com/search/Metallica%20Hardwired%E2%80%A6%20to%20Self%E2%80%90Destruct"
-    },
-    {
-     "id": "a653cf12-cdbd-4fea-8fed-c12124633b9e",
-     "titulo": "Destroyed in the Mosh",
-     "tipo": "Álbum",
-     "data": "2016",
-     "capa": "https://coverartarchive.org/release-group/a653cf12-cdbd-4fea-8fed-c12124633b9e/front-250",
-     "spotify": "https://open.spotify.com/search/Metallica%20Destroyed%20in%20the%20Mosh"
     },
     {
      "id": "89bc5b7f-d43a-49a8-940e-c589d1ce5444",
@@ -10897,14 +10896,6 @@
      "spotify": "https://open.spotify.com/search/Metallica%20Lulu"
     },
     {
-     "id": "9d6193b0-8f66-417a-abe5-5e4f9cfbd7d3",
-     "titulo": "Call of Duty Black Ops",
-     "tipo": "Álbum",
-     "data": "2010",
-     "capa": "https://coverartarchive.org/release-group/9d6193b0-8f66-417a-abe5-5e4f9cfbd7d3/front-250",
-     "spotify": "https://open.spotify.com/search/Metallica%20Call%20of%20Duty%20Black%20Ops"
-    },
-    {
      "id": "5c8a25bf-4764-3cce-8f37-30af79d3b101",
      "titulo": "Death Magnetic",
      "tipo": "Álbum",
@@ -10919,6 +10910,30 @@
      "data": "2004-07-13",
      "capa": "https://coverartarchive.org/release-group/69e28b4d-7509-392d-999d-46792277879d/front-250",
      "spotify": "https://open.spotify.com/search/Metallica%20Some%20Kind%20of%20Monster"
+    },
+    {
+     "id": "1149ffbb-2c9d-3de5-87b1-7219fdb2ea89",
+     "titulo": "The Unnamed Feeling E.P.",
+     "tipo": "EP",
+     "data": "2004-01-12",
+     "capa": "https://coverartarchive.org/release-group/1149ffbb-2c9d-3de5-87b1-7219fdb2ea89/front-250",
+     "spotify": "https://open.spotify.com/search/Metallica%20The%20Unnamed%20Feeling%20E.P."
+    },
+    {
+     "id": "b9d807d5-ed5a-320a-8f51-dbb5d7b196dd",
+     "titulo": "St. Anger",
+     "tipo": "EP",
+     "data": "2003-06-23",
+     "capa": "https://coverartarchive.org/release-group/b9d807d5-ed5a-320a-8f51-dbb5d7b196dd/front-250",
+     "spotify": "https://open.spotify.com/search/Metallica%20St.%20Anger"
+    },
+    {
+     "id": "8f1cc89b-7e80-3e1c-b571-8cf2b98db347",
+     "titulo": "St. Anger",
+     "tipo": "Álbum",
+     "data": "2003-06-04",
+     "capa": "https://coverartarchive.org/release-group/8f1cc89b-7e80-3e1c-b571-8cf2b98db347/front-250",
+     "spotify": "https://open.spotify.com/search/Metallica%20St.%20Anger"
     }
    ]
   },
@@ -17845,6 +17860,30 @@
  ],
  "noticias": [
   {
+   "titulo": "10 classic NWOBHM albums you need to know",
+   "link": "https://www.loudersound.com/music/albums/10-classic-nwobhm-albums",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-23T05:55:00+00:00"
+  },
+  {
+   "titulo": "What happened when Judas Priest and Bon Jovi targeted the dance market",
+   "link": "https://www.loudersound.com/bands-artists/when-judas-priest-and-bon-jovi-targeted-the-dance-market",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-23T04:05:00+00:00"
+  },
+  {
+   "titulo": "Deafheaven frontman George Clarke on his favourite song on the death metal album that changed his life. \"I’d heard weird and metal, but this was on another level\"",
+   "link": "https://www.loudersound.com/bands-artists/deafheaven-george-clarke-on-the-death-metal-album-that-changed-his-life",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-23T01:00:00+00:00"
+  },
+  {
+   "titulo": "Anika Nilles says it took her 30 shows to get where she wanted with Rush",
+   "link": "https://www.loudersound.com/bands-artists/anika-nilles-took-30-shows-to-get-where-she-wanted-rush",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-23T00:10:00+00:00"
+  },
+  {
    "titulo": "FORBIDDEN's CRAIG LOCICERO Says To End Thrash Metal's 'Big Four' Label At Four Bands Is 'Lame', Calls Bay Area Hierarchy 'Impenetrable'",
    "link": "https://blabbermouth.net/news/forbiddens-craig-locicero-says-to-end-thrash-metals-big-four-label-at-four-bands-is-lame-calls-bay-area-hierarchy-impenetrable",
    "fonte": "Blabbermouth",
@@ -18541,12 +18580,6 @@
    "data": "2026-12-21T00:05:00+00:00"
   },
   {
-   "titulo": "Bobby Barth, frontman with Axe and Blackfoot, dead at 74",
-   "link": "https://www.loudersound.com/bands-artists/bobby-barth-frontman-with-axe-and-blackfoot-dead-at-74",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-20T23:15:25+00:00"
-  },
-  {
    "titulo": "Igorrr, Alcest, Agriculture and More Set for France's Headbang Festival 2027",
    "link": "https://metalinjection.net/news/igorrr-alcest-agriculture-and-more-set-for-frances-headbang-festival-2027",
    "fonte": "Metal Injection",
@@ -18559,28 +18592,10 @@
    "data": "2026-12-20T18:19:52+00:00"
   },
   {
-   "titulo": "The Ultimate Lemmy Quiz",
-   "link": "https://www.loudersound.com/culture/quiz/lemmy-motorhead-quiz",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-20T18:00:00+00:00"
-  },
-  {
-   "titulo": "Bust-ups, temporary truces and two explosive exits – inside Deep Purple’s bitter early '90s soap opera",
-   "link": "https://www.loudersound.com/bands-artists/the-problem-was-that-ritchie-thought-that-what-the-band-had-was-down-to-him-but-it-wasnt-bust-ups-temporary-truces-and-two-explosive-exits-inside-deep-purples-bitter-early-90s-soap-opera",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-20T16:00:00+00:00"
-  },
-  {
    "titulo": "Tom Morello and Sepultura's Andreas Kisser Set to Play Brazilian President Lula's Inauguration",
    "link": "https://metalinjection.net/news/tom-morello-and-sepulturas-andreas-kisser-set-to-play-brazilian-president-lulas-inauguration",
    "fonte": "Metal Injection",
    "data": "2026-12-20T15:48:58+00:00"
-  },
-  {
-   "titulo": "The forgotten Journey singer who was sacrificed for Steve Perry",
-   "link": "https://www.loudersound.com/bands-artists/the-forgotten-journey-singer-who-was-sacrificed-for-steve-perry",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-20T10:00:00+00:00"
   },
   {
    "titulo": "Faith No More Plays First Show in Over 10 Years, See the Setlist",
