@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T19:09:08+00:00",
+ "atualizado": "2026-12-25T06:40:05+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
@@ -75,7 +75,9 @@
   ],
   "spotify_espera_ate": null
  },
- "avisos": [],
+ "avisos": [
+  "MusicBrainz falhou em 4 bandas; ficaram os dados anteriores."
+ ],
  "bandas": [
   {
    "id": "redemptus",
@@ -17858,6 +17860,84 @@
  ],
  "noticias": [
   {
+   "titulo": "Five times prog stars gave you a bright Christmas: “Dispensing glitter from her fingertips, squirming with pleasure”",
+   "link": "https://www.loudersound.com/bands-artists/prog-rock-christmas-moments",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-25T05:00:00+00:00"
+  },
+  {
+   "titulo": "Watch Judas Priest's Metal God Rob Halford deliver the only Christmas message you'll need this year",
+   "link": "https://www.loudersound.com/bands-artists/watch-judas-priests-metal-god-rob-halford-deliver-the-only-christmas-message-youll-need-this-year",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-25T01:00:56+00:00"
+  },
+  {
+   "titulo": "Why Dream Theater feared they’d missed the boat to the big time",
+   "link": "https://www.loudersound.com/bands-artists/dream-theater-fear-of-failure-1992",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-24T22:00:00+00:00"
+  },
+  {
+   "titulo": "SCORDALUS Releases “Feathers & Frets” Music Video",
+   "link": "https://bravewords.com/news/scordalus-releases-feathers-frets-music-video/",
+   "fonte": "BraveWords",
+   "data": "2026-12-24T21:44:28+00:00"
+  },
+  {
+   "titulo": "RUSH's ALEX LIFESON Reflects On 'Fifty Something' Tour, Health Recovery And Revamped Lineup: 'I'm The Luckiest Boy In Puppetland'",
+   "link": "https://blabbermouth.net/news/rushs-alex-lifeson-reflects-on-fifty-something-tour-health-recovery-and-revamped-lineup-im-the-luckiest-boy-in-puppetland",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-24T21:29:27+00:00"
+  },
+  {
+   "titulo": "Meet Lyrre: the Bad Omens endorsed, Eluveitie associated band making hurdy-gurdies metal",
+   "link": "https://www.loudersound.com/bands-artists/interviews/lyrre-metal-hammer-interview-2026",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-24T21:00:00+00:00"
+  },
+  {
+   "titulo": "JUDAS PRIEST's ROB HALFORD Shares Video Of Him Reading 'A Visit From St. Nicholas'",
+   "link": "https://blabbermouth.net/news/judas-priests-rob-halford-shares-video-of-him-reading-a-visit-from-st-nicholas",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-24T20:57:53+00:00"
+  },
+  {
+   "titulo": "RUSH’s Alex Lifeson – “I Know I Wouldn’t Have Missed This Incredible Experience For Anything”",
+   "link": "https://bravewords.com/hard-rock/rushs-alex-lifeson-i-know-i-wouldnt-have-missed-this-incredible-experience-for-anything/",
+   "fonte": "BraveWords",
+   "data": "2026-12-24T20:31:41+00:00"
+  },
+  {
+   "titulo": "SIXX:A.M.'s JAMES MICHAEL On Post-Tour Burnout And Returning With LOWLIGHT REVELRY: 'I Think SIXX:A.M. Fans Will Really Understand This'",
+   "link": "https://blabbermouth.net/news/sixxa-m-s-james-michael-on-post-tour-burnout-and-returning-with-lowlight-revelry-i-think-sixxa-m-fans-will-really-understand-this",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-24T20:16:54+00:00"
+  },
+  {
+   "titulo": "2026 IN PHOTOS – Part 1: Flip The Calendar, By Land & By Sea",
+   "link": "https://bravewords.com/concert-reviews/2026-in-photos-part-1-flip-the-calendar-by-land-by-sea/",
+   "fonte": "BraveWords",
+   "data": "2026-12-24T20:00:28+00:00"
+  },
+  {
+   "titulo": "NAPALM DEATH’s SHANE EMBURY Featured In European Space Agency Documentary “Last Orders: A Farewell To Cluster”; Video",
+   "link": "https://bravewords.com/news/napalm-deaths-shane-embury-featured-in-european-space-agency-documentary-last-orders-a-farewell-to-cluster/",
+   "fonte": "BraveWords",
+   "data": "2026-12-24T19:55:07+00:00"
+  },
+  {
+   "titulo": "MEGADETH Boot Camp Returns! – Spend Two Days With The Band In Pennsylvania In February; Hosted By EDDIE TRUNK",
+   "link": "https://bravewords.com/news/megadeth-boot-camp-returns-spend-two-days-with-the-band-in-pennsylvania-in-february-hosted-by-eddie-trunk/",
+   "fonte": "BraveWords",
+   "data": "2026-12-24T19:35:43+00:00"
+  },
+  {
+   "titulo": "KORN Guitarist BRIAN 'HEAD' WELCH On Fearing Sobriety Would Hurt His Songwriting: 'I Just Wrote Dozens Of Songs'",
+   "link": "https://blabbermouth.net/news/korn-guitarist-brian-head-welch-on-fearing-sobriety-would-hurt-his-songwriting-i-just-wrote-dozens-of-songs",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-24T19:20:19+00:00"
+  },
+  {
    "titulo": "SENTIENT IGNITION – San Francisco Prog Metal Outfit Releases Sophomore Album; “Where Death Has No Dominion” Video Streaming",
    "link": "https://bravewords.com/news/sentient-ignition-san-francisco-prog-metal-outfit-releases-sophomore-album-where-death-has-no-dominion-video-streaming/",
    "fonte": "BraveWords",
@@ -17874,6 +17954,12 @@
    "link": "https://bravewords.com/news/10000-donation-from-sharon-osbourne-helps-feed-hundreds-a-christmas-eve-meal-we-know-that-ozzy-would-have-wanted-us-to-do-this/",
    "fonte": "BraveWords",
    "data": "2026-12-24T18:33:27+00:00"
+  },
+  {
+   "titulo": "27 Songs Reportedly Cut From 'Grand Theft Auto VI' Metal Station, With Korn, Linkin Park + Prong Possibly in the Mix",
+   "link": "https://metalinjection.net/news/gta-6-metal-station-cut-songs-korn-linkin-park",
+   "fonte": "Metal Injection",
+   "data": "2026-12-24T18:31:36+00:00"
   },
   {
    "titulo": "LORD OF THE LOST Release “Meine Königin” Single And Official Video",
@@ -18230,12 +18316,6 @@
    "data": "2026-12-23T22:00:00+00:00"
   },
   {
-   "titulo": "REVIEW: THE HEADLESS GHOST’s Legacy Of The Dead – “One Of The Standout Bands From The New Wave Of Traditional Heavy Metal”",
-   "link": "https://bravewords.com/album-reviews/review-the-headless-ghosts-legacy-of-the-dead-one-of-the-standout-bands-from-the-new-wave-of-traditional-heavy-metal/",
-   "fonte": "BraveWords",
-   "data": "2026-12-23T21:45:22+00:00"
-  },
-  {
    "titulo": "Are Rockstar sitting on a ton of rock and metal tracks yet to be added to Grand Theft Auto VI?",
    "link": "https://www.loudersound.com/culture/gaming/korn-limp-bizkit-avenged-sevenfold-and-more-are-rockstar-sitting-on-a-ton-of-metal-tracks-yet-to-be-added-to-grand-theft-auto-vi",
    "fonte": "Metal Hammer",
@@ -18254,40 +18334,16 @@
    "data": "2026-12-23T20:04:50+00:00"
   },
   {
-   "titulo": "MOTUS TENEBRAE Release Official Video For DEPECHE MODE Cover “Never Let Me Down Again”",
-   "link": "https://bravewords.com/news/motus-tenebrae-release-official-video-for-depeche-mode-cover-never-let-me-down-again/",
-   "fonte": "BraveWords",
-   "data": "2026-12-23T19:52:50+00:00"
-  },
-  {
    "titulo": "DARK FUNERAL's LORD AHRIMAN And CHAQ MOL Call Upcoming Eighth Album 'A Step Into The Future'",
    "link": "https://blabbermouth.net/news/dark-funerals-lord-ahriman-and-chaq-mol-call-upcoming-eighth-album-a-step-into-the-future",
    "fonte": "Blabbermouth",
    "data": "2026-12-23T19:44:48+00:00"
   },
   {
-   "titulo": "“More Rhythm, More Drum Grooves” – DARK FUNERAL Talk Next Album And Reveal What Guitarists Always Get Wrong About Their Riffs; Video",
-   "link": "https://bravewords.com/news/more-rhythm-more-drum-grooves-dark-funeral-talk-next-album-and-reveal-what-guitarists-always-get-wrong-about-their-riffs-video/",
-   "fonte": "BraveWords",
-   "data": "2026-12-23T19:38:37+00:00"
-  },
-  {
-   "titulo": "JUDAS PRIEST Performs “Metal Gods” At Bloodstock 2026; Pro-Shot Video",
-   "link": "https://bravewords.com/news/judas-priest-performs-metal-gods-at-bloodstock-2026-pro-shot-video/",
-   "fonte": "BraveWords",
-   "data": "2026-12-23T19:22:03+00:00"
-  },
-  {
    "titulo": "CARCASS Drummer DANIEL WILDING Mourns Death Of His Mother: 'She Supported Me And My Music My Entire Life'",
    "link": "https://blabbermouth.net/news/carcass-drummer-daniel-wilding-mourns-death-of-his-mother-she-supported-me-and-my-music-my-entire-life",
    "fonte": "Blabbermouth",
    "data": "2026-12-23T18:47:59+00:00"
-  },
-  {
-   "titulo": "METALLICA Offer Sneak Peek At Saturday’s New Merch Arrivals",
-   "link": "https://bravewords.com/news/metallica-offer-sneak-peek-at-saturdays-new-merch-arrivals/",
-   "fonte": "BraveWords",
-   "data": "2026-12-23T18:20:02+00:00"
   },
   {
    "titulo": "TONY IOMMI: Second Part Of GIBSON TV's 'The Godfather Of Heavy Metal' Docuseries Released",
@@ -18410,18 +18466,6 @@
    "data": "2026-12-23T13:21:16+00:00"
   },
   {
-   "titulo": "3 INCHES OF BLOOD Hopes To Have New Music Ready For Late 2027 Or Early 2028",
-   "link": "https://blabbermouth.net/news/3-inches-of-blood-hopes-to-have-new-music-ready-for-late-2027-or-early-2028",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-23T13:01:40+00:00"
-  },
-  {
-   "titulo": "RICHIE SAMBORA, DEE SNIDER And ORIANTHI To Headline Rock 'N' Roll Fantasy Camp's 'Jam The Anthems' In April 2027",
-   "link": "https://blabbermouth.net/news/richie-sambora-dee-snider-and-orianthi-to-headline-rock-n-roll-fantasy-camps-jam-the-anthems-in-april-2027",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-23T12:34:05+00:00"
-  },
-  {
    "titulo": "Voyage 35 share live video of Signify as they announce 2027 European tour dates",
    "link": "https://www.loudersound.com/bands-artists/concerts-shows/voyage-35-share-live-video-of-signify-as-they-announce-2027-european-tour-dates",
    "fonte": "Metal Hammer",
@@ -18476,12 +18520,6 @@
    "data": "2026-12-23T00:10:00+00:00"
   },
   {
-   "titulo": "FORBIDDEN's CRAIG LOCICERO Says To End Thrash Metal's 'Big Four' Label At Four Bands Is 'Lame', Calls Bay Area Hierarchy 'Impenetrable'",
-   "link": "https://blabbermouth.net/news/forbiddens-craig-locicero-says-to-end-thrash-metals-big-four-label-at-four-bands-is-lame-calls-bay-area-hierarchy-impenetrable",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-22T22:45:35+00:00"
-  },
-  {
    "titulo": "Just in case it was clear first time around, the folks at Birmingham Airport really aren't interested in a name change to pay tribute to Ozzy Osbourne",
    "link": "https://www.loudersound.com/bands-artists/birmingham-airport-not-interested-in-ozzy-name-change",
    "fonte": "Metal Hammer",
@@ -18492,12 +18530,6 @@
    "link": "https://www.decibelmagazine.com/2026/12/22/blast-worship-yacopsae/",
    "fonte": "Decibel",
    "data": "2026-12-22T22:03:22+00:00"
-  },
-  {
-   "titulo": "SKILLET's JOHN COOPER Says Rock Stars Are Coming To Jesus, Reveals Another 'Iconic Musician' Recently Became A Christian",
-   "link": "https://blabbermouth.net/news/skillets-john-cooper-says-rock-stars-are-coming-to-jesus-reveals-another-iconic-musician-recently-became-a-christian",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-22T21:39:58+00:00"
   },
   {
    "titulo": "Floor Jansen hasn’t “given that much thought” to reuniting with Nightwish",
@@ -18596,30 +18628,6 @@
    "data": "2026-12-22T13:00:00+00:00"
   },
   {
-   "titulo": "Here are the 20 best metal songs of 2026, as picked by you",
-   "link": "https://www.loudersound.com/music/tracks-singles/the-20-best-metal-songs-of-2026",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-22T12:22:01+00:00"
-  },
-  {
-   "titulo": "Queen's Roger Taylor shares early memories of Freddie Mercury: \"He sounded a little bit like a strangled sheep\"",
-   "link": "https://www.loudersound.com/bands-artists/queen-roger-taylor-shares-early-memories-of-freddie-mercury-he-sounded-like-a-strangled-sheep",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-22T11:00:00+00:00"
-  },
-  {
-   "titulo": "Every Steven Wilson solo album ranked from worst to best",
-   "link": "https://www.loudersound.com/music/albums/steven-wilson-albums-ranked",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-22T10:05:00+00:00"
-  },
-  {
-   "titulo": "Dream Theater plan to release new album in September",
-   "link": "https://www.loudersound.com/music/albums/dream-theater-plan-to-release-new-album-in-september-were-thrilled-with-where-its-going",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-22T05:00:00+00:00"
-  },
-  {
    "titulo": "Overkill brings 2027 European Tour to Lisbon with Forbidden and Kryn",
    "link": "https://www.theblackplanet.org/overkill-lisbon-2027/",
    "fonte": "The Black Planet",
@@ -18708,12 +18716,6 @@
    "link": "https://metalinjection.net/news/watch-primus-insane-bass-magazine-award-performance-featuring-members-of-tool-green-day-metallica-more",
    "fonte": "Metal Injection",
    "data": "2026-12-19T15:09:55+00:00"
-  },
-  {
-   "titulo": "Metal Injection's 2026 Holiday Rager Got Wild as Hell (Photos)",
-   "link": "https://metalinjection.net/photos/metal-injection-holiday-rager-2026",
-   "fonte": "Metal Injection",
-   "data": "2026-12-18T21:59:57+00:00"
   },
   {
    "titulo": "Five For Friday: Black Metal 2026",
