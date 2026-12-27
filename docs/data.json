@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T06:24:02+00:00",
+ "atualizado": "2026-12-27T13:59:02+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
@@ -69,15 +69,14 @@
    },
    {
     "nome": "The Black Planet",
-    "ok": false,
-    "artigos": 9
+    "ok": true,
+    "artigos": 10
    }
   ],
   "spotify_espera_ate": null
  },
  "avisos": [
-  "MusicBrainz falhou em 15 bandas; ficaram os dados anteriores.",
-  "Feeds sem resposta nesta atualização: The Black Planet."
+  "MusicBrainz falhou em 16 bandas; ficaram os dados anteriores."
  ],
  "bandas": [
   {
@@ -17806,6 +17805,72 @@
  ],
  "noticias": [
   {
+   "titulo": "Today In Metal History 🤘 December 27th, 2026 🤘 KING’S X, FOREIGNER, MARTIN BIRCH, HOLY MOSES",
+   "link": "https://bravewords.com/today-in-metal/today-in-metal-history-%f0%9f%a4%98-december-27th-2026-%f0%9f%a4%98-kings-x-foreigner-martin-birch-holy-moses/",
+   "fonte": "BraveWords",
+   "data": "2026-12-27T13:33:42+00:00"
+  },
+  {
+   "titulo": "GRAHAM BONNET On Recording 'The Fifth Force Of Nature' With BRUCE DICKINSON: 'Belting It Out Together Was Something Very Special'",
+   "link": "https://blabbermouth.net/news/graham-bonnet-on-recording-the-fifth-force-of-nature-with-bruce-dickinson-belting-it-out-together-was-something-very-special",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-27T12:49:56+00:00"
+  },
+  {
+   "titulo": "NEVERMORE Guitarist JEFF LOOMIS Reflects On Auditioning For MEGADETH – “I Played Four Songs With Them; DAVE MUSTAINE Was Super Cool To Me” (Video)",
+   "link": "https://bravewords.com/news/nevermore-guitarist-jeff-loomis-reflects-on-auditioning-for-megadeth-i-played-four-songs-with-them-dave-mustaine-was-super-cool-to-me-video/",
+   "fonte": "BraveWords",
+   "data": "2026-12-27T12:33:00+00:00"
+  },
+  {
+   "titulo": "NIGHTRAGE, NIGHTFALL, THE ABSENCE, EXIT EDEN, YOTH IRIA Added To 70000 Tons Of Metal",
+   "link": "https://bravewords.com/news/nightrage-nightfall-the-absence-exit-eden-yoth-iria-added-to-70000-tons-of-metal/",
+   "fonte": "BraveWords",
+   "data": "2026-12-27T12:27:44+00:00"
+  },
+  {
+   "titulo": "STONE SOUR Guitarist JOSH RAND's THE L.I.F.E. PROJECT Will Finally Release Long-Awaited New Album In 2027: 'It Was Worth The Wait'",
+   "link": "https://blabbermouth.net/news/stone-sour-guitarist-josh-rands-the-l-i-f-e-project-will-finally-release-long-awaited-new-album-in-2027-it-was-worth-the-wait",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-27T12:15:57+00:00"
+  },
+  {
+   "titulo": "Bono once asked Dolly Parton to rewrite one of her biggest hits – and she said yes",
+   "link": "https://www.loudersound.com/bands-artists/bono-asked-dolly-parton-to-rewrite-one-of-her-most-famous-songs",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-27T12:00:00+00:00"
+  },
+  {
+   "titulo": "PROFESSOR OF ROCK Counts Down 1984 Chart Failures From QUEEN, DEF LEPPARD, TWISTED SISTER, VAN HALEN And More That Became Classics (Video)",
+   "link": "https://bravewords.com/news/professor-of-rock-counts-down-1984-chart-failures-from-queen-def-leppard-twisted-sister-van-halen-and-more-that-became-classics-video/",
+   "fonte": "BraveWords",
+   "data": "2026-12-27T10:33:51+00:00"
+  },
+  {
+   "titulo": "DREAM THEATER Frontman JAMES LABRIE Talks Recording Their New Album – “We’re Thrilled With Where It’s Going And What’s Happening With It” (Video)",
+   "link": "https://bravewords.com/news/dream-theater-frontman-james-labrie-talks-recording-their-new-album-were-thrilled-with-where-its-going-and-whats-happening-with-it-video/",
+   "fonte": "BraveWords",
+   "data": "2026-12-27T10:06:10+00:00"
+  },
+  {
+   "titulo": "DIMMU BORGIR Drummer DARAY Shares Latin American Tour 2026 Vlog: Behind-The-Scenes In Costa Rica",
+   "link": "https://bravewords.com/news/dimmu-borgir-drummer-daray-shares-latin-american-tour-2026-vlog-behind-the-scenes-in-costa-rica/",
+   "fonte": "BraveWords",
+   "data": "2026-12-27T09:43:18+00:00"
+  },
+  {
+   "titulo": "Watch WITHIN TEMPTATION Vocalist SHARON DEN ADEL Perform DOLLY PARTON Classic “Jolene” On Dutch Television",
+   "link": "https://bravewords.com/news/watch-within-temptation-vocalist-sharon-den-adel-perform-dolly-parton-classic-jolene-on-dutch-television/",
+   "fonte": "BraveWords",
+   "data": "2026-12-27T09:15:47+00:00"
+  },
+  {
+   "titulo": "Those We Lost In 2026: Dave Mason",
+   "link": "https://www.loudersound.com/bands-artists/those-we-lost-in-2026-dave-mason-remembered",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-27T09:10:19+00:00"
+  },
+  {
    "titulo": "The Type O Negative song that changed guitarist Kenny Hickey’s life",
    "link": "https://www.loudersound.com/music/tracks-singles/kenny-hickey-type-o-negative-silvertomb-life-in-10-songs",
    "fonte": "Metal Hammer",
@@ -18274,12 +18339,6 @@
    "data": "2026-12-25T09:40:41+00:00"
   },
   {
-   "titulo": "BLIND GUARDIAN Share Behind-The-Scenes Documentary Of 2020’s “Merry Xmas Everybody” Single / Video Shoot",
-   "link": "https://bravewords.com/news/blind-guardian-share-behind-the-scenes-documentary-of-2020s-merry-xmas-everybody-single-video-shoot/",
-   "fonte": "BraveWords",
-   "data": "2026-12-25T09:17:32+00:00"
-  },
-  {
    "titulo": "Five times prog stars gave you a bright Christmas: “Dispensing glitter from her fingertips, squirming with pleasure”",
    "link": "https://www.loudersound.com/bands-artists/prog-rock-christmas-moments",
    "fonte": "Metal Hammer",
@@ -18298,12 +18357,6 @@
    "data": "2026-12-24T22:00:00+00:00"
   },
   {
-   "titulo": "SCORDALUS Releases “Feathers & Frets” Music Video",
-   "link": "https://bravewords.com/news/scordalus-releases-feathers-frets-music-video/",
-   "fonte": "BraveWords",
-   "data": "2026-12-24T21:44:28+00:00"
-  },
-  {
    "titulo": "RUSH's ALEX LIFESON Reflects On 'Fifty Something' Tour, Health Recovery And Revamped Lineup: 'I'm The Luckiest Boy In Puppetland'",
    "link": "https://blabbermouth.net/news/rushs-alex-lifeson-reflects-on-fifty-something-tour-health-recovery-and-revamped-lineup-im-the-luckiest-boy-in-puppetland",
    "fonte": "Blabbermouth",
@@ -18320,48 +18373,6 @@
    "link": "https://blabbermouth.net/news/judas-priests-rob-halford-shares-video-of-him-reading-a-visit-from-st-nicholas",
    "fonte": "Blabbermouth",
    "data": "2026-12-24T20:57:53+00:00"
-  },
-  {
-   "titulo": "RUSH’s Alex Lifeson – “I Know I Wouldn’t Have Missed This Incredible Experience For Anything”",
-   "link": "https://bravewords.com/hard-rock/rushs-alex-lifeson-i-know-i-wouldnt-have-missed-this-incredible-experience-for-anything/",
-   "fonte": "BraveWords",
-   "data": "2026-12-24T20:31:41+00:00"
-  },
-  {
-   "titulo": "SIXX:A.M.'s JAMES MICHAEL On Post-Tour Burnout And Returning With LOWLIGHT REVELRY: 'I Think SIXX:A.M. Fans Will Really Understand This'",
-   "link": "https://blabbermouth.net/news/sixxa-m-s-james-michael-on-post-tour-burnout-and-returning-with-lowlight-revelry-i-think-sixxa-m-fans-will-really-understand-this",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-24T20:16:54+00:00"
-  },
-  {
-   "titulo": "2026 IN PHOTOS – Part 1: Flip The Calendar, By Land & By Sea",
-   "link": "https://bravewords.com/concert-reviews/2026-in-photos-part-1-flip-the-calendar-by-land-by-sea/",
-   "fonte": "BraveWords",
-   "data": "2026-12-24T20:00:28+00:00"
-  },
-  {
-   "titulo": "NAPALM DEATH’s SHANE EMBURY Featured In European Space Agency Documentary “Last Orders: A Farewell To Cluster”; Video",
-   "link": "https://bravewords.com/news/napalm-deaths-shane-embury-featured-in-european-space-agency-documentary-last-orders-a-farewell-to-cluster/",
-   "fonte": "BraveWords",
-   "data": "2026-12-24T19:55:07+00:00"
-  },
-  {
-   "titulo": "MEGADETH Boot Camp Returns! – Spend Two Days With The Band In Pennsylvania In February; Hosted By EDDIE TRUNK",
-   "link": "https://bravewords.com/news/megadeth-boot-camp-returns-spend-two-days-with-the-band-in-pennsylvania-in-february-hosted-by-eddie-trunk/",
-   "fonte": "BraveWords",
-   "data": "2026-12-24T19:35:43+00:00"
-  },
-  {
-   "titulo": "KORN Guitarist BRIAN 'HEAD' WELCH On Fearing Sobriety Would Hurt His Songwriting: 'I Just Wrote Dozens Of Songs'",
-   "link": "https://blabbermouth.net/news/korn-guitarist-brian-head-welch-on-fearing-sobriety-would-hurt-his-songwriting-i-just-wrote-dozens-of-songs",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-24T19:20:19+00:00"
-  },
-  {
-   "titulo": "SENTIENT IGNITION – San Francisco Prog Metal Outfit Releases Sophomore Album; “Where Death Has No Dominion” Video Streaming",
-   "link": "https://bravewords.com/news/sentient-ignition-san-francisco-prog-metal-outfit-releases-sophomore-album-where-death-has-no-dominion-video-streaming/",
-   "fonte": "BraveWords",
-   "data": "2026-12-24T18:48:56+00:00"
   },
   {
    "titulo": "27 Songs Reportedly Cut From 'Grand Theft Auto VI' Metal Station, With Korn, Linkin Park + Prong Possibly in the Mix",
@@ -18538,22 +18549,10 @@
    "data": "2026-12-23T15:00:30+00:00"
   },
   {
-   "titulo": "German folk metal heroes Feuerschwanz put on a knight to remember",
-   "link": "https://www.loudersound.com/bands-artists/concerts-shows/feuerschwanz-offer-a-knight-to-remember-in-germany",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-23T14:50:50+00:00"
-  },
-  {
    "titulo": "INCULTER to Release Exclusive New Song, “Chaos Erupts,” via the Decibel Flexi Series!",
    "link": "https://www.decibelmagazine.com/2026/12/23/inculter-to-release-exclusive-new-song-chaos-erupts-via-the-decibel-flexi-series/",
    "fonte": "Decibel",
    "data": "2026-12-23T14:48:34+00:00"
-  },
-  {
-   "titulo": "Voyage 35 share live video of Signify as they announce 2027 European tour dates",
-   "link": "https://www.loudersound.com/bands-artists/concerts-shows/voyage-35-share-live-video-of-signify-as-they-announce-2027-european-tour-dates",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-23T11:51:27+00:00"
   },
   {
    "titulo": "Blast Worship: Yacøpsæ",
