@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T22:41:12+00:00",
+ "atualizado": "2026-12-28T07:23:51+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
@@ -54,7 +54,7 @@
    },
    {
     "nome": "Decibel",
-    "ok": true,
+    "ok": false,
     "artigos": 10
    },
    {
@@ -76,7 +76,8 @@
   "spotify_espera_ate": null
  },
  "avisos": [
-  "MusicBrainz falhou em 3 bandas; ficaram os dados anteriores."
+  "MusicBrainz falhou em 17 bandas; ficaram os dados anteriores.",
+  "Feeds sem resposta nesta atualização: Decibel."
  ],
  "bandas": [
   {
@@ -16435,7 +16436,7 @@
      "id": "e8170089-f81a-3103-bb22-e6f43c4fcaf9",
      "titulo": "In the Nightside Eclipse",
      "tipo": "Álbum",
-     "data": "1994-02-21",
+     "data": "1994-12",
      "capa": "https://coverartarchive.org/release-group/e8170089-f81a-3103-bb22-e6f43c4fcaf9/front-250",
      "spotify": "https://open.spotify.com/search/Emperor%20In%20the%20Nightside%20Eclipse"
     },
@@ -17805,6 +17806,48 @@
  ],
  "noticias": [
   {
+   "titulo": "CATEGORY 7 Guitarist MIKE ORLANDO Says Band Is Done Writing Second Album, Eyes Late 2027 Release",
+   "link": "https://blabbermouth.net/news/category-7-guitarist-mike-orlando-says-band-is-done-writing-second-album-eyes-late-2027-release",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-28T06:25:54+00:00"
+  },
+  {
+   "titulo": "CORROSION OF CONFORMITY's PEPPER KEENAN On Late Drummer REED MULLIN's Legacy: 'He's With Us All The Time; He Was The O.G.'",
+   "link": "https://blabbermouth.net/news/corrosion-of-conformitys-pepper-keenan-on-late-drummer-reed-mullins-legacy-hes-with-us-all-the-time-he-was-the-o-g",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-28T06:19:26+00:00"
+  },
+  {
+   "titulo": "Believe In Nothing are creating some of Britain's most punishing music",
+   "link": "https://www.loudersound.com/bands-artists/interviews/believe-in-nothing-new-noise-feature",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-28T05:00:00+00:00"
+  },
+  {
+   "titulo": "How The Rolling Stones conjured up chaos recording Sympathy For The Devil",
+   "link": "https://www.loudersound.com/music/tracks-singles/the-rolling-stones-sympathy-for-the-devil",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-28T04:05:00+00:00"
+  },
+  {
+   "titulo": "SEPULTURA – The Final German Show – Live At Wacken Open Air 2026; Pro-Shot Video",
+   "link": "https://bravewords.com/news/sepultura-the-final-german-show-live-at-wacken-open-air-2026-pro-shot-video/",
+   "fonte": "BraveWords",
+   "data": "2026-12-28T02:27:48+00:00"
+  },
+  {
+   "titulo": "August Burns Red frontman Jake Luhrs slams bands that use satanic imagery",
+   "link": "https://www.loudersound.com/bands-artists/youre-saying-its-okay-to-eat-babies-and-have-sex-with-children-august-burns-red-frontman-jake-luhrs-gives-outlandish-take-on-bands-that-use-satanic-imagery-or-themes",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-28T01:00:00+00:00"
+  },
+  {
+   "titulo": "How Asia breathed new life into the mothership and made their first album in over a decade",
+   "link": "https://www.loudersound.com/bands-artists/asia-indigo-interview",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-28T00:15:11+00:00"
+  },
+  {
    "titulo": "MOONSPELL's FERNANDO RIBEIRO Says Next Album 'Will Definitely Not Take Five Years' To Make",
    "link": "https://blabbermouth.net/news/moonspells-fernando-ribeiro-says-next-album-will-definitely-not-take-five-years-to-make",
    "fonte": "Blabbermouth",
@@ -17889,12 +17932,6 @@
    "data": "2026-12-27T18:00:00+00:00"
   },
   {
-   "titulo": "CATEGORY 7 Guitarist MIKE ORLANDO Says Band Is Done Writing Second Album, Eyes Late 2027 Release",
-   "link": "https://blabbermouth.net/news/category-7-guitarist-mike-orlando-says-band-is-done-writing-second-album-eyes-late-2027-release",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-27T17:47:30+00:00"
-  },
-  {
    "titulo": "Anika Nilles reveals she keeps Neil Peart's drumsticks with her at Rush shows",
    "link": "https://www.loudersound.com/bands-artists/im-carrying-a-huge-legacy-on-my-shoulders-anika-nilles-reveals-she-keeps-neil-pearts-drumsticks-with-her-at-rush-shows",
    "fonte": "Metal Hammer",
@@ -17947,12 +17984,6 @@
    "link": "https://bravewords.com/news/dave-mustaine-on-what-makes-a-megadeth-riff-work-it-doesnt-mean-youre-going-to-be-a-great-songwriter-just-because-youre-a-great-player-video/",
    "fonte": "BraveWords",
    "data": "2026-12-27T14:23:32+00:00"
-  },
-  {
-   "titulo": "CORROSION OF CONFORMITY's PEPPER KEENAN On Late Drummer REED MULLIN's Legacy: 'He's With Us All The Time; He Was The O.G.'",
-   "link": "https://blabbermouth.net/news/corrosion-of-conformitys-pepper-keenan-on-late-drummer-reed-mullins-legacy-hes-with-us-all-the-time-he-was-the-o-g",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-27T14:13:50+00:00"
   },
   {
    "titulo": "LAMB OF GOD Guitarist MARK MORTON Celebrates Eight Years Of Sobriety, Encourages Anyone Struggling With Addiction To 'Ask For Help'",
@@ -18405,12 +18436,6 @@
    "data": "2026-12-25T11:00:00+00:00"
   },
   {
-   "titulo": "ALICE IN CHAINS Classic “Man In The Box” Gets Vintage Musical Theater Treatment By POSTMODERN JUKEBOX Vocalist ROBYN ADELE ANDERSON; One Take Live Video Streaming",
-   "link": "https://bravewords.com/news/alice-in-chains-classic-man-in-the-box-gets-vintage-musical-theater-treatment-by-postmodern-jukebox-vocalist-robyn-adele-anderson-one-take-live-video-streaming/",
-   "fonte": "BraveWords",
-   "data": "2026-12-25T10:53:10+00:00"
-  },
-  {
    "titulo": "Shadowborne - Present 'End Of The World' Video",
    "link": "https://metalstorm.net/events/news_comments.php?news_id=64996",
    "fonte": "Metal Storm",
@@ -18471,12 +18496,6 @@
    "data": "2026-12-24T16:14:54+00:00"
   },
   {
-   "titulo": "Forget Dungeons & Dragons and chuck Skrim in the bin: Metal has a new obsession",
-   "link": "https://www.loudersound.com/bands-artists/why-metal-is-obsessed-with-magic-the-gathering",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-24T16:00:00+00:00"
-  },
-  {
    "titulo": "Q&A: Canadian Thrash Legends Slaughter Reunite For a One-Night-Only Celebration",
    "link": "https://www.decibelmagazine.com/2026/12/24/interview-canadian-thrash-legends-slaughter-reunite-for-a-one-night-only-celebration/",
    "fonte": "Decibel",
@@ -18487,12 +18506,6 @@
    "link": "https://www.theblackplanet.org/distortion-festival-eyehategod-blast/",
    "fonte": "The Black Planet",
    "data": "2026-12-24T12:00:09+00:00"
-  },
-  {
-   "titulo": "“We’ve been losing so many festivals lately”: Glasgow heroes Bleed From Within hope to revitalise Scotland’s metal scene",
-   "link": "https://www.loudersound.com/features/bleed-from-within-talk-bleed-fest-scottish-metal-scene-five-finger-death-punch-malevolence",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-24T12:00:00+00:00"
   },
   {
    "titulo": "Obon Fest 2027 Confirms Darvaza, Heretoir and Portuguese Anzv",
@@ -18511,18 +18524,6 @@
    "link": "https://www.theblackplanet.org/viii-doomed-fest-2027/",
    "fonte": "The Black Planet",
    "data": "2026-12-24T11:06:48+00:00"
-  },
-  {
-   "titulo": "British musician Brocarde recalls evoking the spirit of Lemmy at Wacken",
-   "link": "https://www.loudersound.com/bands-artists/interviews/british-musician-brocarde-says-she-once-summoned-the-spirit-of-lemmy-on-horseback-eating-pizza-at-wacken-open-air-festival",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-24T11:00:00+00:00"
-  },
-  {
-   "titulo": "Only Santa will ace this Christmas metal songs quiz",
-   "link": "https://www.loudersound.com/culture/quiz/metal-christmas-quiz",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-24T05:00:00+00:00"
   },
   {
    "titulo": "We Came As Romans Release Their Version of Loathe’s “Two-Way Mirror”",
