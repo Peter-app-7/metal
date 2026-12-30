@@ -1,34 +1,17 @@
 {
- "atualizado": "2026-12-29T20:24:46+00:00",
+ "atualizado": "2026-12-30T07:02:51+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
   ],
   "agenda": {
-   "estado": "ok",
-   "linhas": 123,
-   "futuras": 105,
+   "estado": "indisponivel",
+   "linhas": 0,
+   "futuras": 0,
    "rejeitadas": [],
-   "quase": [
-    {
-     "agenda": "Martyrium",
-     "banda": "Marthyrium"
-    },
-    {
-     "agenda": "Massacre Metal Fest",
-     "banda": "Massacre"
-    },
-    {
-     "agenda": "Monsters Of Death",
-     "banda": "Death"
-    },
-    {
-     "agenda": "Sadistic Overkill",
-     "banda": "Overkill"
-    }
-   ],
-   "atualizada": "2026-12-17",
-   "minhas": 9
+   "quase": [],
+   "atualizada": null,
+   "erro": "nenhuma linha lida: o formato da página pode ter mudado"
   },
   "bandas": "spotify",
   "feeds": [
@@ -69,13 +52,16 @@
    },
    {
     "nome": "The Black Planet",
-    "ok": true,
+    "ok": false,
     "artigos": 10
    }
   ],
   "spotify_espera_ate": null
  },
- "avisos": [],
+ "avisos": [
+  "Agenda do Caminhos Metálicos indisponível (nenhuma linha lida: o formato da página pode ter mudado). Ficaram os concertos guardados.",
+  "Feeds sem resposta nesta atualização: The Black Planet."
+ ],
  "bandas": [
   {
    "id": "redemptus",
@@ -17803,6 +17789,72 @@
  ],
  "noticias": [
   {
+   "titulo": "The 12-month struggle for the life of Phil Lynott",
+   "link": "https://www.loudersound.com/bands-artists/interviews/the-12-month-struggle-for-the-life-of-phil-lynott",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-30T05:46:55+00:00"
+  },
+  {
+   "titulo": "Heart's Ann Wilson on surviving cancer, embracing Nashville and the most personal music of her life",
+   "link": "https://www.loudersound.com/bands-artists/ann-wilson-tripsitter-consecrated-ground-interview",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-30T05:36:38+00:00"
+  },
+  {
+   "titulo": "Steven Wilson’s message meant the world to Porcupine Tree offshoot Voyage 35",
+   "link": "https://www.loudersound.com/bands-artists/voyage-35-steven-wilson-message",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-30T05:00:00+00:00"
+  },
+  {
+   "titulo": "For more than 35 years, only one photographer has had unrestricted access to the Red Hot Chili Peppers: Now he's revealing all",
+   "link": "https://www.loudersound.com/culture/red-hot-chili-peppers-25-years-unseen-on-tour",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-30T03:32:48+00:00"
+  },
+  {
+   "titulo": "BURNING WITCHES Announce New Singer KIM JENNETT",
+   "link": "https://blabbermouth.net/news/burning-witches-announce-new-singer-kim-jennett",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-30T01:36:22+00:00"
+  },
+  {
+   "titulo": "Blast Worship: Inopia",
+   "link": "https://www.decibelmagazine.com/2026/12/29/blast-worship-inopia/",
+   "fonte": "Decibel",
+   "data": "2026-12-29T23:48:32+00:00"
+  },
+  {
+   "titulo": "Former GHOST Bassist LINTON RUBINO Looks Back On His Firing And Lawsuit Coverage: 'I Moved On Long Ago'",
+   "link": "https://blabbermouth.net/news/former-ghost-bassist-linton-rubino-looks-back-on-his-firing-and-lawsuit-coverage-i-moved-on-long-ago",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-29T21:31:42+00:00"
+  },
+  {
+   "titulo": "2026 IN PHOTOS: Part 3 -Summer? German Festival Season!",
+   "link": "https://bravewords.com/concert-reviews/2026-in-photos-part-3-summer-german-festival-season/",
+   "fonte": "BraveWords",
+   "data": "2026-12-29T21:04:03+00:00"
+  },
+  {
+   "titulo": "Metallica, Slayer, Megadeth, Anthrax and more remember how thrash metal took over the world 40 years ago",
+   "link": "https://www.loudersound.com/bands-artists/metallica-slayer-megadeth-anthrax-on-how-thrash-metal-took-over-the-world-in-1986",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-29T21:00:00+00:00"
+  },
+  {
+   "titulo": "TESTAMENT's CHUCK BILLY Still Uses Same 40-Minute Vocal Warm-Up Tape Twice Before Every Show After More Than 40 Years",
+   "link": "https://blabbermouth.net/news/testaments-chuck-billy-still-uses-same-40-minute-vocal-warm-up-tape-twice-before-every-show-after-more-than-40-years",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-29T20:51:22+00:00"
+  },
+  {
+   "titulo": "BROTHER CANE's DAMON JOHNSON Explains Why Band Split In 1998 And Reflects On Making 'Magnolia Medicine' After 28 Years",
+   "link": "https://blabbermouth.net/news/brother-canes-damon-johnson-explains-why-band-split-in-1998-and-reflects-on-making-magnolia-medicine-after-28-years",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-29T20:17:19+00:00"
+  },
+  {
    "titulo": "Listen: Horror Pain Gore Death Productions Streams Year-End Compilation",
    "link": "https://www.decibelmagazine.com/2026/12/29/listen-horror-pain-gore-death-productions-streams-year-end-compilation/",
    "fonte": "Decibel",
@@ -17813,6 +17865,12 @@
    "link": "https://bravewords.com/news/neil-peart-watch-late-rush-legend-perform-a-classic-drum-solo-video/",
    "fonte": "BraveWords",
    "data": "2026-12-29T19:53:15+00:00"
+  },
+  {
+   "titulo": "ENTHEOS Singer CHANEY CRABB On Being Completely Self-Taught And Her Diverse Vocal Influences: 'I've Never Had One Vocal Lesson In My Entire Life'",
+   "link": "https://blabbermouth.net/news/entheos-singer-chaney-crabb-on-being-completely-self-taught-and-her-diverse-vocal-influences-ive-never-had-one-vocal-lesson-in-my-entire-life",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-29T19:42:49+00:00"
   },
   {
    "titulo": "Hungary’s AGREGATOR Descend Into Inner Darkness With New Gothic Death Metal EP, Elízium",
@@ -17885,12 +17943,6 @@
    "link": "https://bravewords.com/news/flight-of-odin-unveil-haunting-video-for-obsidian-cove/",
    "fonte": "BraveWords",
    "data": "2026-12-29T17:14:59+00:00"
-  },
-  {
-   "titulo": "BURNING WITCHES Announce New Singer KIM JENNETT",
-   "link": "https://blabbermouth.net/news/burning-witches-announce-new-singer-kim-jennett",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-29T17:11:06+00:00"
   },
   {
    "titulo": "Metal Injection's Top 10 Vinyl Releases of 2026",
@@ -18169,12 +18221,6 @@
    "data": "2026-12-28T19:41:10+00:00"
   },
   {
-   "titulo": "Report: “Van Halen Rising” Author Says BILLY IDOL Guitarist STEVE STEVENS Almost Joined DAVID LEE ROTH’s Band, But There Was One Problem",
-   "link": "https://bravewords.com/news/report-van-halen-rising-author-says-billy-idol-guitarist-steve-stevens-almost-joined-david-lee-roths-band-but-there-was-one-problem/",
-   "fonte": "BraveWords",
-   "data": "2026-12-28T19:36:26+00:00"
-  },
-  {
    "titulo": "Emma Ruth Rundle - To Tour Europe In March And April",
    "link": "https://metalstorm.net/events/news_comments.php?news_id=65018",
    "fonte": "Metal Storm",
@@ -18325,12 +18371,6 @@
    "data": "2026-12-28T12:12:32+00:00"
   },
   {
-   "titulo": "THUNDERMOTHER's FILIPPA NÄSSIL Responds To Critics Of Band's Lineup Changes: 'I Have One Life; I Don't Want To Spend It In Misery'",
-   "link": "https://blabbermouth.net/news/thundermothers-filippa-nassil-responds-to-critics-of-bands-lineup-changes-i-have-one-life-i-dont-want-to-spend-it-in-misery",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-28T12:08:06+00:00"
-  },
-  {
    "titulo": "Black Sabbath’s Geezer Butler explains how the band got in touch with the Devil – and the classical piece that inspired their most evil song",
    "link": "https://www.loudersound.com/news/black-sabbath-geezer-butler-how-started-writing-about-the-devil-classical-piece-influence-gustav-holst-mars-the-bringer-of-war-2026",
    "fonte": "Metal Hammer",
@@ -18385,22 +18425,10 @@
    "data": "2026-12-28T00:15:11+00:00"
   },
   {
-   "titulo": "MOONSPELL's FERNANDO RIBEIRO Says Next Album 'Will Definitely Not Take Five Years' To Make",
-   "link": "https://blabbermouth.net/news/moonspells-fernando-ribeiro-says-next-album-will-definitely-not-take-five-years-to-make",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-27T21:15:57+00:00"
-  },
-  {
    "titulo": "“I thought, ‘If I feel this shitty anyway, I’m just gonna drink again.’ It didn’t work”: Chelsea Wolfe’s The Dark",
    "link": "https://www.loudersound.com/music/albums/chelsea-wolfe-the-dark",
    "fonte": "Metal Hammer",
    "data": "2026-12-27T21:00:00+00:00"
-  },
-  {
-   "titulo": "Original Lineup Of Canadian Death/Thrash Pioneers SLAUGHTER Discusses 'Strappado' 40th-Anniversary Reunion Show And Future Plans",
-   "link": "https://blabbermouth.net/news/original-lineup-of-canadian-death-thrash-pioneers-slaughter-discusses-strappado-40th-anniversary-reunion-show-and-future-plans",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-27T20:30:02+00:00"
   },
   {
    "titulo": "1000mods - Confirm Spring Shows In Europe",
@@ -18413,12 +18441,6 @@
    "link": "https://metalstorm.net/events/news_comments.php?news_id=65011",
    "fonte": "Metal Storm",
    "data": "2026-12-27T20:15:47+00:00"
-  },
-  {
-   "titulo": "HATEBREED's MATT BYRNE On Making 'Fatal Paradox' And Working With Producer ZEUSS: 'He's Like The Sixth Member Of The Band'",
-   "link": "https://blabbermouth.net/news/hatebreeds-matt-byrne-on-making-fatal-paradox-and-working-with-producer-zeuss-hes-like-the-sixth-member-of-the-band",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-27T20:14:00+00:00"
   },
   {
    "titulo": "Blizzen - Streaming New Song In Collaboration With Stallion",
@@ -18485,36 +18507,6 @@
    "link": "https://metalinjection.net/lists/10-metal-albums-inspired-by-true-crime",
    "fonte": "Metal Injection",
    "data": "2026-12-27T13:02:48+00:00"
-  },
-  {
-   "titulo": "Bono once asked Dolly Parton to rewrite one of her biggest hits – and she said yes",
-   "link": "https://www.loudersound.com/bands-artists/bono-asked-dolly-parton-to-rewrite-one-of-her-most-famous-songs",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-27T12:00:00+00:00"
-  },
-  {
-   "titulo": "Those We Lost In 2026: Dave Mason",
-   "link": "https://www.loudersound.com/bands-artists/those-we-lost-in-2026-dave-mason-remembered",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-27T09:10:19+00:00"
-  },
-  {
-   "titulo": "The Type O Negative song that changed guitarist Kenny Hickey’s life",
-   "link": "https://www.loudersound.com/music/tracks-singles/kenny-hickey-type-o-negative-silvertomb-life-in-10-songs",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-27T04:00:00+00:00"
-  },
-  {
-   "titulo": "How The Primals brought Final Fantasy to Download Festival",
-   "link": "https://www.loudersound.com/bands-artists/interviews/the-primals-interview-2026",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-27T01:00:00+00:00"
-  },
-  {
-   "titulo": "Watch Zakk Wylde perform US national anthem at Christmas Day NFL game",
-   "link": "https://www.loudersound.com/bands-artists/watch-zakk-wylde-perform-us-national-anthem-the-star-spangled-banner-at-christmas-day-nfl-game-in-seattle",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-26T22:00:00+00:00"
   },
   {
    "titulo": "Metal Injection's New Year Clear-Out Is Live: 20% Off Records, CDs and Shirts",
@@ -18683,12 +18675,6 @@
    "link": "https://www.theblackplanet.org/overkill-lisbon-2027/",
    "fonte": "The Black Planet",
    "data": "2026-12-21T22:26:53+00:00"
-  },
-  {
-   "titulo": "Festival Review: Blood Moon Ritual, Montreal, QC (Nov 27-28, 2026)",
-   "link": "https://www.decibelmagazine.com/2026/12/21/festival-review-blood-moon-ritual-montreal-qc-nov-27-28-2026/",
-   "fonte": "Decibel",
-   "data": "2026-12-21T21:47:29+00:00"
   },
   {
    "titulo": "Smashing Pumpkins Set to Play ‘Dick Clark's New Year's Rockin' Eve 2027’ With My Chemical Romance’s Frank Iero",
