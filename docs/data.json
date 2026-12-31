@@ -1,34 +1,17 @@
 {
- "atualizado": "2026-12-30T19:57:41+00:00",
+ "atualizado": "2026-12-31T07:03:55+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
   ],
   "agenda": {
-   "estado": "ok",
-   "linhas": 123,
-   "futuras": 105,
+   "estado": "indisponivel",
+   "linhas": 0,
+   "futuras": 0,
    "rejeitadas": [],
-   "quase": [
-    {
-     "agenda": "Martyrium",
-     "banda": "Marthyrium"
-    },
-    {
-     "agenda": "Massacre Metal Fest",
-     "banda": "Massacre"
-    },
-    {
-     "agenda": "Monsters Of Death",
-     "banda": "Death"
-    },
-    {
-     "agenda": "Sadistic Overkill",
-     "banda": "Overkill"
-    }
-   ],
-   "atualizada": "2026-12-17",
-   "minhas": 9
+   "quase": [],
+   "atualizada": null,
+   "erro": "nenhuma linha lida: o formato da página pode ter mudado"
   },
   "bandas": "spotify",
   "feeds": [
@@ -69,14 +52,16 @@
    },
    {
     "nome": "The Black Planet",
-    "ok": true,
+    "ok": false,
     "artigos": 10
    }
   ],
   "spotify_espera_ate": null
  },
  "avisos": [
-  "MusicBrainz falhou em 1 bandas; ficaram os dados anteriores."
+  "MusicBrainz falhou em 2 bandas; ficaram os dados anteriores.",
+  "Agenda do Caminhos Metálicos indisponível (nenhuma linha lida: o formato da página pode ter mudado). Ficaram os concertos guardados.",
+  "Feeds sem resposta nesta atualização: The Black Planet."
  ],
  "bandas": [
   {
@@ -4424,8 +4409,8 @@
      "titulo": "Neverland II",
      "tipo": "Álbum",
      "data": "2026-12-31",
-     "capa": "https://coverartarchive.org/release-group/c6462ec4-5bd3-45a8-bb9c-6d33d48f88df/front-250",
-     "spotify": "https://open.spotify.com/search/Ulver%20Neverland%20II"
+     "capa": "https://i.scdn.co/image/ab67616d00001e02dc7424e8b41b824e00f74dd7",
+     "spotify": "https://open.spotify.com/album/3tKj4M4dFLQed7PaBMnwSY"
     },
     {
      "id": "16a5c4e6-6ac8-4432-9e0f-0d8efcad3ea2",
@@ -17805,6 +17790,66 @@
  ],
  "noticias": [
   {
+   "titulo": "How will you fare in our Big Metal Quiz of the Year? 50 questions, no mercy",
+   "link": "https://www.loudersound.com/culture/quiz/big-metal-quiz-of-the-year-2026",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-31T05:00:00+00:00"
+  },
+  {
+   "titulo": "In Memoriam: A tribute to the musicians we lost in 2026",
+   "link": "https://www.loudersound.com/bands-artists/in-memoriam-a-tribute-to-the-musicians-we-lost-in-2026",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-31T04:13:08+00:00"
+  },
+  {
+   "titulo": "The 50 best rock bands of all time",
+   "link": "https://www.loudersound.com/bands-artists/the-50-best-rock-bands-of-all-time",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-31T00:57:23+00:00"
+  },
+  {
+   "titulo": "How Aerosmith got back in the saddle: Behind the scenes in Hollywood",
+   "link": "https://www.loudersound.com/bands-artists/aerosmith-hollywood-bowl-gallery",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-31T00:29:43+00:00"
+  },
+  {
+   "titulo": "Why The Rolling Stones new album Foreign Tongues features a political message about modern America",
+   "link": "https://www.loudersound.com/bands-artists/mick-jagger-on-why-the-rolling-stones-new-album-foreign-tongues-features-a-political-message-about-modern-day-america",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-30T23:00:00+00:00"
+  },
+  {
+   "titulo": "REVENANT's HENRY VEGGIAN And JOHN MCENTEE Open Up About Unexpected Reunion, Heavier Live Sound And Possible New Album: 'There Was Unfinished Business'",
+   "link": "https://blabbermouth.net/news/revenants-henry-veggian-and-john-mcentee-open-up-about-unexpected-reunion-heavier-live-sound-and-possible-new-album-there-was-unfinished-business",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-30T21:49:45+00:00"
+  },
+  {
+   "titulo": "2026 IN PHOTOS: Part 4 – Festivals, On Both Sides Of The Atlantic!",
+   "link": "https://bravewords.com/concert-reviews/2026-in-photos-part-4-festivals-on-both-sides-of-the-atlantic/",
+   "fonte": "BraveWords",
+   "data": "2026-12-30T21:44:19+00:00"
+  },
+  {
+   "titulo": "Jim Root can’t talk about former Slipknot members due to NDAs: “there is zero reason to defame a past member for reasons they’re no longer with us”",
+   "link": "https://www.loudersound.com/news/slipknot-jim-root-cant-discuss-former-members-ndas-2026",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-30T21:00:00+00:00"
+  },
+  {
+   "titulo": "BRANT BJORK Recalls Moment He Knew KYUSS's 'Blues For The Red Sun' Would 'Stand The Test Of Time'",
+   "link": "https://blabbermouth.net/news/brant-bjork-recalls-moment-he-knew-kyusss-blues-for-the-red-sun-would-stand-the-test-of-time",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-30T20:46:05+00:00"
+  },
+  {
+   "titulo": "A KILLER'S CONFESSION's WAYLON REAVIS Says LARS ULRICH Was '100% Right' About Napster, Slams Streaming Saturation And A.I. Music",
+   "link": "https://blabbermouth.net/news/a-killers-confessions-waylon-reavis-says-lars-ulrich-was-100-right-about-napster-slams-streaming-saturation-and-a-i-music",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-30T20:11:37+00:00"
+  },
+  {
    "titulo": "MNEMOCIDE – Swiss Death Metal Outfit Releases “Kingdom Of Filth” Music Video",
    "link": "https://bravewords.com/news/mnemocide-swiss-death-metal-outfit-releases-kingdom-of-filth-music-video/",
    "fonte": "BraveWords",
@@ -18255,12 +18300,6 @@
    "data": "2026-12-29T17:49:51+00:00"
   },
   {
-   "titulo": "SLINGBLADE Debut “Serpent Of Eden” Music Video; Rosehip Rising Album Due In February",
-   "link": "https://bravewords.com/news/slingblade-debut-serpent-of-eden-music-video-rosehip-rising-album-due-in-february/",
-   "fonte": "BraveWords",
-   "data": "2026-12-29T17:34:27+00:00"
-  },
-  {
    "titulo": "Metal Injection's Top 10 Vinyl Releases of 2026",
    "link": "https://metalinjection.net/exclusive-2/metal-injections-top-10-vinyl-releases-of-2026",
    "fonte": "Metal Injection",
@@ -18387,18 +18426,6 @@
    "data": "2026-12-28T21:00:00+00:00"
   },
   {
-   "titulo": "JOURNEY's JONATHAN CAIN On Abandoning Retirement Plans After 'Final Frontier' Tour: 'The Fans Just Won My Heart'",
-   "link": "https://blabbermouth.net/news/journeys-jonathan-cain-on-abandoning-retirement-plans-after-final-frontier-tour-the-fans-just-won-my-heart",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-28T20:42:44+00:00"
-  },
-  {
-   "titulo": "LEE AARON Targets 2028 Completion For Upcoming Autobiography: 'I Got 21 Chapters Done'",
-   "link": "https://blabbermouth.net/news/lee-aaron-targets-2028-completion-for-upcoming-autobiography-i-got-21-chapters-done",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-28T20:11:38+00:00"
-  },
-  {
    "titulo": "Unleashed - Working On New Material",
    "link": "https://metalstorm.net/events/news_comments.php?news_id=65020",
    "fonte": "Metal Storm",
@@ -18427,12 +18454,6 @@
    "link": "https://metalstorm.net/events/news_comments.php?news_id=65016",
    "fonte": "Metal Storm",
    "data": "2026-12-28T19:17:56+00:00"
-  },
-  {
-   "titulo": "Former BLACK SABBATH Bassist DAVE 'THE BEAST' SPITZ Launches Private In-Home Bass Lessons Across Southeast Florida",
-   "link": "https://blabbermouth.net/news/former-black-sabbath-bassist-dave-the-beast-spitz-launches-private-in-home-bass-lessons-across-southeast-florida",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-28T19:16:48+00:00"
   },
   {
    "titulo": "Legendary Muscle Shoals Rhythm Section bassist Norbert Putnam dead at 84",
@@ -18471,52 +18492,16 @@
    "data": "2026-12-28T17:00:59+00:00"
   },
   {
-   "titulo": "Nine albums by Siouxsie And The Banshees you should listen to... and one to avoid",
-   "link": "https://www.loudersound.com/music/albums/siouxsie-and-the-banshees-best-albums",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-28T16:05:00+00:00"
-  },
-  {
    "titulo": "Bleeding Through Are Writing and Recording Their 10th Album",
    "link": "https://metalinjection.net/news/bleeding-through-are-writing-and-recording-their-10th-album",
    "fonte": "Metal Injection",
    "data": "2026-12-28T14:50:44+00:00"
   },
   {
-   "titulo": "Those We Lost In 2026: Motörhead’s Phil Campbell",
-   "link": "https://www.loudersound.com/bands-artists/phil-campbell-motorhead-remembered",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-28T13:00:00+00:00"
-  },
-  {
    "titulo": "Metal Allegiance - Working On New Material",
    "link": "https://metalstorm.net/events/news_comments.php?news_id=65015",
    "fonte": "Metal Storm",
    "data": "2026-12-28T12:12:32+00:00"
-  },
-  {
-   "titulo": "Black Sabbath’s Geezer Butler explains how the band got in touch with the Devil – and the classical piece that inspired their most evil song",
-   "link": "https://www.loudersound.com/news/black-sabbath-geezer-butler-how-started-writing-about-the-devil-classical-piece-influence-gustav-holst-mars-the-bringer-of-war-2026",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-28T12:00:00+00:00"
-  },
-  {
-   "titulo": "Justin Hawkins says his debut solo album sounds nothing like The Darkness",
-   "link": "https://www.loudersound.com/bands-artists/justin-hawkins-solo-album-update",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-28T11:05:00+00:00"
-  },
-  {
-   "titulo": "Polyphia’s Tim Henson is rewriting metal’s rulebook and he doesn’t care who he upsets",
-   "link": "https://www.loudersound.com/bands-artists/polyphia-be-not-afraid-album-interview",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-28T10:00:00+00:00"
-  },
-  {
-   "titulo": "Believe In Nothing are creating some of Britain's most punishing music",
-   "link": "https://www.loudersound.com/bands-artists/interviews/believe-in-nothing-new-noise-feature",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-28T05:00:00+00:00"
   },
   {
    "titulo": "For The Glory Confirmed for Mira Fest 2027",
