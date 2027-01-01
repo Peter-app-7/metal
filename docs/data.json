@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T20:12:50+00:00",
+ "atualizado": "2027-01-01T07:26:28+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
@@ -54,7 +54,7 @@
    },
    {
     "nome": "Decibel",
-    "ok": false,
+    "ok": true,
     "artigos": 10
    },
    {
@@ -75,10 +75,7 @@
   ],
   "spotify_espera_ate": null
  },
- "avisos": [
-  "MusicBrainz falhou em 6 bandas; ficaram os dados anteriores.",
-  "Feeds sem resposta nesta atualização: Decibel."
- ],
+ "avisos": [],
  "bandas": [
   {
    "id": "redemptus",
@@ -17806,6 +17803,78 @@
  ],
  "noticias": [
   {
+   "titulo": "Opeth’s Fredrik Åkesson aims for solo album release this year",
+   "link": "https://www.loudersound.com/music/albums/opeth-akesson-solo-album-2027",
+   "fonte": "Metal Hammer",
+   "data": "2027-01-01T05:00:00+00:00"
+  },
+  {
+   "titulo": "Tom Morello's rage against Donald Trump's political machinations grows with every passing day. \"The U.S. is a murderous, criminal, terrorist state\"",
+   "link": "https://www.loudersound.com/bands-artists/tom-morello-labels-america-a-terrorist-state",
+   "fonte": "Metal Hammer",
+   "data": "2027-01-01T04:00:00+00:00"
+  },
+  {
+   "titulo": "Shihad recognised in New Zealand's New Year Honours List",
+   "link": "https://www.loudersound.com/bands-artists/shihad-recognised-in-new-zealands-new-year-honours-list",
+   "fonte": "Metal Hammer",
+   "data": "2027-01-01T02:21:34+00:00"
+  },
+  {
+   "titulo": "DAVID ELLEFSON Reflects On Jamming 'Badlands' With Original METAL CHURCH Bassist DUKE ERICKSON: 'It Was Super Good'",
+   "link": "https://blabbermouth.net/news/david-ellefson-reflects-on-jamming-badlands-with-original-metal-church-bassist-duke-erickson-it-was-super-good",
+   "fonte": "Blabbermouth",
+   "data": "2027-01-01T01:11:05+00:00"
+  },
+  {
+   "titulo": "Ice hockey team to give away bat-biting bobbleheads on Ozzy Osbourne Night",
+   "link": "https://www.loudersound.com/bands-artists/iowa-wild-bat-biting-bobbleheads-ozzy-osbourne-night",
+   "fonte": "Metal Hammer",
+   "data": "2027-01-01T00:57:09+00:00"
+  },
+  {
+   "titulo": "The Who have a new record deal and are recording an album",
+   "link": "https://www.loudersound.com/bands-artists/the-who-recording-album",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-31T23:19:12+00:00"
+  },
+  {
+   "titulo": "The chaotic and confusing story of Metallica’s abandoned album",
+   "link": "https://www.loudersound.com/music/albums/the-chaotic-and-confusing-story-of-the-album-metallica-abandoned",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-31T23:00:00+00:00"
+  },
+  {
+   "titulo": "Black Sabbath's Tony Iommi has a New Year's Eve message for you",
+   "link": "https://www.loudersound.com/bands-artists/black-sabbath-tony-iommi-has-a-new-years-eve-message-for-you",
+   "fonte": "Metal Hammer",
+   "data": "2026-12-31T21:00:00+00:00"
+  },
+  {
+   "titulo": "Once Controversial CAROLE POPE Among Order Of Canada Appointees",
+   "link": "https://bravewords.com/news/once-controversial-carole-pope-among-order-of-canada-appointees/",
+   "fonte": "BraveWords",
+   "data": "2026-12-31T20:57:21+00:00"
+  },
+  {
+   "titulo": "THE WHO Signs With VERTIGO RECORDS And Begins Work On New Studio Album Slated For 2027",
+   "link": "https://blabbermouth.net/news/the-who-signs-with-vertigo-records-and-begins-work-on-new-studio-album-slated-for-2027",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-31T20:44:57+00:00"
+  },
+  {
+   "titulo": "See Pro-Shot Video Of ALICE COOPER Performing 'No More Mr. Nice Guy' At EDDIE TRUNK's 40th-Anniversary Party",
+   "link": "https://blabbermouth.net/news/see-pro-shot-video-of-alice-cooper-performing-no-more-mr-nice-guy-at-eddie-trunks-40th-anniversary-party",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-31T20:19:50+00:00"
+  },
+  {
+   "titulo": "SKILLET's JOHN COOPER Names His Top Christian Metal Influences And Defends STRYPER: 'They Deserve So Much More Credit Than They Get'",
+   "link": "https://blabbermouth.net/news/skillets-john-cooper-names-his-top-christian-metal-influences-and-defends-stryper-they-deserve-so-much-more-credit-than-they-get",
+   "fonte": "Blabbermouth",
+   "data": "2026-12-31T19:54:15+00:00"
+  },
+  {
    "titulo": "MIKE TRAMP Uploads Pro-Shot Video Of Complete WHITE LION Set From The Mountain Music Festival 2026",
    "link": "https://bravewords.com/news/mike-tramp-uploads-pro-shot-video-of-complete-white-lion-set-from-the-mountain-music-festival-2026/",
    "fonte": "BraveWords",
@@ -17876,6 +17945,12 @@
    "link": "https://bravewords.com/news/tony-iommi-shares-end-of-2026-message-next-year-well-be-doing-more-stuff-a-lot-more-things-happening-video/",
    "fonte": "BraveWords",
    "data": "2026-12-31T17:08:58+00:00"
+  },
+  {
+   "titulo": "Track-by-Track: Dystopia A.D. – Wasteland Empire",
+   "link": "https://www.decibelmagazine.com/2026/12/31/track-by-track-dystopia-a-d-wasteland-empire/",
+   "fonte": "Decibel",
+   "data": "2026-12-31T17:00:42+00:00"
   },
   {
    "titulo": "MIKE TRAMP Releases Professionally Filmed Full-Show Video Of WHITE LION Set From THE MOUNTAIN Music Festival",
@@ -18232,12 +18307,6 @@
    "data": "2026-12-30T16:41:01+00:00"
   },
   {
-   "titulo": "IMMOLATION Added To Lineup For Milwaukee Metal Fest 2027",
-   "link": "https://bravewords.com/news/immolation-added-to-lineup-for-milwaukee-metal-fest-2027/",
-   "fonte": "BraveWords",
-   "data": "2026-12-30T16:24:45+00:00"
-  },
-  {
    "titulo": "New BURNING WITCHES Singer KIM JENNETT Fronts All-Star BLACK SABBATH Tribute Set At COZY POWELL's 'Birthday Bash VI'",
    "link": "https://blabbermouth.net/news/new-burning-witches-singer-kim-jennett-fronts-all-star-black-sabbath-tribute-set-at-cozy-powells-birthday-bash-vi",
    "fonte": "Blabbermouth",
@@ -18394,34 +18463,10 @@
    "data": "2026-12-29T21:00:00+00:00"
   },
   {
-   "titulo": "TESTAMENT's CHUCK BILLY Still Uses Same 40-Minute Vocal Warm-Up Tape Twice Before Every Show After More Than 40 Years",
-   "link": "https://blabbermouth.net/news/testaments-chuck-billy-still-uses-same-40-minute-vocal-warm-up-tape-twice-before-every-show-after-more-than-40-years",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-29T20:51:22+00:00"
-  },
-  {
-   "titulo": "BROTHER CANE's DAMON JOHNSON Explains Why Band Split In 1998 And Reflects On Making 'Magnolia Medicine' After 28 Years",
-   "link": "https://blabbermouth.net/news/brother-canes-damon-johnson-explains-why-band-split-in-1998-and-reflects-on-making-magnolia-medicine-after-28-years",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-29T20:17:19+00:00"
-  },
-  {
    "titulo": "Listen: Horror Pain Gore Death Productions Streams Year-End Compilation",
    "link": "https://www.decibelmagazine.com/2026/12/29/listen-horror-pain-gore-death-productions-streams-year-end-compilation/",
    "fonte": "Decibel",
    "data": "2026-12-29T20:00:37+00:00"
-  },
-  {
-   "titulo": "ENTHEOS Singer CHANEY CRABB On Being Completely Self-Taught And Her Diverse Vocal Influences: 'I've Never Had One Vocal Lesson In My Entire Life'",
-   "link": "https://blabbermouth.net/news/entheos-singer-chaney-crabb-on-being-completely-self-taught-and-her-diverse-vocal-influences-ive-never-had-one-vocal-lesson-in-my-entire-life",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-29T19:42:49+00:00"
-  },
-  {
-   "titulo": "CLUTCH's NEIL FALLON On Making 'Wasted Lands' With Producer MACHINE, Shelving Songs And Early Backlash To 'Spacegrass'",
-   "link": "https://blabbermouth.net/news/clutchs-neil-fallon-on-making-wasted-lands-with-producer-machine-shelving-songs-and-early-backlash-to-spacegrass",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-29T19:14:53+00:00"
   },
   {
    "titulo": "LOW-TICKET WARNING: Only 86 “Metal & Beer” Tickets Remain for Decibel Magazine Metal & Beer Fest: Philly 2027",
@@ -18458,48 +18503,6 @@
    "link": "https://metalinjection.net/news/poppy-on-end-of-you-grammy-nomination-it-feels-like-a-significant-moment-for-the-genre",
    "fonte": "Metal Injection",
    "data": "2026-12-29T15:28:17+00:00"
-  },
-  {
-   "titulo": "The 30 best reissues and box sets of 2026",
-   "link": "https://www.loudersound.com/music/albums/the-30-best-reissues-and-box-sets-of-2026",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-29T11:05:00+00:00"
-  },
-  {
-   "titulo": "Forget BabyMetal and Hanabie – SiM are Japanese metal’s secret weapon",
-   "link": "https://www.loudersound.com/bands-artists/sim-hooman-after-all-album-interview",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-29T10:00:00+00:00"
-  },
-  {
-   "titulo": "How Flesh Creep rose from poverty to unite the masses",
-   "link": "https://www.loudersound.com/bands-artists/interviews/flesh-creep-metal-hammer-2026",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-29T07:35:00+00:00"
-  },
-  {
-   "titulo": "How Eivør learned to live with her ghosts and become a morning person",
-   "link": "https://www.loudersound.com/music/albums/eivor-tungl-ghosts-morning",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-29T05:00:00+00:00"
-  },
-  {
-   "titulo": "The story of Queens Of The Stone Age's signature tune, a mysterious banger powered by Dave Grohl",
-   "link": "https://www.loudersound.com/music/tracks-singles/queens-of-the-stone-ages-no-one-knows",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-29T03:09:32+00:00"
-  },
-  {
-   "titulo": "King Crimson release previously unheard version of The Court Of The Crimson King",
-   "link": "https://www.loudersound.com/music/tracks-singles/king-crimson-previously-unheard-version-the-court-of-the-crimson-king",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-29T01:05:00+00:00"
-  },
-  {
-   "titulo": "The icy relationship between Journey's Neal Schon and Jonathan Cain may have finally thawed",
-   "link": "https://www.loudersound.com/bands-artists/icy-relationship-between-neal-schon-and-jonathan-cain-may-have-finally-thawed",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-29T00:05:00+00:00"
   },
   {
    "titulo": "Mark Morton Celebrates 8 Years of Sobriety: “Ask For Help. You’re Worth It.”",
@@ -18680,12 +18683,6 @@
    "link": "https://metalinjection.net/news/watch-chat-pile-play-an-insane-set-in-a-forest-at-palp-festival",
    "fonte": "Metal Injection",
    "data": "2026-12-22T19:03:56+00:00"
-  },
-  {
-   "titulo": "Track-by-Track: Omnikoloss – Quantum Fleshdrive",
-   "link": "https://www.decibelmagazine.com/2026/12/22/track-by-track-omnikoloss-quantum-fleshdrive/",
-   "fonte": "Decibel",
-   "data": "2026-12-22T17:00:44+00:00"
   },
   {
    "titulo": "Lagwagon bring Californian Skate Punk back to Portugal",
