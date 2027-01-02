@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T20:16:59+00:00",
+ "atualizado": "2027-01-02T06:57:28+00:00",
  "fontes": {
   "excluidas": [
    "Richard Dawkins"
@@ -75,9 +75,7 @@
   ],
   "spotify_espera_ate": null
  },
- "avisos": [
-  "MusicBrainz falhou em 6 bandas; ficaram os dados anteriores."
- ],
+ "avisos": [],
  "bandas": [
   {
    "id": "redemptus",
@@ -17805,6 +17803,48 @@
  ],
  "noticias": [
   {
+   "titulo": "Ex-Arch Enemy singer Alissa White-Gluz is back with her new band Blue Medusa – and this time its personal",
+   "link": "https://www.loudersound.com/bands-artists/alissa-white-gluz-blue-medusa-interview-2026",
+   "fonte": "Metal Hammer",
+   "data": "2027-01-02T05:00:00+00:00"
+  },
+  {
+   "titulo": "AMON AMARTH's JOHAN HEGG And TED LUNDSTRÖM Explain Song-By-Song Studio Method And Writing Lyrics For 'The Allfather Awakens'",
+   "link": "https://blabbermouth.net/news/amon-amarths-johan-hegg-and-ted-lundstrom-explain-song-by-song-studio-method-and-writing-lyrics-for-the-allfather-awakens",
+   "fonte": "Blabbermouth",
+   "data": "2027-01-01T22:24:47+00:00"
+  },
+  {
+   "titulo": "Did ACCEPT Invent Speed Metal? “‘Fast As A Shark’ Was Just Born Out Of Fun And A Little Bit Of Shock Value” Says WOLF HOFFMANN",
+   "link": "https://bravewords.com/news/did-accept-invent-speed-metal-fast-as-a-shark-was-just-born-out-of-fun-and-a-little-bit-of-shock-value-says-wolf-hoffmann/",
+   "fonte": "BraveWords",
+   "data": "2027-01-01T21:00:09+00:00"
+  },
+  {
+   "titulo": "The lost nu metal band who should have been huge",
+   "link": "https://www.loudersound.com/bands-artists/human-waste-project-the-lost-nu-metal-band-who-should-have-been-huge",
+   "fonte": "Metal Hammer",
+   "data": "2027-01-01T21:00:00+00:00"
+  },
+  {
+   "titulo": "Robert Eggers’ Werwulf is his bleakest and most uncompromising film yet, and it might be one of the best folk horrors ever made",
+   "link": "https://www.loudersound.com/culture/films-tv-shows/robert-eggers-werwulf-is-his-bleakest-and-most-uncompromising-film-yet-and-it-might-be-one-of-the-best-folk-horrors-ever-made",
+   "fonte": "Metal Hammer",
+   "data": "2027-01-01T20:55:15+00:00"
+  },
+  {
+   "titulo": "MOLLY HATCHET Guitarist BOBBY INGRAM: 'We're Not Turning Into A Lounge Act'",
+   "link": "https://blabbermouth.net/news/molly-hatchet-guitarist-bobby-ingram-were-not-turning-into-a-lounge-act",
+   "fonte": "Blabbermouth",
+   "data": "2027-01-01T20:25:07+00:00"
+  },
+  {
+   "titulo": "VOIVOD – “2027 Is Already Glowing On The Radar And A New Album Is On Its Way”",
+   "link": "https://bravewords.com/news/voivod-2027-is-already-glowing-on-the-radar-and-a-new-album-is-on-its-way/",
+   "fonte": "BraveWords",
+   "data": "2027-01-01T20:23:20+00:00"
+  },
+  {
    "titulo": "SCOTT STAPP Opens Up About CREED's 'Incredible Resurgence', Double Knee Surgeries, Workout Routine And Hearing Test Results",
    "link": "https://blabbermouth.net/news/scott-stapp-opens-up-about-creeds-incredible-resurgence-double-knee-surgeries-workout-routine-and-hearing-test-results",
    "fonte": "Blabbermouth",
@@ -18375,12 +18415,6 @@
    "data": "2026-12-30T20:46:05+00:00"
   },
   {
-   "titulo": "A KILLER'S CONFESSION's WAYLON REAVIS Says LARS ULRICH Was '100% Right' About Napster, Slams Streaming Saturation And A.I. Music",
-   "link": "https://blabbermouth.net/news/a-killers-confessions-waylon-reavis-says-lars-ulrich-was-100-right-about-napster-slams-streaming-saturation-and-a-i-music",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-30T20:11:37+00:00"
-  },
-  {
    "titulo": "MNEMOCIDE – Swiss Death Metal Outfit Releases “Kingdom Of Filth” Music Video",
    "link": "https://bravewords.com/news/mnemocide-swiss-death-metal-outfit-releases-kingdom-of-filth-music-video/",
    "fonte": "BraveWords",
@@ -18391,24 +18425,6 @@
    "link": "https://bravewords.com/news/whitesnake-2006-documentary-whitesnake-in-performance-streaming-in-full/",
    "fonte": "BraveWords",
    "data": "2026-12-30T19:42:17+00:00"
-  },
-  {
-   "titulo": "Watch: KITTIE Performs “Eyes Wide Open” Live At Bloodstock 2026; Official Video",
-   "link": "https://bravewords.com/news/watch-kittie-performs-eyes-wide-open-live-at-bloodstock-2026-official-video/",
-   "fonte": "BraveWords",
-   "data": "2026-12-30T19:34:00+00:00"
-  },
-  {
-   "titulo": "DIMMU BORGIR Guitarists Discuss Their Signature Sound And Why Real Tube Amps Still Rule The Stage; Video",
-   "link": "https://bravewords.com/news/dimmu-borgir-guitarists-discuss-their-signature-sound-and-why-real-tube-amps-still-rule-the-stage-video/",
-   "fonte": "BraveWords",
-   "data": "2026-12-30T19:22:29+00:00"
-  },
-  {
-   "titulo": "DIMMU BORGIR's SILENOZ And DAMAGE Discuss Overwhelming Reception To 'Grand Serpent Rising' And 'Seamless' Band Transition",
-   "link": "https://blabbermouth.net/news/dimmu-borgirs-silenoz-and-damage-discuss-overwhelming-reception-to-grand-serpent-rising-and-seamless-band-transition",
-   "fonte": "Blabbermouth",
-   "data": "2026-12-30T19:06:08+00:00"
   },
   {
    "titulo": "The inside story on 1991's iconic Red Hot Chili Peppers, Nirvana and Pearl Jam tour",
@@ -18457,24 +18473,6 @@
    "link": "https://www.loudersound.com/music/tracks-singles/classic-rock-ultimate-playlist-of-2026",
    "fonte": "Metal Hammer",
    "data": "2026-12-30T10:05:00+00:00"
-  },
-  {
-   "titulo": "Yes are on the cover of the new issue of Prog, which is on sale now...",
-   "link": "https://www.loudersound.com/music-industry/magazines/yes-are-on-the-cover-of-the-new-issue-iof-prog-which-is-on-sale-now",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-30T09:00:00+00:00"
-  },
-  {
-   "titulo": "The 12-month struggle for the life of Phil Lynott",
-   "link": "https://www.loudersound.com/bands-artists/interviews/the-12-month-struggle-for-the-life-of-phil-lynott",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-30T05:46:55+00:00"
-  },
-  {
-   "titulo": "Heart's Ann Wilson on surviving cancer, embracing Nashville and the most personal music of her life",
-   "link": "https://www.loudersound.com/bands-artists/ann-wilson-tripsitter-consecrated-ground-interview",
-   "fonte": "Metal Hammer",
-   "data": "2026-12-30T05:36:38+00:00"
   },
   {
    "titulo": "Blast Worship: Inopia",
